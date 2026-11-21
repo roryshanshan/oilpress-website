@@ -22,7 +22,7 @@ Nếu đặt trước dây chuyền ép nóng 300 hoặc 325, công đoạn rang
 
 | Thông số     | Giá trị       | Thông số     | Giá trị         |
 | :------- | :--------- | :------- | :----------- |
-| Năng suất     | 750Kg/h    | Công suất     | 15Kw         |
+| Năng suất     | 100 kg/h    | Công suất     | 15Kw         |
 | Trọng lượng     | ~400Kg    | Kích thước thiết bị | 2000x800x1500mm |
 
 Năng suất trong bảng công khai là số liệu tham khảo của nhà cung cấp theo điều kiện nguồn, không phải bảo đảm vô điều kiện. Giá trị hợp đồng phải gắn với loại nguyên liệu, kích thước đầu vào, độ ẩm, cách cấp liệu, cỡ hạt mục tiêu, thời gian chạy thử, phương pháp lấy mẫu và dung sai nghiệm thu.

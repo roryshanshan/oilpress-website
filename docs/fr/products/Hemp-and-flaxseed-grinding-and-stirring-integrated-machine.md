@@ -22,7 +22,7 @@ En amont d'une ligne 300 ou 325 à chaud, la torréfaction ou le conditionnement
 
 | Paramètre   | Valeur         | Paramètre   | Valeur          |
 | :---------- | :------------ | :---------- | :------------- |
-| Capacité    | 750 Kg/h      | Puissance       | 15 Kw          |
+| Capacité    | 100 kg/h      | Puissance       | 15 Kw          |
 | Poids      | Environ 400 Kg | Dimensions  | 2000×800×1500 mm |
 
 La capacité affichée dans le tableau est une référence fournisseur liée à ses conditions d'origine, et non une garantie inconditionnelle. La valeur contractuelle doit préciser la matière, la taille d'entrée, l'humidité, le mode d'alimentation, la granulométrie cible, la durée d'essai, l'échantillonnage et la tolérance d'acceptation.

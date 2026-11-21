@@ -22,7 +22,7 @@ If it is placed before a 300 or 325 hot-press line, the quotation must separatel
 
 | Parameter   | Value         | Parameter   | Value          |
 | :---------- | :------------ | :---------- | :------------- |
-| Capacity    | 750 Kg/h      | Power       | 15 Kw          |
+| Capacity    | 100 kg/h      | Power       | 15 Kw          |
 | Weight      | Approx. 400 Kg | Dimensions  | 2000×800×1500 mm |
 
 The capacity shown in the public table is a supplier reference under its source conditions, not an unconditional output guarantee. Contracted capacity must identify the material, incoming size, moisture, feed method, target particle range, test duration, sampling method, and acceptance tolerance.
