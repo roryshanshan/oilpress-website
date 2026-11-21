@@ -42,4 +42,6 @@ Provide the raw material, sample condition, required process role, target throug
 
 Agree on feed mass, test duration and measurement method. Record actual throughput, current, temperature, vibration, noise, discharge condition, blockages, cleaning time and wear-part inspection. Accept the machine against the signed test record and ordered specification.
 
+Photos, dimensions and line examples: [YZJ pre-press machine](https://hydraulic-oil-press.com/pre-press-machine/) on our factory site.
+
 [Request a pre-press sample test and manufacturer quotation](/en/contact/)

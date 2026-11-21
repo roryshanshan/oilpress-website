@@ -83,4 +83,6 @@ The manufacturer quotation should list the machine version, voltage and frequenc
 - [Korean Type Small Hydraulic Oil Press Machine](/en/products/korean-type-small-hydraulic-oil-press-machine)
 - [Small Sesame Oil Press Machine](/en/products/small-sesame-oil-press-machine)
 - [300 Series](/en/products/300)
+All models side by side: [small screw oil press range, 3–30 kg/h](https://hydraulic-oil-press.com/small-oil-press-machine/) on our factory site.
+
 - [Contact us for a quote](/en/contact/)

@@ -98,3 +98,5 @@ For any questions or technical support needs, please contact our after-sales ser
   opacity: 0.8;
 }
 </style>
+
+Watch the [hydraulic oil press installation and operation video](https://hydraulic-oil-press.com/hydraulic-oil-press-installation-video/) on our factory site.

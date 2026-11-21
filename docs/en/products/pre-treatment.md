@@ -41,4 +41,6 @@ The [feeding, crushing and frying integrated machine](/en/products/feeding-crush
 
 Use the buyer's representative material to record feed condition, cleaned loss, particle-size setting, temperature where applicable, actual throughput, transfer stability, cleaning access and safety interlocks. Oil yield and oil quality remain results of the complete material and process route; they are not guaranteed by purchasing a pre-treatment machine alone.
 
+Screening, colour sorting, shelling and crushing machines: [oilseed cleaning and pre-treatment equipment](https://hydraulic-oil-press.com/products/oilseed-pretreatment-equipment/).
+
 [Request a pre-treatment equipment list and factory quotation](/en/contact/)

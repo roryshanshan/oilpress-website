@@ -67,3 +67,5 @@ Send the walnut feed state, usable kernel input, target oil profile, filtration 
 - [Request a walnut oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Which model for walnut kernels: [walnut oil press machine buying guide](https://hydraulic-oil-press.com/walnut-oil-press-machine-buying-guide/).

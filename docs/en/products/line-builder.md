@@ -17,3 +17,5 @@ Choose your oil and pressing route, tick the optional machines you want, and sen
 3. If your seed is unusual, we ask for a sample and run a pressing test in our factory before you order.
 
 Want to read first? Start with the [learning path](/en/news/learning-path) or browse [equipment by process](/en/products/equipment-by-process).
+
+Tick the machines you need and send the list: [oil production line builder](https://hydraulic-oil-press.com/products/oil-line-builder/).

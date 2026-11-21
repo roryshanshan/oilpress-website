@@ -52,3 +52,5 @@ Installation guidance, training, wear parts, warranty, and after-sales response 
 <div class="video-container">
   <iframe src="https://www.youtube.com/embed/zkMgP3CotoA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
+
+Factory page: [cake wrapping machine for hot-press lines](https://hydraulic-oil-press.com/cake-wrapping-machine/).

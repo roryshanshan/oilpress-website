@@ -244,3 +244,5 @@ Send the liquid data, bottle and closure samples, required rate, line layout, ut
 
 [Request a filling and packaging line quotation](/en/contact/)
 <!-- packaging-hub-links:end -->
+
+Machine-by-machine details: [edible oil filling and bottling machines](https://hydraulic-oil-press.com/products/filling-machine-series/).

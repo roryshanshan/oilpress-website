@@ -71,3 +71,5 @@ Send the tea seed or camellia feed state, hull and moisture data, clean input, o
 - [Request a tea seed oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Shelling, crushing and pressing: [tea seed (camellia) oil production line](https://hydraulic-oil-press.com/tea-seed-camellia-oil-production-line/).

@@ -113,3 +113,5 @@ No. Dewaxing is a specific downstream treatment used when wax removal is needed,
 
 ### Can refining be added later after the pressing line starts running?
 Yes. Many customers begin with pressing plus filtration and then add refining or dewaxing equipment as their market and product requirements grow.
+
+Read [when pressed oil needs winterization](https://hydraulic-oil-press.com/edible-oil-winterization-dewaxing-after-pressing/) on our factory site.

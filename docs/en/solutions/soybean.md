@@ -73,3 +73,5 @@ Send the soybean analysis, clean-bean throughput, oil and meal targets, preferre
 - [Request a soybean oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Machines for each stage: [soybean oil hydraulic production line](https://hydraulic-oil-press.com/production-lines/soybean-hydraulic-oil-production-line/) on our factory site.

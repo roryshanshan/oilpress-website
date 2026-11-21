@@ -24,3 +24,5 @@ Our pneumatic multi-layer oil filter press features contact parts made of 304 st
 | 10m²          | 1000x1000x1200     | 600/36.5                        | 0.8/0.2                       | 100                        | 1.1                             |
 | 15m²          | 1000x1000x1300     | 600/46.5                        | 0.8/0.2                       | 150                        | 1.1                             |
 | 20m²          | 1000x1000x1400     | 600/61.5                        | 0.8/0.2                       | 250                        | 1.1                             |
+
+Sizes from 10 to 20 m²: [pneumatic multi-layer paper oil filter](https://hydraulic-oil-press.com/pneumatic-oil-filter-with-multi-layer-paper-inside/) on our factory site.

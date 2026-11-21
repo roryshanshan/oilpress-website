@@ -72,4 +72,6 @@ Ask the manufacturer to provide a written quotation covering configuration, volt
 - [KHOP-15KG Small Hydraulic Oil Press Machine](/en/products/khop-15kg-small-hydraulic-oil-press-machine)
 - [KHOP-20KG Small Hydraulic Oil Press Machine](/en/products/khop-20kg-small-hydraulic-oil-press-machine)
 - [Sesame (Sesame Oil) Solutions](/en/solutions/sesame)
+Shop-size models and prices on request: [small sesame oil press machine](https://hydraulic-oil-press.com/small-sesame-oil-press-machine/).
+
 - [Contact Us for Model Selection](/en/contact/)

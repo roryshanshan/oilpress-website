@@ -78,3 +78,5 @@ These videos are shipment records, not a guarantee that every order uses the sam
 </style>
 
 *Shipment records should be read together with the signed packing list, quotation and transport terms.*
+
+More factory, shipment and customer-site footage: [project photos and videos](https://hydraulic-oil-press.com/case-studies/).

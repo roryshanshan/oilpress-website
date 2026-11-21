@@ -148,3 +148,5 @@ Send us the raw material name, photos or video of its impurities, required hourl
 
 - [Get sesame screening machine price](/en/contact/)
 - [View sesame oil production solution](/en/solutions/sesame/)
+
+Model sizes and video: [sesame and oilseed screening machine](https://hydraulic-oil-press.com/sesame-screening-machine/) on our factory site.

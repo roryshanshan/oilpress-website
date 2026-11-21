@@ -71,3 +71,5 @@ Send the actual wet pomace or dried seed, seasonal and daily capacity basis, dry
 - [Request a grape seed oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Factory page: [grape seed oil line](https://hydraulic-oil-press.com/grape-seed-oil-line/).

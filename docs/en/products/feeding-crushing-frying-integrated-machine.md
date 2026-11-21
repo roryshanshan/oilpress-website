@@ -37,3 +37,5 @@ Acceptance should use the agreed sample material and review stable feeding, part
 <div class="video-container">
   <iframe src="https://www.youtube.com/embed/VAdu4VcKCpk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
+
+Factory page for the [feeding, crushing and roasting integrated machine](https://hydraulic-oil-press.com/feedingcrushingroasting-integrated-machine/).

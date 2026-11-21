@@ -49,3 +49,5 @@ Here is the video demonstration:
 <div class="video-container">
   <iframe width="700" height="330" src="https://www.youtube.com/embed/uvP8pCAGf78" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
+
+More photos of the [electromagnetic drum roaster](https://hydraulic-oil-press.com/automatic-drum-roaster/) are on our factory site.

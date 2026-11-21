@@ -72,3 +72,5 @@ Send the avocado feed state, capacity basis, chosen wet or dried-pulp route, fin
 - [Request an avocado oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Centrifuge and hydraulic options: [avocado oil line](https://hydraulic-oil-press.com/oilseeds-solution/avocado-oil-line/).

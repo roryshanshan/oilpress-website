@@ -71,3 +71,5 @@ Send the sunflower variety, hull and moisture data, clean-feed throughput, cold 
 - [Request a sunflower oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Machines and process: [sunflower oil hydraulic production line](https://hydraulic-oil-press.com/sunflower-hydraulic-oil-production-line/) on our factory site.

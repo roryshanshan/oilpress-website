@@ -90,3 +90,5 @@ Yes, in many cases it can. The main considerations are cleaning between batches,
 
 ### Which page should I review next if I want a complete line?
 Go to [Production Lines Overview](/en/solutions/production-lines) to see how filtration fits into pre-treatment, pressing, refining, and filling.
+
+Compare every filter we build: [oil filtration equipment for pressed oil](https://hydraulic-oil-press.com/products/oil-filtration-equipment/).

@@ -61,3 +61,5 @@ Fill, cap, label and pack the oil for sale.
 Elevators and conveyors for larger lines.
 
 - [Elevator conveyor series](/en/solutions/elevator-systems)
+
+The same overview with photos: [oil mill equipment by process step](https://hydraulic-oil-press.com/products/equipment-by-process/) on our factory site.

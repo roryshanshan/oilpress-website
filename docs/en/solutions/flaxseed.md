@@ -73,3 +73,5 @@ Send the flaxseed sample, dry input, cold or conditioned product target, oxidati
 - [Request a flaxseed oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Videos and equipment list: [flaxseed cold-press oil line](https://hydraulic-oil-press.com/production-lines/flaxseed-linseed-oil-production-line/).

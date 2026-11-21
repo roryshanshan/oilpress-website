@@ -67,3 +67,5 @@ Send the almond sample condition, kernel input, target oil profile, filtration r
 - [Request an almond oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Read about the [cold-pressed almond oil process](https://hydraulic-oil-press.com/cold-pressed-almond-badam-oil-extraction-process/) on our factory site.

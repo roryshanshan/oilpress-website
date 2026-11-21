@@ -44,3 +44,5 @@ The manufacturer quotation should state contact-material grades, insulation and 
 <div class="video-container">
   <iframe src="https://www.youtube.com/embed/7R_KAefASfo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
+
+Full dimensions of the [thermal-oil flat-bottom roasting pan](https://hydraulic-oil-press.com/electric-thermal-oil-flat-bottom-wok/) are listed on our factory site.

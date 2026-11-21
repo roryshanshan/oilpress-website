@@ -89,3 +89,5 @@ Send the exact palm feed type, fresh-fruit or kernel capacity basis, product sco
 - [Request a dedicated palm oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Factory page: [palm oil production line with double-screw press](https://hydraulic-oil-press.com/production-lines/palm-oil-production-line/).

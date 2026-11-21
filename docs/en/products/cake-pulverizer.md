@@ -45,3 +45,5 @@ Send the sample details and acceptance requirements when you [request a written 
 -   Do not put hands into the equipment during crushing, otherwise, it will cause personal injury.
 -   It is strictly forbidden to put metal, iron, or other substances into the machine for crushing.
 -   The cake diameter is 500mm.
+
+Specification and photos: [FBJ-500 oil cake pulverizer](https://hydraulic-oil-press.com/oil-cake-pulverizer/) on our factory site.

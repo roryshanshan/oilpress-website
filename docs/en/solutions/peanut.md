@@ -76,3 +76,5 @@ Send the approved peanut sample and test data, clean-kernel throughput, product 
 - [Request a peanut oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Line configuration and reference prices: [peanut oil hydraulic press production line](https://hydraulic-oil-press.com/production-lines/peanut-hydraulic-oil-press-production-line/).

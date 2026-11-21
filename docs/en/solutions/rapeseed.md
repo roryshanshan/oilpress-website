@@ -71,3 +71,5 @@ Send the rapeseed or canola sample data, clean-feed throughput, product and meal
 - [Request a rapeseed oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Hot and cold routes compared: [rapeseed and mustard oil production line](https://hydraulic-oil-press.com/production-lines/rapeseed-hydraulic-oil-production-line/).

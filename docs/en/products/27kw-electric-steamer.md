@@ -68,3 +68,5 @@ Compare the [300 hydraulic hot press](/en/products/300) and [325 hydraulic hot p
 <div class="video-container">
   <iframe src="https://www.youtube.com/embed/pOfefDJgwMQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
+
+See the [27 kW electric steamer for oilseed](https://hydraulic-oil-press.com/27kw-electric-steamer-upgraded-model/) page on our factory site for the specification table.

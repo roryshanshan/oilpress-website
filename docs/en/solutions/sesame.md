@@ -74,3 +74,5 @@ Send the sesame type, cleaned input, cold or roasted product target, settling or
 - [Request a sesame oil line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Equipment list, yield table and cold-pressed sesame video: [sesame oil press machine and production line](https://hydraulic-oil-press.com/production-lines/sesame-hydraulic-oil-production-line/).

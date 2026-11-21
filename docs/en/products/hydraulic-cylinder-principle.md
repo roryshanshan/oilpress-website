@@ -97,4 +97,6 @@ Do not compare machines only by a single MPa or tonnage number. A useful quotati
 - Compare the [300 Series hydraulic oil press](/en/products/300) and [325 Series hydraulic oil press](/en/products/325) for hot-press projects.
 - Review the [355 to 500 Series product range](/en/products/) for cold-press and larger-batch requirements.
 - Read the [hydraulic oil press instruction manual](/en/products/instruction-manual) before installation and commissioning.
+Step-by-step explanation with the real machine: [how a hydraulic oil press works](https://hydraulic-oil-press.com/how-does-a-hydraulic-oil-press-work/).
+
 - Send the required model, raw material, voltage, daily workload and destination to [request a technical quotation](/en/contact/).

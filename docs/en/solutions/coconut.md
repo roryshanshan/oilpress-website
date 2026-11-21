@@ -122,3 +122,5 @@ Send the coconut product plan, capacity basis, required oil and liquid products,
 - [Request a coconut production line quote](/en/contact/)
 
 <!-- quote-cta -->
+
+Coconut milk and oil routes: [coconut oil production line](https://hydraulic-oil-press.com/production-lines/coconut-oil-production-line/).
