@@ -1,5 +1,5 @@
 # SEO Audit Report
-Total markdown files: 1256
+Total markdown files: 1298
 
 ## Missing Frontmatter
 No frontmatter: 0
