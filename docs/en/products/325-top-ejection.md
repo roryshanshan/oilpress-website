@@ -104,7 +104,7 @@ At a crumb-pressing site, crumbs travel by screw conveyor into a heated mixing k
 | Motor power | 2.2 kW |
 | Power supply | 380 V, three-phase |
 | Machine weight | 1.5 t |
-| Overall dimensions | Per technical agreement |
+| Overall dimensions | ≈ 1930 × 800 × 2450 mm (incl. control cabinet) |
 
 *Oil yield depends directly on the condition of the material; rely on a trial pressing of your actual crumbs.*
 

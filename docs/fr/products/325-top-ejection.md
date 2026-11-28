@@ -104,7 +104,7 @@ Chez un client, les miettes avancent par convoyeur à vis jusqu'à une cuve de m
 | Puissance moteur | 2,2 kW |
 | Alimentation | 380 V triphasé |
 | Poids de la machine | 1,5 t |
-| Encombrement | Selon accord technique |
+| Encombrement | ≈ 1930 × 800 × 2450 mm (armoire électrique incluse) |
 
 *Le rendement en huile dépend directement de l'état du matériau ; fiez-vous à un essai de pressage sur vos miettes réelles.*
 

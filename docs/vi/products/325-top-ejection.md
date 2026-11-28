@@ -104,7 +104,7 @@ Tại xưởng khách hàng, vụn theo vít tải vào nồi khuấy gia nhiệ
 | Công suất motor | 2,2 kW |
 | Nguồn điện | 380 V ba pha |
 | Khối lượng máy | 1,5 tấn |
-| Kích thước tổng | Theo thỏa thuận kỹ thuật |
+| Kích thước tổng | ≈ 1930 × 800 × 2450 mm (gồm tủ điện) |
 
 *Lượng dầu thu phụ thuộc trực tiếp vào trạng thái nguyên liệu; hãy căn cứ kết quả ép thử trên vụn thực tế của bạn.*
 
