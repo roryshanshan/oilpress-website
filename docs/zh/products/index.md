@@ -37,6 +37,7 @@ image: "/images/external/products-index-bfb7fcaa.webp"
 
 ## 资料与支持资源
 
+- [产品图册 2026（中文 PDF 下载）](/images/qianlong-hydraulic-oil-press-catalog-2026-zh.pdf)
 - [设备使用说明书](/zh/products/instruction-manual)
 - [客户定制款液压榨油机](/zh/products/customized-hydraulic-oil-press)
 - [客户订货发货视频](/zh/products/customer-order-shipping-video)

@@ -213,7 +213,7 @@ image: "/images/hero-oil-press.webp"
 - 灌装包装：[灌装包装设备](/zh/products/filling-equipment)
 - 方案中心：[油料加工解决方案](/zh/solutions/)
 - 生产线总览：[食用油生产线总览](/zh/solutions/production-lines)
-- 资料下载：[设备使用说明书](/zh/products/instruction-manual)
+- 资料下载：[产品图册 2026（PDF）](/images/qianlong-hydraulic-oil-press-catalog-2026-zh.pdf)、[设备使用说明书](/zh/products/instruction-manual)
 - 技术能力：[公司优势](/zh/advantages/)
 - 企业信息：[关于我们](/zh/about/)
 - 最新动态：[新闻资讯](/zh/news/)

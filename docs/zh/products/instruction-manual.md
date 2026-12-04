@@ -9,6 +9,18 @@ keywords: 设备使用说明书, 榨油机设备, 榨油机价格, 榨油机报�
 以下是钱隆牌液压榨油机的详细使用说明书，请根据您的语言偏好选择相应版本下载。
 :::
 
+## 产品图册 2026（中文版）
+
+<div class="manual-download">
+  <a href="/images/qianlong-hydraulic-oil-press-catalog-2026-zh.pdf" target="_blank" class="download-btn">
+    📘 下载钱隆液压榨油机产品图册 2026（34 页）
+    <br>
+    <small>qianlong-hydraulic-oil-press-catalog-2026-zh.pdf</small>
+  </a>
+</div>
+
+图册内容：液压榨油原理与选型、300–500 全系列参数、料桶与饼面压强、清理 / 破碎 / 炒蒸 / 过滤 / 精炼 / 灌装配套设备、按油料配置的整线方案、维护与常见问题。
+
 ## 中文版本
 
 <div class="manual-download">
