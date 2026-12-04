@@ -5276,7 +5276,35 @@ s0.parentNode.insertBefore(s1,s0);
   themeConfig: {
     // 全局搜索配置
     search: {
-      provider: 'local'
+      provider: 'local',
+      options: {
+        locales: {
+        zh: { translations: {
+          button: { buttonText: '搜索', buttonAriaLabel: '搜索' },
+          modal: { displayDetails: '查看全部结果', resetButtonTitle: '清除', backButtonTitle: '关闭', noResultsText: '没有找到',
+            footer: { selectText: '选择', navigateText: '切换', closeText: '关闭' } } } },
+        ru: { translations: {
+          button: { buttonText: 'Поиск', buttonAriaLabel: 'Поиск' },
+          modal: { displayDetails: 'Показать все результаты', resetButtonTitle: 'Очистить', backButtonTitle: 'закрыть', noResultsText: 'Ничего не найдено по запросу',
+            footer: { selectText: 'выбрать', navigateText: 'перейти', closeText: 'закрыть' } } } },
+        fr: { translations: {
+          button: { buttonText: 'Rechercher', buttonAriaLabel: 'Rechercher' },
+          modal: { displayDetails: 'Afficher tous les résultats', resetButtonTitle: 'Effacer', backButtonTitle: 'fermer', noResultsText: 'Aucun résultat pour',
+            footer: { selectText: 'sélectionner', navigateText: 'naviguer', closeText: 'fermer' } } } },
+        vi: { translations: {
+          button: { buttonText: 'Tìm kiếm', buttonAriaLabel: 'Tìm kiếm' },
+          modal: { displayDetails: 'Xem tất cả kết quả', resetButtonTitle: 'Xóa', backButtonTitle: 'đóng', noResultsText: 'Không tìm thấy kết quả cho',
+            footer: { selectText: 'chọn', navigateText: 'di chuyển', closeText: 'đóng' } } } },
+        bn: { translations: {
+          button: { buttonText: 'খুঁজুন', buttonAriaLabel: 'খুঁজুন' },
+          modal: { displayDetails: 'সব ফল দেখুন', resetButtonTitle: 'মুছুন', backButtonTitle: 'বন্ধ', noResultsText: 'কোনো ফল পাওয়া যায়নি',
+            footer: { selectText: 'বাছাই', navigateText: 'নেভিগেট', closeText: 'বন্ধ' } } } },
+        en: { translations: {
+          button: { buttonText: 'Search', buttonAriaLabel: 'Search' },
+          modal: { displayDetails: 'Show all results', resetButtonTitle: 'Clear', backButtonTitle: 'close', noResultsText: 'No results for',
+            footer: { selectText: 'select', navigateText: 'navigate', closeText: 'close' } } } },
+        }
+      }
     },
     // 社交 ссылки - уже удалены, используем иконки в пользовательском макете
     socialLinks: [],

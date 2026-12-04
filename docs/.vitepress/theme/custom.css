@@ -318,7 +318,6 @@ html {
 }
 
 @media (min-width: 1280px) and (max-width: 1599px) {
-  .VPNavBarSearch,
   .VPNavBarAppearance,
   .VPNavBarExtra,
   .VPSocialLinks {
@@ -340,7 +339,6 @@ html {
 }
 
 @media (max-width: 1279px) {
-  .VPNavBarSearch,
   .VPNavBarTranslations,
   .VPFlyout.VPNavBarTranslations,
   .VPNavBarMenu,
@@ -651,4 +649,12 @@ html.mobile-menu-open body {
 .VPNavScreenTranslations,
 .VPNavBarExtra .translations {
   display: none !important;
+}
+
+/* Global search: always visible; icon-only below 1600px so it fits beside the menu */
+.VPNavBarSearch { display: flex !important; flex-grow: 0 !important; padding-left: 8px !important; }
+@media (max-width: 1599px) {
+  .VPNavBarSearch .VPNavBarSearchButton { padding: 8px 10px !important; }
+  .VPNavBarSearch .VPNavBarSearchButton .text,
+  .VPNavBarSearch .VPNavBarSearchButton .keys { display: none !important; }
 }
