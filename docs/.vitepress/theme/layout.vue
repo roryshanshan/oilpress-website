@@ -110,6 +110,8 @@
             v-if="!item.items"
             :href="item.href"
             :class="{ 'mobile-menu-primary': item.primary }"
+            :target="item.newTab ? '_blank' : undefined"
+            :rel="item.newTab ? 'noopener' : undefined"
             @click="closeMobileMenu"
           >
             {{ item.label }}

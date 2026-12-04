@@ -2394,7 +2394,7 @@ const PRIMARY_NAV_COPY = {
     solutions: 'Processing Solutions', process: 'Oil Processing Routes', solutionsOverview: 'Solutions Overview', lines: 'Complete Production Lines',
     seed: 'Seed Oil Processes', nuts: 'Nut Oil Processes', fruits: 'Fruit Oil Processes', fillingLines: 'Filling Package Solutions',
     guides: 'Buyer Guides', guideOverview: 'Guide Center', technology: 'Technical & Buying Guides', industry: 'Industry Insights', companyNews: 'Company News',
-    about: 'Company', quote: 'Get a Quote'
+    about: 'Company', quote: 'Get a Quote', catalog: 'Catalog (PDF)'
   },
   zh: {
     home: '首页', products: '设备与价格', models: '液压榨油机型号', overview: '全部设备与价格',
@@ -2404,7 +2404,7 @@ const PRIMARY_NAV_COPY = {
     solutions: '加工解决方案', process: '油料加工路线', solutionsOverview: '解决方案概览', lines: '完整生产线',
     seed: '籽类油料工艺', nuts: '坚果油工艺', fruits: '果实油工艺', fillingLines: '灌装配套方案',
     guides: '采购指南', guideOverview: '指南中心', technology: '技术与采购指南', industry: '行业资讯', companyNews: '公司动态',
-    about: '公司介绍', quote: '获取报价'
+    about: '公司介绍', quote: '获取报价', catalog: '产品图册'
   },
   ru: {
     home: 'Главная', products: 'Оборудование и цены', models: 'Модели гидравлических прессов', overview: 'Все машины и цены',
@@ -2414,7 +2414,7 @@ const PRIMARY_NAV_COPY = {
     solutions: 'Технологические решения', process: 'Технологии переработки', solutionsOverview: 'Обзор решений', lines: 'Комплектные производственные линии',
     seed: 'Переработка семян', nuts: 'Переработка орехов', fruits: 'Переработка плодового сырья', fillingLines: 'Решения для розлива',
     guides: 'Руководства покупателя', guideOverview: 'Центр руководств', technology: 'Технические руководства', industry: 'Отраслевые материалы', companyNews: 'Новости компании',
-    about: 'О компании', quote: 'Запросить КП'
+    about: 'О компании', quote: 'Запросить КП', catalog: 'Каталог (PDF)'
   },
   fr: {
     home: 'Accueil', products: 'Machines et prix', models: 'Modèles de presses hydrauliques', overview: 'Toutes les machines et prix',
@@ -2424,7 +2424,7 @@ const PRIMARY_NAV_COPY = {
     solutions: 'Solutions de procédé', process: 'Procédés de production', solutionsOverview: 'Aperçu des solutions', lines: 'Lignes de production complètes',
     seed: 'Procédés pour graines', nuts: 'Procédés pour noix', fruits: 'Procédés pour fruits', fillingLines: 'Solutions de remplissage',
     guides: "Guides d'achat", guideOverview: 'Centre de guides', technology: 'Guides techniques', industry: 'Analyses du secteur', companyNews: "Actualités de l'entreprise",
-    about: "L'entreprise", quote: 'Demander un devis'
+    about: "L'entreprise", quote: 'Demander un devis', catalog: 'Catalogue (PDF)'
   },
   vi: {
     home: 'Trang chủ', products: 'Máy và giá', models: 'Model máy ép thủy lực', overview: 'Tất cả máy và giá',
@@ -2434,7 +2434,7 @@ const PRIMARY_NAV_COPY = {
     solutions: 'Giải pháp chế biến', process: 'Tuyến công nghệ dầu', solutionsOverview: 'Tổng quan giải pháp', lines: 'Dây chuyền sản xuất hoàn chỉnh',
     seed: 'Quy trình dầu hạt', nuts: 'Quy trình dầu hạt cứng', fruits: 'Quy trình dầu từ quả', fillingLines: 'Giải pháp chiết rót',
     guides: 'Hướng dẫn mua hàng', guideOverview: 'Trung tâm hướng dẫn', technology: 'Hướng dẫn kỹ thuật', industry: 'Thông tin ngành', companyNews: 'Tin công ty',
-    about: 'Công ty', quote: 'Nhận báo giá'
+    about: 'Công ty', quote: 'Nhận báo giá', catalog: 'Catalog (PDF)'
   },
   bn: {
     home: 'হোম', products: 'মেশিন ও দাম', models: 'হাইড্রোলিক প্রেস মডেল', overview: 'সব মেশিন ও দাম',
@@ -2444,7 +2444,7 @@ const PRIMARY_NAV_COPY = {
     solutions: 'প্রক্রিয়াকরণ সমাধান', process: 'তেল উৎপাদন প্রক্রিয়া', solutionsOverview: 'সমাধান সারসংক্ষেপ', lines: 'সম্পূর্ণ উৎপাদন লাইন',
     seed: 'বীজ তেলের প্রক্রিয়া', nuts: 'বাদাম তেলের প্রক্রিয়া', fruits: 'ফলজাত তেলের প্রক্রিয়া', fillingLines: 'ফিলিং সমাধান',
     guides: 'ক্রয় নির্দেশিকা', guideOverview: 'গাইড কেন্দ্র', technology: 'প্রযুক্তিগত নির্দেশিকা', industry: 'শিল্প তথ্য', companyNews: 'কোম্পানি সংবাদ',
-    about: 'কোম্পানি', quote: 'কোটেশন নিন'
+    about: 'কোম্পানি', quote: 'কোটেশন নিন', catalog: 'ক্যাটালগ (PDF)'
   }
 }
 
@@ -2625,6 +2625,8 @@ const NAV_V2_COPY = {
   bn: { linesTop: 'উৎপাদন লাইন', builder: 'লাইন বিল্ডার: মেশিন বাছাই', allLines: 'সব উৎপাদন লাইন', sesame: 'তিলের তেল লাইন', peanut: 'চিনাবাদাম তেল লাইন', soybean: 'সয়াবিন তেল লাইন', rapeseed: 'সরিষা তেল লাইন', equipTop: 'সরঞ্জাম', byProcess: 'ধাপ অনুযায়ী সরঞ্জাম', pre: '১ · বীজ প্রস্তুতি', presses: '২ · হাইড্রোলিক প্রেস', post: '৩ · তেল ফিল্টারিং', refining: '৪ · রিফাইনিং', fill: '৫ · ফিলিং ও প্যাকেজিং', elevators: '৬ · এলিভেটর ও কনভেয়র', learnTop: 'শিখুন', learnPath: '৫ ধাপে শেখার পথ' }
 }
 
+const catalogPdf = (locale) => `/images/qianlong-hydraulic-oil-press-catalog-2026-${locale}.pdf`
+
 const buildPrimaryNav = (locale) => {
   const t = PRIMARY_NAV_COPY[locale] || PRIMARY_NAV_COPY.en
   const v = NAV_V2_COPY[locale] || NAV_V2_COPY.en
@@ -2692,6 +2694,7 @@ const buildPrimaryNav = (locale) => {
         { text: getRouteLabel(locale, 'advantages'), link: `${prefix}/advantages` }
       ]
     },
+    { text: t.catalog, link: catalogPdf(locale), target: '_blank', rel: 'noopener' },
     { text: t.quote, link: `${prefix}/contact` }
   ]
 }

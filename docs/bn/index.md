@@ -33,6 +33,7 @@ image: "/images/hero-oil-press.webp"
     <div class="hero-buttons">
       <a href="/bn/products/" class="primary-button">পণ্য বিভাগ দেখুন</a>
       <a href="/bn/contact/" class="contact-link-button">দাম ও কোটেশন নিন</a>
+      <a href="/images/qianlong-hydraulic-oil-press-catalog-2026-bn.pdf" class="secondary-button" target="_blank" rel="noopener">ক্যাটালগ ২০২৬ ডাউনলোড (PDF)</a>
       <a href="/bn/products/" class="secondary-button">প্রস্তুতকারকের ওয়েবসাইট</a>
     </div>
   </div>

@@ -33,6 +33,7 @@ image: "/images/hero-oil-press.webp"
     <div class="hero-buttons">
   <a href="/vi/products/" class="primary-button">Xem các dòng sản phẩm</a>
   <a href="/vi/contact/" class="contact-link-button">Nhận giá & báo giá</a>
+  <a href="/images/qianlong-hydraulic-oil-press-catalog-2026-vi.pdf" class="secondary-button" target="_blank" rel="noopener">Tải catalog 2026 (PDF)</a>
   <a href="/vi/products/" class="secondary-button">Website nhà sản xuất</a>
     </div>
   </div>

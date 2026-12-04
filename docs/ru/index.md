@@ -33,6 +33,7 @@ image: "/images/hero-oil-press.webp"
     <div class="hero-buttons">
       <a href="/ru/products/" class="primary-button">Сравнить модели</a>
       <a href="/ru/contact/" class="contact-link-button">Запросить цену от завода</a>
+      <a href="/images/qianlong-hydraulic-oil-press-catalog-2026-ru.pdf" class="secondary-button" target="_blank" rel="noopener">Скачать каталог 2026 (PDF)</a>
       <a href="/ru/products/" class="secondary-button">Сайт производителя</a>
     </div>
   </div>

@@ -33,6 +33,7 @@ image: "/images/hero-oil-press.webp"
     <div class="hero-buttons">
       <a href="/en/products/" class="primary-button">View Products</a>
       <a href="/en/contact/" class="contact-link-button">Get Price & Quote</a>
+      <a href="/images/qianlong-hydraulic-oil-press-catalog-2026-en.pdf" class="secondary-button" target="_blank" rel="noopener">Download Catalog 2026 (PDF)</a>
       <a href="https://hydraulic-oil-press.com/" class="secondary-button">Hydraulic oil press main site</a>
     </div>
   </div>
