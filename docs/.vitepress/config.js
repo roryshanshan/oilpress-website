@@ -15,7 +15,7 @@ const zhFillingSeriesSidebarItems = [
     text: '冲瓶机系列',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/bottle-washing/' },
+      { text: '系列页', link: '/zh/solutions/bottle-washing' },
       { text: '回转式冲瓶机', link: '/zh/products/filling/rotary-bottle-washer' },
       { text: '六轮式冲瓶机', link: '/zh/products/filling/six-wheel-bottle-washer' },
       { text: '链轨式冲瓶机', link: '/zh/products/filling/chain-bottle-washer' },
@@ -27,7 +27,7 @@ const zhFillingSeriesSidebarItems = [
     text: '灌装机系列',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/filling/' },
+      { text: '系列页', link: '/zh/solutions/filling' },
       { text: '系列智能型灌装机', link: '/zh/products/filling/smart-filling-machine' },
       { text: '高精度定量灌装机', link: '/zh/products/filling/high-precision-filling-machine' },
       { text: '智能定量灌装机', link: '/zh/products/filling/intelligent-quantitative-filling-machine' },
@@ -41,7 +41,7 @@ const zhFillingSeriesSidebarItems = [
       text: '灯检机系列',
       collapsed: true,
       items: [
-        { text: '系列页', link: '/zh/solutions/light-inspection/' },
+        { text: '系列页', link: '/zh/solutions/light-inspection' },
       { text: '灯检机', link: '/zh/products/filling/light-inspection-machine' }
       ]
   },
@@ -49,7 +49,7 @@ const zhFillingSeriesSidebarItems = [
     text: '封口机系列',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/sealing/' },
+      { text: '系列页', link: '/zh/solutions/sealing' },
       { text: '塑防压盖机', link: '/zh/products/filling/plastic-cap-pressing-machine' },
       { text: '全自动气动压盖机', link: '/zh/products/filling/pneumatic-capping-machine' },
       { text: '全自动防盗盖封口机', link: '/zh/products/filling/anti-theft-cap-sealing-machine' },
@@ -61,7 +61,7 @@ const zhFillingSeriesSidebarItems = [
     text: '打塞机系列',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/corking/' },
+      { text: '系列页', link: '/zh/solutions/corking' },
       { text: '全自动打塞机', link: '/zh/products/filling/automatic-corking-machine' },
       { text: '半自动打塞机', link: '/zh/products/filling/semi-automatic-corking-machine' },
       { text: '手动打塞机', link: '/zh/products/filling/manual-corking-machine' }
@@ -71,7 +71,7 @@ const zhFillingSeriesSidebarItems = [
     text: '胶帽热缩机系列',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/cap-shrinking/' },
+      { text: '系列页', link: '/zh/solutions/cap-shrinking' },
       { text: '多头胶帽热缩机', link: '/zh/products/filling/multi-head-cap-shrinking-machine' },
       { text: '单头胶帽热缩机', link: '/zh/products/filling/single-head-cap-shrinking-machine' },
       { text: '碾帽/收缩两用机', link: '/zh/products/filling/cap-rolling-shrinking-machine' }
@@ -81,7 +81,7 @@ const zhFillingSeriesSidebarItems = [
     text: '吹干机系列',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/drying/' },
+      { text: '系列页', link: '/zh/solutions/drying' },
       { text: '涡轮增压风刀吹干机', link: '/zh/products/filling/turbo-air-knife-dryer' },
       { text: '蜘蛛手节能吹干机', link: '/zh/products/filling/spider-arm-bottle-dryer' }
     ]
@@ -90,7 +90,7 @@ const zhFillingSeriesSidebarItems = [
     text: '贴标机系列',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/labeling/' },
+      { text: '系列页', link: '/zh/solutions/labeling' },
       { text: '直线式双标签全自动贴标机', link: '/zh/products/filling/double-label-automatic-labeling-machine' },
       { text: 'DF-T200型半自动圆瓶贴标机', link: '/zh/products/filling/df-t200-round-bottle-labeler' },
       { text: '全自动不干胶贴标机', link: '/zh/products/filling/self-adhesive-labeling-machine' }
@@ -100,7 +100,7 @@ const zhFillingSeriesSidebarItems = [
     text: '激光打码机系列',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/laser-coding/' },
+      { text: '系列页', link: '/zh/solutions/laser-coding' },
       { text: '光纤激光打标机', link: '/zh/products/filling/fiber-laser-marking-machine' },
       { text: 'CO2激光机', link: '/zh/products/filling/co2-laser-marking-machine' }
     ]
@@ -109,7 +109,7 @@ const zhFillingSeriesSidebarItems = [
     text: '装箱、码垛',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/packing-palletizing/' },
+      { text: '系列页', link: '/zh/solutions/packing-palletizing' },
       { text: '自动开箱、纸箱成型、装箱机', link: '/zh/products/filling/case-erector-packing-machine' },
       { text: '自动折盖封箱机', link: '/zh/products/filling/carton-sealing-machine' },
       { text: '机器人码垛机', link: '/zh/products/filling/robot-palletizer' },
@@ -120,7 +120,7 @@ const zhFillingSeriesSidebarItems = [
     text: '蔬果类前期处理设备',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/fruit-veg-processing/' },
+      { text: '系列页', link: '/zh/solutions/fruit-veg-processing' },
       { text: '提升机', link: '/zh/products/filling/fruit-elevator' }
     ]
   },
@@ -128,7 +128,7 @@ const zhFillingSeriesSidebarItems = [
     text: '过滤机系列',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/filtering/' },
+      { text: '系列页', link: '/zh/solutions/filtering' },
       { text: '过滤设备总览', link: '/zh/products/filtration-equipment' },
       { text: '气动千层滤油机', link: '/zh/products/pneumatic-filter-press' },
       { text: '食用油后处理设备', link: '/zh/products/post-treatment' }
@@ -138,7 +138,7 @@ const zhFillingSeriesSidebarItems = [
     text: '酿酒设备系列',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/brewing/' },
+      { text: '系列页', link: '/zh/solutions/brewing' },
       { text: '葡萄酒冲瓶灌装打塞联体机', link: '/zh/products/filling/wine-rinsing-filling-corking-monoblock' },
       { text: '灌装、打塞两联机', link: '/zh/products/filling/filling-corking-monoblock' },
       {
@@ -163,7 +163,7 @@ const zhFillingSeriesSidebarItems = [
     text: '奶类加工设备',
     collapsed: true,
     items: [
-      { text: '系列页', link: '/zh/solutions/dairy-processing/' },
+      { text: '系列页', link: '/zh/solutions/dairy-processing' },
       { text: '罐式巴氏杀菌加工流水线', link: '/zh/products/filling/pasteurization-processing-line' }
     ]
   }
@@ -197,7 +197,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Bottle Washing Machine Series',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/bottle-washing/' },
+      { text: 'Series Overview', link: '/en/solutions/bottle-washing' },
       { text: 'Rotary Bottle Washer', link: '/en/products/filling/rotary-bottle-washer' },
       { text: 'Six Wheel Bottle Washer', link: '/en/products/filling/six-wheel-bottle-washer' },
       { text: 'Chain Bottle Washer', link: '/en/products/filling/chain-bottle-washer' },
@@ -209,7 +209,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Filling Machine Series',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/filling/' },
+      { text: 'Series Overview', link: '/en/solutions/filling' },
       { text: 'Smart Filling Machine', link: '/en/products/filling/smart-filling-machine' },
       { text: 'High Precision Filling Machine', link: '/en/products/filling/high-precision-filling-machine' },
       { text: 'Intelligent Quantitative Filling Machine', link: '/en/products/filling/intelligent-quantitative-filling-machine' },
@@ -223,7 +223,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Light Inspection Machine Series',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/light-inspection/' },
+      { text: 'Series Overview', link: '/en/solutions/light-inspection' },
       { text: 'Light Inspection Machine', link: '/en/products/filling/light-inspection-machine' }
     ]
   },
@@ -231,7 +231,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Sealing Machine Series',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/sealing/' },
+      { text: 'Series Overview', link: '/en/solutions/sealing' },
       { text: 'Plastic Cap Pressing Machine', link: '/en/products/filling/plastic-cap-pressing-machine' },
       { text: 'Pneumatic Capping Machine', link: '/en/products/filling/pneumatic-capping-machine' },
       { text: 'Anti-theft Cap Sealing Machine', link: '/en/products/filling/anti-theft-cap-sealing-machine' },
@@ -243,7 +243,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Corking Machine Series',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/corking/' },
+      { text: 'Series Overview', link: '/en/solutions/corking' },
       { text: 'Automatic Corking Machine', link: '/en/products/filling/automatic-corking-machine' },
       { text: 'Semi-automatic Corking Machine', link: '/en/products/filling/semi-automatic-corking-machine' },
       { text: 'Manual Corking Machine', link: '/en/products/filling/manual-corking-machine' }
@@ -253,7 +253,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Cap Shrinking Machine Series',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/cap-shrinking/' },
+      { text: 'Series Overview', link: '/en/solutions/cap-shrinking' },
       { text: 'Multi-head Cap Shrinking Machine', link: '/en/products/filling/multi-head-cap-shrinking-machine' },
       { text: 'Single-head Cap Shrinking Machine', link: '/en/products/filling/single-head-cap-shrinking-machine' },
       { text: 'Cap Rolling Shrinking Machine', link: '/en/products/filling/cap-rolling-shrinking-machine' }
@@ -263,7 +263,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Drying Machine Series',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/drying/' },
+      { text: 'Series Overview', link: '/en/solutions/drying' },
       { text: 'Turbo Air Knife Dryer', link: '/en/products/filling/turbo-air-knife-dryer' },
       { text: 'Spider Arm Bottle Dryer', link: '/en/products/filling/spider-arm-bottle-dryer' }
     ]
@@ -272,7 +272,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Labeling Machine Series',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/labeling/' },
+      { text: 'Series Overview', link: '/en/solutions/labeling' },
       { text: 'Double Label Automatic Labeling Machine', link: '/en/products/filling/double-label-automatic-labeling-machine' },
       { text: 'DF-T200 Round Bottle Labeler', link: '/en/products/filling/df-t200-round-bottle-labeler' },
       { text: 'Self-adhesive Labeling Machine', link: '/en/products/filling/self-adhesive-labeling-machine' }
@@ -282,7 +282,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Laser Coding Machine Series',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/laser-coding/' },
+      { text: 'Series Overview', link: '/en/solutions/laser-coding' },
       { text: 'Fiber Laser Marking Machine', link: '/en/products/filling/fiber-laser-marking-machine' },
       { text: 'CO2 Laser Marking Machine', link: '/en/products/filling/co2-laser-marking-machine' }
     ]
@@ -291,7 +291,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Packing and Palletizing',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/packing-palletizing/' },
+      { text: 'Series Overview', link: '/en/solutions/packing-palletizing' },
       { text: 'Case Erector Packing Machine', link: '/en/products/filling/case-erector-packing-machine' },
       { text: 'Carton Sealing Machine', link: '/en/products/filling/carton-sealing-machine' },
       { text: 'Robot Palletizer', link: '/en/products/filling/robot-palletizer' },
@@ -302,7 +302,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Fruit and Vegetable Pre-processing Equipment',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/fruit-veg-processing/' },
+      { text: 'Series Overview', link: '/en/solutions/fruit-veg-processing' },
       { text: 'Fruit Elevator', link: '/en/products/filling/fruit-elevator' }
     ]
   },
@@ -310,7 +310,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Filtering Machine Series',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/filtering/' },
+      { text: 'Series Overview', link: '/en/solutions/filtering' },
       { text: 'Filtration Equipment Overview', link: '/en/products/filtration-equipment' },
       { text: 'Pneumatic Filter Press', link: '/en/products/pneumatic-filter-press' },
       { text: 'Post-treatment Equipment', link: '/en/products/post-treatment' }
@@ -320,7 +320,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Brewing Equipment Series',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/brewing/' },
+      { text: 'Series Overview', link: '/en/solutions/brewing' },
       { text: 'Wine Rinsing Filling Corking Monoblock', link: '/en/products/filling/wine-rinsing-filling-corking-monoblock' },
       { text: 'Filling & Corking Monoblock', link: '/en/products/filling/filling-corking-monoblock' },
       {
@@ -345,7 +345,7 @@ const enFillingSeriesSidebarItems = [
     text: 'Dairy Processing Equipment',
     collapsed: true,
     items: [
-      { text: 'Series Overview', link: '/en/solutions/dairy-processing/' },
+      { text: 'Series Overview', link: '/en/solutions/dairy-processing' },
       { text: 'Pasteurization Processing Line', link: '/en/products/filling/pasteurization-processing-line' }
     ]
   }
@@ -366,7 +366,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Серия машин для мытья бутылок',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/bottle-washing/' },
+      { text: 'Обзор серии', link: '/ru/solutions/bottle-washing' },
       { text: 'Роторная моечная машина', link: '/ru/products/filling/rotary-bottle-washer' },
       { text: 'Шестиколесная моечная машина', link: '/ru/products/filling/six-wheel-bottle-washer' },
       { text: 'Цепная моечная машина', link: '/ru/products/filling/chain-bottle-washer' },
@@ -378,7 +378,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Серия наливных машин',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/filling/' },
+      { text: 'Обзор серии', link: '/ru/solutions/filling' },
       { text: 'Интеллектуальная разливочная машина', link: '/ru/products/filling/smart-filling-machine' },
       { text: 'Высокоточная разливочная машина', link: '/ru/products/filling/high-precision-filling-machine' },
       { text: 'Интеллектуальная дозировочная машина', link: '/ru/products/filling/intelligent-quantitative-filling-machine' },
@@ -392,7 +392,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Серия машин для световой инспекции',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/light-inspection/' },
+      { text: 'Обзор серии', link: '/ru/solutions/light-inspection' },
       { text: 'Машина световой инспекции', link: '/ru/products/filling/light-inspection-machine' }
     ]
   },
@@ -400,7 +400,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Серия укупорочных машин',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/sealing/' },
+      { text: 'Обзор серии', link: '/ru/solutions/sealing' },
       { text: 'Машина прессования пластиковых крышек', link: '/ru/products/filling/plastic-cap-pressing-machine' },
       { text: 'Пневматическая укупорочная машина', link: '/ru/products/filling/pneumatic-capping-machine' },
       { text: 'Укупорочная машина с защитой от вскрытия', link: '/ru/products/filling/anti-theft-cap-sealing-machine' },
@@ -412,7 +412,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Серия машин для укупоривания пробками',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/corking/' },
+      { text: 'Обзор серии', link: '/ru/solutions/corking' },
       { text: 'Автоматическая машина для пробок', link: '/ru/products/filling/automatic-corking-machine' },
       { text: 'Полуавтоматическая машина для пробок', link: '/ru/products/filling/semi-automatic-corking-machine' },
       { text: 'Ручная машина для пробок', link: '/ru/products/filling/manual-corking-machine' }
@@ -422,7 +422,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Серия машин для усадки колпачков',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/cap-shrinking/' },
+      { text: 'Обзор серии', link: '/ru/solutions/cap-shrinking' },
       { text: 'Многоголовочная термоусадочная машина', link: '/ru/products/filling/multi-head-cap-shrinking-machine' },
       { text: 'Одноголовочная термоусадочная машина', link: '/ru/products/filling/single-head-cap-shrinking-machine' },
       { text: 'Машина закатки и усадки колпачков', link: '/ru/products/filling/cap-rolling-shrinking-machine' }
@@ -432,7 +432,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Серия сушильных машин',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/drying/' },
+      { text: 'Обзор серии', link: '/ru/solutions/drying' },
       { text: 'Турбо-сушилка воздушными ножами', link: '/ru/products/filling/turbo-air-knife-dryer' },
       { text: 'Сушилка бутылок с паукообразными рычагами', link: '/ru/products/filling/spider-arm-bottle-dryer' }
     ]
@@ -441,7 +441,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Серия этикетировочных машин',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/labeling/' },
+      { text: 'Обзор серии', link: '/ru/solutions/labeling' },
       { text: 'Автоматическая двуэтикеточная машина', link: '/ru/products/filling/double-label-automatic-labeling-machine' },
       { text: 'Этикетировщик круглых бутылок DF-T200', link: '/ru/products/filling/df-t200-round-bottle-labeler' },
       { text: 'Машина самоклеящейся этикетки', link: '/ru/products/filling/self-adhesive-labeling-machine' }
@@ -451,7 +451,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Серия лазерных кодировщиков',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/laser-coding/' },
+      { text: 'Обзор серии', link: '/ru/solutions/laser-coding' },
       { text: 'Волоконный лазерный маркиратор', link: '/ru/products/filling/fiber-laser-marking-machine' },
       { text: 'CO2 лазерный маркиратор', link: '/ru/products/filling/co2-laser-marking-machine' }
     ]
@@ -460,7 +460,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Упаковка и паллетизация',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/packing-palletizing/' },
+      { text: 'Обзор серии', link: '/ru/solutions/packing-palletizing' },
       { text: 'Машина формирования коробов', link: '/ru/products/filling/case-erector-packing-machine' },
       { text: 'Машина заклейки коробов', link: '/ru/products/filling/carton-sealing-machine' },
       { text: 'Робот-паллетайзер', link: '/ru/products/filling/robot-palletizer' },
@@ -471,7 +471,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Оборудование для предварительной обработки фруктов и овощей',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/fruit-veg-processing/' },
+      { text: 'Обзор серии', link: '/ru/solutions/fruit-veg-processing' },
       { text: 'Подъемник для фруктов', link: '/ru/products/filling/fruit-elevator' }
     ]
   },
@@ -479,7 +479,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Серия фильтровальных машин',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/filtering/' },
+      { text: 'Обзор серии', link: '/ru/solutions/filtering' },
       { text: 'Обзор фильтрационного оборудования', link: '/ru/products/filtration-equipment' },
       { text: 'Пневматический фильтр-пресс', link: '/ru/products/pneumatic-filter-press' },
       { text: 'Оборудование постобработки', link: '/ru/products/post-treatment' }
@@ -489,7 +489,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Оборудование для пивоварения',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/brewing/' },
+      { text: 'Обзор серии', link: '/ru/solutions/brewing' },
       { text: 'Винный моноблок ополаскивания, розлива и укупорки', link: '/ru/products/filling/wine-rinsing-filling-corking-monoblock' },
       { text: 'Моноблок розлива и укупорки', link: '/ru/products/filling/filling-corking-monoblock' },
       {
@@ -514,7 +514,7 @@ const ruFillingSeriesSidebarItems = [
     text: 'Оборудование для молочной промышленности',
     collapsed: true,
     items: [
-      { text: 'Обзор серии', link: '/ru/solutions/dairy-processing/' },
+      { text: 'Обзор серии', link: '/ru/solutions/dairy-processing' },
       { text: 'Линия пастеризации', link: '/ru/products/filling/pasteurization-processing-line' }
     ]
   }
@@ -535,7 +535,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Série de machines à laver les bouteilles',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/bottle-washing/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/bottle-washing' },
       { text: 'Laveuse rotative', link: '/fr/products/filling/rotary-bottle-washer' },
       { text: 'Laveuse à six roues', link: '/fr/products/filling/six-wheel-bottle-washer' },
       { text: 'Laveuse à chaîne', link: '/fr/products/filling/chain-bottle-washer' },
@@ -547,7 +547,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Série de machines de remplissage',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/filling/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/filling' },
       { text: 'Machine de remplissage intelligente', link: '/fr/products/filling/smart-filling-machine' },
       { text: 'Machine de remplissage haute précision', link: '/fr/products/filling/high-precision-filling-machine' },
       { text: 'Machine de dosage intelligente', link: '/fr/products/filling/intelligent-quantitative-filling-machine' },
@@ -561,7 +561,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Série de machines d\'inspection lumineuse',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/light-inspection/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/light-inspection' },
       { text: 'Machine d\'inspection lumineuse', link: '/fr/products/filling/light-inspection-machine' }
     ]
   },
@@ -569,7 +569,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Série de machines de scellement',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/sealing/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/sealing' },
       { text: 'Machine de pressage de capsules plastiques', link: '/fr/products/filling/plastic-cap-pressing-machine' },
       { text: 'Machine de capsulage pneumatique', link: '/fr/products/filling/pneumatic-capping-machine' },
       { text: 'Machine de scellage anti-effraction', link: '/fr/products/filling/anti-theft-cap-sealing-machine' },
@@ -581,7 +581,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Série de machines de bouchage',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/corking/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/corking' },
       { text: 'Machine de bouchage automatique', link: '/fr/products/filling/automatic-corking-machine' },
       { text: 'Machine de bouchage semi-automatique', link: '/fr/products/filling/semi-automatic-corking-machine' },
       { text: 'Machine de bouchage manuelle', link: '/fr/products/filling/manual-corking-machine' }
@@ -591,7 +591,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Série de machines de rétrécissement de bouchons',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/cap-shrinking/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/cap-shrinking' },
       { text: 'Machine de rétrécissement multi-têtes', link: '/fr/products/filling/multi-head-cap-shrinking-machine' },
       { text: 'Machine de rétrécissement à une tête', link: '/fr/products/filling/single-head-cap-shrinking-machine' },
       { text: 'Machine de roulage et rétrécissement des capsules', link: '/fr/products/filling/cap-rolling-shrinking-machine' }
@@ -601,7 +601,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Série de machines de séchage',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/drying/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/drying' },
       { text: 'Sécheur turbo à couteaux d\'air', link: '/fr/products/filling/turbo-air-knife-dryer' },
       { text: 'Sécheur de bouteilles à bras araignée', link: '/fr/products/filling/spider-arm-bottle-dryer' }
     ]
@@ -610,7 +610,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Série de machines d\'étiquetage',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/labeling/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/labeling' },
       { text: 'Étiqueteuse automatique double étiquette', link: '/fr/products/filling/double-label-automatic-labeling-machine' },
       { text: 'Étiqueteuse de bouteilles rondes DF-T200', link: '/fr/products/filling/df-t200-round-bottle-labeler' },
       { text: 'Étiqueteuse auto-adhésive', link: '/fr/products/filling/self-adhesive-labeling-machine' }
@@ -620,7 +620,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Série de codeurs laser',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/laser-coding/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/laser-coding' },
       { text: 'Marqueuse laser à fibre', link: '/fr/products/filling/fiber-laser-marking-machine' },
       { text: 'Marqueuse laser CO2', link: '/fr/products/filling/co2-laser-marking-machine' }
     ]
@@ -629,7 +629,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Emballage et palettisation',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/packing-palletizing/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/packing-palletizing' },
       { text: 'Monteur de cartons', link: '/fr/products/filling/case-erector-packing-machine' },
       { text: 'Fermeuse de cartons', link: '/fr/products/filling/carton-sealing-machine' },
       { text: 'Palettiseur robotisé', link: '/fr/products/filling/robot-palletizer' },
@@ -640,7 +640,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Équipement de prétraitement des fruits et légumes',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/fruit-veg-processing/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/fruit-veg-processing' },
       { text: 'Élévateur à fruits', link: '/fr/products/filling/fruit-elevator' }
     ]
   },
@@ -648,7 +648,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Série de machines de filtration',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/filtering/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/filtering' },
       { text: 'Aperçu des équipements de filtration', link: '/fr/products/filtration-equipment' },
       { text: 'Presse-filtre pneumatique', link: '/fr/products/pneumatic-filter-press' },
       { text: 'Équipement de post-traitement', link: '/fr/products/post-treatment' }
@@ -658,7 +658,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Série d\'équipements de brassage',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/brewing/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/brewing' },
       { text: 'Monobloc rinçage-remplissage-bouchage pour vin', link: '/fr/products/filling/wine-rinsing-filling-corking-monoblock' },
       { text: 'Monobloc remplissage & bouchage', link: '/fr/products/filling/filling-corking-monoblock' },
       {
@@ -683,7 +683,7 @@ const frFillingSeriesSidebarItems = [
     text: 'Équipement de transformation laitière',
     collapsed: true,
     items: [
-      { text: 'Aperçu de la série', link: '/fr/solutions/dairy-processing/' },
+      { text: 'Aperçu de la série', link: '/fr/solutions/dairy-processing' },
       { text: 'Ligne de pasteurisation', link: '/fr/products/filling/pasteurization-processing-line' }
     ]
   }
@@ -704,7 +704,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Dòng máy rửa chai',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/bottle-washing/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/bottle-washing' },
       { text: 'Máy rửa chai dạng quay', link: '/vi/products/filling/rotary-bottle-washer' },
       { text: 'Máy rửa chai 6 bánh', link: '/vi/products/filling/six-wheel-bottle-washer' },
       { text: 'Máy rửa chai dạng xích', link: '/vi/products/filling/chain-bottle-washer' },
@@ -716,7 +716,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Dòng máy chiết rót',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/filling/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/filling' },
       { text: 'Máy chiết rót thông minh', link: '/vi/products/filling/smart-filling-machine' },
       { text: 'Máy chiết rót độ chính xác cao', link: '/vi/products/filling/high-precision-filling-machine' },
       { text: 'Máy định lượng thông minh', link: '/vi/products/filling/intelligent-quantitative-filling-machine' },
@@ -730,7 +730,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Dòng máy kiểm tra ánh sáng',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/light-inspection/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/light-inspection' },
       { text: 'Máy kiểm tra ánh sáng', link: '/vi/products/filling/light-inspection-machine' }
     ]
   },
@@ -738,7 +738,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Dòng máy đóng nắp',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/sealing/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/sealing' },
       { text: 'Máy ép nắp nhựa', link: '/vi/products/filling/plastic-cap-pressing-machine' },
       { text: 'Máy đóng nắp khí nén', link: '/vi/products/filling/pneumatic-capping-machine' },
       { text: 'Máy siết nắp chống giả', link: '/vi/products/filling/anti-theft-cap-sealing-machine' },
@@ -750,7 +750,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Dòng máy đóng nút bần',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/corking/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/corking' },
       { text: 'Máy đóng nút bần tự động', link: '/vi/products/filling/automatic-corking-machine' },
       { text: 'Máy đóng nút bần bán tự động', link: '/vi/products/filling/semi-automatic-corking-machine' },
       { text: 'Máy đóng nút bần thủ công', link: '/vi/products/filling/manual-corking-machine' }
@@ -760,7 +760,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Dòng máy co màng nắp',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/cap-shrinking/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/cap-shrinking' },
       { text: 'Máy co màng nắp đa đầu', link: '/vi/products/filling/multi-head-cap-shrinking-machine' },
       { text: 'Máy co màng nắp một đầu', link: '/vi/products/filling/single-head-cap-shrinking-machine' },
       { text: 'Máy lăn nắp & co màng', link: '/vi/products/filling/cap-rolling-shrinking-machine' }
@@ -770,7 +770,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Dòng máy sấy',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/drying/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/drying' },
       { text: 'Máy sấy dao gió turbo', link: '/vi/products/filling/turbo-air-knife-dryer' },
       { text: 'Máy sấy chai tay nhện', link: '/vi/products/filling/spider-arm-bottle-dryer' }
     ]
@@ -779,7 +779,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Dòng máy dán nhãn',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/labeling/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/labeling' },
       { text: 'Máy dán nhãn tự động 2 nhãn', link: '/vi/products/filling/double-label-automatic-labeling-machine' },
       { text: 'Máy dán nhãn chai tròn DF-T200', link: '/vi/products/filling/df-t200-round-bottle-labeler' },
       { text: 'Máy dán nhãn tự dính', link: '/vi/products/filling/self-adhesive-labeling-machine' }
@@ -789,7 +789,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Dòng máy khắc mã laser',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/laser-coding/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/laser-coding' },
       { text: 'Máy khắc laser sợi quang', link: '/vi/products/filling/fiber-laser-marking-machine' },
       { text: 'Máy khắc laser CO2', link: '/vi/products/filling/co2-laser-marking-machine' }
     ]
@@ -798,7 +798,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Đóng thùng và xếp pallet',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/packing-palletizing/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/packing-palletizing' },
       { text: 'Máy dựng thùng carton', link: '/vi/products/filling/case-erector-packing-machine' },
       { text: 'Máy dán kín thùng carton', link: '/vi/products/filling/carton-sealing-machine' },
       { text: 'Robot xếp pallet', link: '/vi/products/filling/robot-palletizer' },
@@ -809,7 +809,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Thiết bị tiền xử lý rau quả',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/fruit-veg-processing/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/fruit-veg-processing' },
       { text: 'Máy nâng trái cây', link: '/vi/products/filling/fruit-elevator' }
     ]
   },
@@ -817,7 +817,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Dòng máy lọc',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/filtering/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/filtering' },
       { text: 'Tổng quan thiết bị lọc', link: '/vi/products/filtration-equipment' },
       { text: 'Máy lọc ép khí nén', link: '/vi/products/pneumatic-filter-press' },
       { text: 'Thiết bị hậu xử lý', link: '/vi/products/post-treatment' }
@@ -827,7 +827,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Dòng thiết bị nấu bia',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/brewing/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/brewing' },
       { text: 'Monoblock rửa-chiết rót-đóng nút cho rượu vang', link: '/vi/products/filling/wine-rinsing-filling-corking-monoblock' },
       { text: 'Monoblock chiết rót & đóng nút', link: '/vi/products/filling/filling-corking-monoblock' },
       {
@@ -852,7 +852,7 @@ const viFillingSeriesSidebarItems = [
     text: 'Thiết bị chế biến sữa',
     collapsed: true,
     items: [
-      { text: 'Tổng quan dòng', link: '/vi/solutions/dairy-processing/' },
+      { text: 'Tổng quan dòng', link: '/vi/solutions/dairy-processing' },
       { text: 'Dây chuyền thanh trùng', link: '/vi/products/filling/pasteurization-processing-line' }
     ]
   }
@@ -873,7 +873,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'বোতল ধোয়ার মেশিন সিরিজ',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/bottle-washing/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/bottle-washing' },
       { text: 'রোটারি বোতল ধোয়ার মেশিন', link: '/bn/products/filling/rotary-bottle-washer' },
       { text: 'ছয় চাকা বোতল ধোয়ার মেশিন', link: '/bn/products/filling/six-wheel-bottle-washer' },
       { text: 'চেইন বোতল ধোয়ার মেশিন', link: '/bn/products/filling/chain-bottle-washer' },
@@ -885,7 +885,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'ফিলিং মেশিন সিরিজ',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/filling/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/filling' },
       { text: 'স্মার্ট ফিলিং মেশিন', link: '/bn/products/filling/smart-filling-machine' },
       { text: 'হাই-প্রিসিশন ফিলিং মেশিন', link: '/bn/products/filling/high-precision-filling-machine' },
       { text: 'ইন্টেলিজেন্ট কোয়ান্টিটেটিভ ফিলিং মেশিন', link: '/bn/products/filling/intelligent-quantitative-filling-machine' },
@@ -899,7 +899,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'আলো পরিদর্শন মেশিন সিরিজ',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/light-inspection/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/light-inspection' },
       { text: 'লাইট ইন্সপেকশন মেশিন', link: '/bn/products/filling/light-inspection-machine' }
     ]
   },
@@ -907,7 +907,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'সিলিং মেশিন সিরিজ',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/sealing/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/sealing' },
       { text: 'প্লাস্টিক ক্যাপ প্রেসিং মেশিন', link: '/bn/products/filling/plastic-cap-pressing-machine' },
       { text: 'পনিউম্যাটিক ক্যাপিং মেশিন', link: '/bn/products/filling/pneumatic-capping-machine' },
       { text: 'অ্যান্টি-থেফট ক্যাপ সিলিং মেশিন', link: '/bn/products/filling/anti-theft-cap-sealing-machine' },
@@ -919,7 +919,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'কর্কিং মেশিন সিরিজ',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/corking/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/corking' },
       { text: 'অটোম্যাটিক কর্কিং মেশিন', link: '/bn/products/filling/automatic-corking-machine' },
       { text: 'সেমি-অটোম্যাটিক কর্কিং মেশিন', link: '/bn/products/filling/semi-automatic-corking-machine' },
       { text: 'ম্যানুয়াল কর্কিং মেশিন', link: '/bn/products/filling/manual-corking-machine' }
@@ -929,7 +929,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'ক্যাপ সঙ্কুচিত মেশিন সিরিজ',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/cap-shrinking/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/cap-shrinking' },
       { text: 'মাল্টি-হেড ক্যাপ শ্রিংকিং মেশিন', link: '/bn/products/filling/multi-head-cap-shrinking-machine' },
       { text: 'সিঙ্গেল-হেড ক্যাপ শ্রিংকিং মেশিন', link: '/bn/products/filling/single-head-cap-shrinking-machine' },
       { text: 'ক্যাপ রোলিং শ্রিংকিং মেশিন', link: '/bn/products/filling/cap-rolling-shrinking-machine' }
@@ -939,7 +939,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'শুকানোর মেশিন সিরিজ',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/drying/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/drying' },
       { text: 'টার্বো এয়ার নাইফ ড্রায়ার', link: '/bn/products/filling/turbo-air-knife-dryer' },
       { text: 'স্পাইডার আর্ম বোতল ড্রায়ার', link: '/bn/products/filling/spider-arm-bottle-dryer' }
     ]
@@ -948,7 +948,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'লেবেলিং মেশিন সিরিজ',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/labeling/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/labeling' },
       { text: 'ডাবল লেবেল অটোম্যাটিক লেবেলিং মেশিন', link: '/bn/products/filling/double-label-automatic-labeling-machine' },
       { text: 'DF-T200 রাউন্ড বোতল লেবেলার', link: '/bn/products/filling/df-t200-round-bottle-labeler' },
       { text: 'সেলফ-অ্যাডহেসিভ লেবেলিং মেশিন', link: '/bn/products/filling/self-adhesive-labeling-machine' }
@@ -958,7 +958,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'লেজার কোডিং মেশিন সিরিজ',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/laser-coding/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/laser-coding' },
       { text: 'ফাইবার লেজার মার্কিং মেশিন', link: '/bn/products/filling/fiber-laser-marking-machine' },
       { text: 'CO2 লেজার মার্কিং মেশিন', link: '/bn/products/filling/co2-laser-marking-machine' }
     ]
@@ -967,7 +967,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'প্যাকিং এবং প্যালেটাইজিং',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/packing-palletizing/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/packing-palletizing' },
       { text: 'কার্টন ফর্মিং মেশিন', link: '/bn/products/filling/case-erector-packing-machine' },
       { text: 'কার্টন সিলিং মেশিন', link: '/bn/products/filling/carton-sealing-machine' },
       { text: 'রোবট প্যালেটাইজার', link: '/bn/products/filling/robot-palletizer' },
@@ -978,7 +978,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'ফল এবং সবজি প্রাক-প্রক্রিয়াকরণ যন্ত্রপাতি',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/fruit-veg-processing/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/fruit-veg-processing' },
       { text: 'ফল উত্তোলক', link: '/bn/products/filling/fruit-elevator' }
     ]
   },
@@ -986,7 +986,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'ফিল্টারিং মেশিন সিরিজ',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/filtering/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/filtering' },
       { text: 'ফিল্টারিং সরঞ্জাম ওভারভিউ', link: '/bn/products/filtration-equipment' },
       { text: 'পনিউম্যাটিক ফিল্টার প্রেস', link: '/bn/products/pneumatic-filter-press' },
       { text: 'পোস্ট-ট্রিটমেন্ট সরঞ্জাম', link: '/bn/products/post-treatment' }
@@ -996,7 +996,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'ব্রিউইং ইকুইপমেন্ট সিরিজ',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/brewing/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/brewing' },
       { text: 'ওয়াইন রিন্সিং-ফিলিং-কর্কিং মনোব্লক', link: '/bn/products/filling/wine-rinsing-filling-corking-monoblock' },
       { text: 'ফিলিং ও কর্কিং মনোব্লক', link: '/bn/products/filling/filling-corking-monoblock' },
       {
@@ -1021,7 +1021,7 @@ const bnFillingSeriesSidebarItems = [
     text: 'দুগ্ধ প্রক্রিয়াকরণ যন্ত্রপাতি',
     collapsed: true,
     items: [
-      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/dairy-processing/' },
+      { text: 'সিরিজ ওভারভিউ', link: '/bn/solutions/dairy-processing' },
       { text: 'পাস্তুরাইজেশন প্রসেসিং লাইন', link: '/bn/products/filling/pasteurization-processing-line' }
     ]
   }
@@ -2839,7 +2839,7 @@ const buildPageHeadTags = (pageData) => {
       ['meta', {
         name: 'robots',
         content: shouldNoindex
-          ? 'noindex, nofollow'
+          ? 'noindex, follow'
           : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
       }],
       // Preload LCP image on locale home pages
@@ -3117,7 +3117,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Products',
               collapsed: false,
               items: [
-                { text: 'Product Overview', link: '/en/products/' },
+                { text: 'Product Overview', link: '/en/products' },
                 {
                   text: '300 Series',
                   collapsed: true,
@@ -3184,7 +3184,7 @@ s0.parentNode.insertBefore(s1,s0);
                   items: [
                     { text: 'Overview', link: '/en/products/filtration-equipment' },
                     { text: 'Pneumatic Filter Press', link: '/en/products/pneumatic-filter-press' },
-                    { text: 'Filtering Machine Series', link: '/en/solutions/filtering/' }
+                    { text: 'Filtering Machine Series', link: '/en/solutions/filtering' }
                   ]
                 },
                 {
@@ -3206,7 +3206,7 @@ s0.parentNode.insertBefore(s1,s0);
                       text: 'Brewing Equipment Series',
                       collapsed: true,
                       items: [
-                        { text: 'Series Page', link: '/en/solutions/brewing/' },
+                        { text: 'Series Page', link: '/en/solutions/brewing' },
                         {
                           text: 'Low Vacuum Filling Machine',
                           collapsed: true,
@@ -3261,7 +3261,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Solutions',
               collapsed: false,
               items: [
-                { text: 'Solutions Overview', link: '/en/solutions/' },
+                { text: 'Solutions Overview', link: '/en/solutions' },
                 { text: 'Production Lines Overview', link: '/en/solutions/production-lines' },
                 {
                   text: 'By Oil Type',
@@ -3338,7 +3338,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'About Us',
               collapsed: false,
               items: [
-                { text: 'Company Profile', link: '/en/about/' },
+                { text: 'Company Profile', link: '/en/about' },
                 { text: 'Corporate Culture', link: '/en/about/culture' },
                 { text: 'Development History', link: '/en/about/history' },
                 { text: 'Honors and Qualifications', link: '/en/about/honors' },
@@ -3351,7 +3351,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Company Advantages',
               collapsed: false,
               items: [
-                { text: 'Advantages Overview', link: '/en/advantages/' },
+                { text: 'Advantages Overview', link: '/en/advantages' },
                 { text: 'Technological Innovation', link: '/en/advantages/innovation' },
                 { text: 'Quality Assurance', link: '/en/advantages/quality' },
                 { text: 'Service and Support', link: '/en/advantages/service' },
@@ -3364,7 +3364,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'News',
               collapsed: false,
               items: [
-                { text: 'News Center', link: '/en/news/' },
+                { text: 'News Center', link: '/en/news' },
                 { text: 'Company News', link: '/en/news/company' },
                 { text: 'Industry News', link: '/en/news/industry' },
                 {
@@ -3417,7 +3417,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: '产品',
               collapsed: false,
               items: [
-                { text: '产品概览', link: '/zh/products/' },
+                { text: '产品概览', link: '/zh/products' },
                 {
                   text: '300系列',
                   collapsed: true,
@@ -3484,7 +3484,7 @@ s0.parentNode.insertBefore(s1,s0);
                   items: [
                     { text: '概述', link: '/zh/products/filtration-equipment' },
                     { text: '气动千层滤油机', link: '/zh/products/pneumatic-filter-press' },
-                    { text: '过滤机系列', link: '/zh/solutions/filtering/' }
+                    { text: '过滤机系列', link: '/zh/solutions/filtering' }
                   ]
                 },
                 {
@@ -3570,7 +3570,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: '解决方案',
               collapsed: false,
               items: [
-                { text: '方案概览', link: '/zh/solutions/' },
+                { text: '方案概览', link: '/zh/solutions' },
                 { text: '生产线', link: '/zh/solutions/production-lines' },
                 {
                   text: '油料解决方案',
@@ -3645,7 +3645,7 @@ s0.parentNode.insertBefore(s1,s0);
                   text: '提升输送设备',
                   collapsed: true,
                   items: [
-                    { text: '提升机专题概览', link: '/zh/solutions/elevator-systems/' },
+                    { text: '提升机专题概览', link: '/zh/solutions/elevator-systems' },
                     { text: 'TD 型皮带斗式提升机', link: '/zh/solutions/elevator-systems/td-belt-bucket-elevator' },
                     { text: 'NE 型板链斗式提升机', link: '/zh/solutions/elevator-systems/ne-plate-chain-bucket-elevator' },
                     { text: 'TH 型环链斗式提升机', link: '/zh/solutions/elevator-systems/th-ring-chain-bucket-elevator' },
@@ -3666,7 +3666,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: '关于我们',
               collapsed: false,
               items: [
-                { text: '公司简介', link: '/zh/about/' },
+                { text: '公司简介', link: '/zh/about' },
                 { text: '企业文化', link: '/zh/about/culture' },
                 { text: '发展历程', link: '/zh/about/history' },
                 { text: '荣誉资质', link: '/zh/about/honors' },
@@ -3679,7 +3679,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: '公司优势',
               collapsed: false,
               items: [
-                { text: '优势概览', link: '/zh/advantages/' },
+                { text: '优势概览', link: '/zh/advantages' },
                 { text: '技术创新', link: '/zh/advantages/innovation' },
                 { text: '质量保证', link: '/zh/advantages/quality' },
                 { text: '服务支持', link: '/zh/advantages/service' },
@@ -3692,7 +3692,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: '新闻资讯',
               collapsed: false,
               items: [
-                { text: '新闻中心', link: '/zh/news/' },
+                { text: '新闻中心', link: '/zh/news' },
                 { text: '公司新闻', link: '/zh/news/company' },
                 { text: '行业资讯', link: '/zh/news/industry' },
                 {
@@ -3749,7 +3749,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Products',
               collapsed: false,
               items: [
-                { text: 'Product Overview', link: '/en/products/' },
+                { text: 'Product Overview', link: '/en/products' },
                 {
                   text: '300 Series',
                   collapsed: true,
@@ -3816,7 +3816,7 @@ s0.parentNode.insertBefore(s1,s0);
                   items: [
                     { text: 'Overview', link: '/en/products/filtration-equipment' },
                     { text: 'Pneumatic Filter Press', link: '/en/products/pneumatic-filter-press' },
-                    { text: 'Filtering Machine Series', link: '/en/solutions/filtering/' }
+                    { text: 'Filtering Machine Series', link: '/en/solutions/filtering' }
                   ]
                 },
                 {
@@ -3838,7 +3838,7 @@ s0.parentNode.insertBefore(s1,s0);
                       text: 'Brewing Equipment Series',
                       collapsed: true,
                       items: [
-                        { text: 'Series Page', link: '/en/solutions/brewing/' },
+                        { text: 'Series Page', link: '/en/solutions/brewing' },
                         {
                           text: 'Low Vacuum Filling Machine',
                           collapsed: true,
@@ -3912,7 +3912,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Solutions',
               collapsed: false,
               items: [
-                { text: 'Solutions Overview', link: '/en/solutions/' },
+                { text: 'Solutions Overview', link: '/en/solutions' },
                 { text: 'Production Lines Overview', link: '/en/solutions/production-lines' },
                 {
                   text: 'By Oil Type',
@@ -3985,7 +3985,7 @@ s0.parentNode.insertBefore(s1,s0);
                   text: 'Elevators & Conveyors',
                   collapsed: true,
                   items: [
-                    { text: 'Elevator Series Overview', link: '/en/solutions/elevator-systems/' },
+                    { text: 'Elevator Series Overview', link: '/en/solutions/elevator-systems' },
                     { text: 'TD Belt Bucket Elevator', link: '/en/solutions/elevator-systems/td-belt-bucket-elevator' },
                     { text: 'NE Plate-Chain Bucket Elevator', link: '/en/solutions/elevator-systems/ne-plate-chain-bucket-elevator' },
                     { text: 'TH Ring-Chain Bucket Elevator', link: '/en/solutions/elevator-systems/th-ring-chain-bucket-elevator' },
@@ -4006,7 +4006,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'About Us',
               collapsed: false,
               items: [
-                { text: 'Company Profile', link: '/en/about/' },
+                { text: 'Company Profile', link: '/en/about' },
                 { text: 'Corporate Culture', link: '/en/about/culture' },
                 { text: 'Development History', link: '/en/about/history' },
                 { text: 'Honors and Qualifications', link: '/en/about/honors' },
@@ -4019,7 +4019,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Company Advantages',
               collapsed: false,
               items: [
-                { text: 'Advantages Overview', link: '/en/advantages/' },
+                { text: 'Advantages Overview', link: '/en/advantages' },
                 { text: 'Technological Innovation', link: '/en/advantages/innovation' },
                 { text: 'Quality Assurance', link: '/en/advantages/quality' },
                 { text: 'Service and Support', link: '/en/advantages/service' },
@@ -4032,7 +4032,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'News',
               collapsed: false,
               items: [
-                { text: 'News Center', link: '/en/news/' },
+                { text: 'News Center', link: '/en/news' },
                 { text: 'Company News', link: '/en/news/company' },
                 { text: 'Industry News', link: '/en/news/industry' },
                 { text: 'Technical Knowledge', link: '/en/news/technology' }
@@ -4060,7 +4060,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Продукты и',
               collapsed: false,
               items: [
-                { text: 'Обзор продукции и', link: '/ru/products/' },
+                { text: 'Обзор продукции и', link: '/ru/products' },
                 {
                   text: 'Серия 300',
                   collapsed: true,
@@ -4132,7 +4132,7 @@ s0.parentNode.insertBefore(s1,s0);
                       text: 'Серия оборудования для пивоварения',
                       collapsed: true,
                       items: [
-                        { text: 'Страница серии', link: '/ru/solutions/brewing/' },
+                        { text: 'Страница серии', link: '/ru/solutions/brewing' },
                         {
                           text: 'Низковакуумная машина розлива',
                           collapsed: true,
@@ -4208,7 +4208,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Решения и',
               collapsed: false,
               items: [
-                { text: 'Обзор решений и', link: '/ru/solutions/' },
+                { text: 'Обзор решений и', link: '/ru/solutions' },
                 {
                   text: 'По типу масла',
                   collapsed: true,
@@ -4280,7 +4280,7 @@ s0.parentNode.insertBefore(s1,s0);
                   text: 'Элеваторы и конвейеры',
                   collapsed: true,
                   items: [
-                    { text: 'Обзор серии элеваторов', link: '/ru/solutions/elevator-systems/' },
+                    { text: 'Обзор серии элеваторов', link: '/ru/solutions/elevator-systems' },
                     { text: 'Ленточный ковшовый элеватор TD', link: '/ru/solutions/elevator-systems/td-belt-bucket-elevator' },
                     { text: 'Пластинчато-цепной элеватор NE', link: '/ru/solutions/elevator-systems/ne-plate-chain-bucket-elevator' },
                     { text: 'Круглозвенный элеватор TH', link: '/ru/solutions/elevator-systems/th-ring-chain-bucket-elevator' },
@@ -4301,7 +4301,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'О нас',
               collapsed: false,
               items: [
-                { text: 'Профиль компании', link: '/ru/about/' },
+                { text: 'Профиль компании', link: '/ru/about' },
                 { text: 'Корпоративная культура', link: '/ru/about/culture' },
                 { text: 'История развития', link: '/ru/about/history' },
                 { text: 'Награды и квалификации', link: '/ru/about/honors' },
@@ -4314,7 +4314,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Преимущества компании',
               collapsed: false,
               items: [
-                { text: 'Обзор преимуществ', link: '/ru/advantages/' },
+                { text: 'Обзор преимуществ', link: '/ru/advantages' },
                 { text: 'Технологические инновации', link: '/ru/advantages/innovation' },
                 { text: 'Гарантия качества', link: '/ru/advantages/quality' },
                 { text: 'Сервис и поддержка', link: '/ru/advantages/service' },
@@ -4327,7 +4327,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Новости',
               collapsed: false,
               items: [
-                { text: 'Новостной центр', link: '/ru/news/' },
+                { text: 'Новостной центр', link: '/ru/news' },
                 { text: 'Новости компании', link: '/ru/news/company' },
                 { text: 'Индустриальные новости', link: '/ru/news/industry' },
                 {
@@ -4384,7 +4384,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Produits & Prix',
               collapsed: false,
               items: [
-                { text: 'Aperçu produits', link: '/fr/products/' },
+                { text: 'Aperçu produits', link: '/fr/products' },
                 {
                   text: 'Série 300 (prix)',
                   collapsed: true,
@@ -4456,7 +4456,7 @@ s0.parentNode.insertBefore(s1,s0);
                       text: 'Série d\'équipements de brassage',
                       collapsed: true,
                       items: [
-                        { text: 'Page série', link: '/fr/solutions/brewing/' },
+                        { text: 'Page série', link: '/fr/solutions/brewing' },
                         {
                           text: 'Machine de remplissage sous faible vide',
                           collapsed: true,
@@ -4532,7 +4532,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Solutions',
               collapsed: false,
               items: [
-                { text: 'Aperçu des solutions', link: '/fr/solutions/' },
+                { text: 'Aperçu des solutions', link: '/fr/solutions' },
                 {
                   text: 'Par type d\'huile',
                   collapsed: true,
@@ -4604,7 +4604,7 @@ s0.parentNode.insertBefore(s1,s0);
                   text: 'Élévateurs et convoyeurs',
                   collapsed: true,
                   items: [
-                    { text: 'Aperçu de la série d’élévateurs', link: '/fr/solutions/elevator-systems/' },
+                    { text: 'Aperçu de la série d’élévateurs', link: '/fr/solutions/elevator-systems' },
                     { text: 'Élévateur à godets à bande TD', link: '/fr/solutions/elevator-systems/td-belt-bucket-elevator' },
                     { text: 'Élévateur à godets à chaîne NE', link: '/fr/solutions/elevator-systems/ne-plate-chain-bucket-elevator' },
                     { text: 'Élévateur à godets à chaîne TH', link: '/fr/solutions/elevator-systems/th-ring-chain-bucket-elevator' },
@@ -4625,7 +4625,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'À propos',
               collapsed: false,
               items: [
-                { text: 'Profil de l\'entreprise', link: '/fr/about/' },
+                { text: 'Profil de l\'entreprise', link: '/fr/about' },
                 { text: 'Culture d\'entreprise', link: '/fr/about/culture' },
                 { text: 'Historique de développement', link: '/fr/about/history' },
                 { text: 'Honneurs et qualifications', link: '/fr/about/honors' },
@@ -4638,7 +4638,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Avantages de l\'entreprise',
               collapsed: false,
               items: [
-                { text: 'Aperçu des avantages', link: '/fr/advantages/' },
+                { text: 'Aperçu des avantages', link: '/fr/advantages' },
                 { text: 'Innovation technologique', link: '/fr/advantages/innovation' },
                 { text: 'Garantie de qualité', link: '/fr/advantages/quality' },
                 { text: 'Service et support', link: '/fr/advantages/service' },
@@ -4651,7 +4651,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Actualités',
               collapsed: false,
               items: [
-                { text: 'Centre d\'actualités', link: '/fr/news/' },
+                { text: 'Centre d\'actualités', link: '/fr/news' },
                 { text: 'Actualités de l\'entreprise', link: '/fr/news/company' },
                 { text: 'Actualités de l\'industrie', link: '/fr/news/industry' },
                 {
@@ -4708,7 +4708,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Sản phẩm',
               collapsed: false,
               items: [
-                { text: 'Tổng quan sản phẩm', link: '/vi/products/' },
+                { text: 'Tổng quan sản phẩm', link: '/vi/products' },
                 {
                   text: 'Dòng 300',
                   collapsed: true,
@@ -4780,7 +4780,7 @@ s0.parentNode.insertBefore(s1,s0);
                       text: 'Dòng thiết bị brewing',
                       collapsed: true,
                       items: [
-                        { text: 'Trang series', link: '/vi/solutions/brewing/' },
+                        { text: 'Trang series', link: '/vi/solutions/brewing' },
                         {
                           text: 'Máy chiết rót chân không thấp',
                           collapsed: true,
@@ -4836,7 +4836,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Giải pháp',
               collapsed: false,
               items: [
-                { text: 'Tổng quan giải pháp', link: '/vi/solutions/' },
+                { text: 'Tổng quan giải pháp', link: '/vi/solutions' },
                 {
                   text: 'Theo loại dầu',
                   collapsed: true,
@@ -4858,7 +4858,7 @@ s0.parentNode.insertBefore(s1,s0);
                   text: 'Gàu tải & vít tải',
                   collapsed: true,
                   items: [
-                    { text: 'Tổng quan dòng gàu tải', link: '/vi/solutions/elevator-systems/' },
+                    { text: 'Tổng quan dòng gàu tải', link: '/vi/solutions/elevator-systems' },
                     { text: 'Gàu tải băng TD', link: '/vi/solutions/elevator-systems/td-belt-bucket-elevator' },
                     { text: 'Gàu tải xích bản NE', link: '/vi/solutions/elevator-systems/ne-plate-chain-bucket-elevator' },
                     { text: 'Gàu tải xích vòng TH', link: '/vi/solutions/elevator-systems/th-ring-chain-bucket-elevator' },
@@ -4879,7 +4879,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Về chúng tôi',
               collapsed: false,
               items: [
-                { text: 'Giới thiệu', link: '/vi/about/' },
+                { text: 'Giới thiệu', link: '/vi/about' },
                 { text: 'Văn hóa', link: '/vi/about/culture' },
                 { text: 'Lịch sử phát triển', link: '/vi/about/history' },
                 { text: 'Danh hiệu', link: '/vi/about/honors' },
@@ -4892,7 +4892,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Ưu điểm',
               collapsed: false,
               items: [
-                { text: 'Tổng quan', link: '/vi/advantages/' },
+                { text: 'Tổng quan', link: '/vi/advantages' },
                 { text: 'Đổi mới công nghệ', link: '/vi/advantages/innovation' },
                 { text: 'Chất lượng', link: '/vi/advantages/quality' },
                 { text: 'Dịch vụ', link: '/vi/advantages/service' },
@@ -4905,7 +4905,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'Tin tức',
               collapsed: false,
               items: [
-                { text: 'Tin tức', link: '/vi/news/' },
+                { text: 'Tin tức', link: '/vi/news' },
                 { text: 'Tin công ty', link: '/vi/news/company' },
                 { text: 'Tin ngành', link: '/vi/news/industry' },
                 {
@@ -4962,7 +4962,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'পণ্য ও দর',
               collapsed: false,
               items: [
-                { text: 'পণ্যের সারসংক্ষেপ ও দর', link: '/bn/products/' },
+                { text: 'পণ্যের সারসংক্ষেপ ও দর', link: '/bn/products' },
                 {
                   text: '৩০০ সিরিজ দর',
                   collapsed: true,
@@ -5034,7 +5034,7 @@ s0.parentNode.insertBefore(s1,s0);
                       text: 'ব্রুইং যন্ত্রপাতি সিরিজ',
                       collapsed: true,
                       items: [
-                        { text: 'সিরিজ পৃষ্ঠা', link: '/bn/solutions/brewing/' },
+                        { text: 'সিরিজ পৃষ্ঠা', link: '/bn/solutions/brewing' },
                         {
                           text: 'লো ভ্যাকুয়াম ফিলিং মেশিন',
                           collapsed: true,
@@ -5110,7 +5110,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'সমাধান ও দর',
               collapsed: false,
               items: [
-                { text: 'সমাধান ওভারভিউ ও দর', link: '/bn/solutions/' },
+                { text: 'সমাধান ওভারভিউ ও দর', link: '/bn/solutions' },
                 {
                   text: 'তেলের ধরন অনুসারে (দর)',
                   collapsed: true,
@@ -5182,7 +5182,7 @@ s0.parentNode.insertBefore(s1,s0);
                   text: 'এলিভেটর ও কনভেয়র',
                   collapsed: true,
                   items: [
-                    { text: 'এলিভেটর সিরিজ ওভারভিউ', link: '/bn/solutions/elevator-systems/' },
+                    { text: 'এলিভেটর সিরিজ ওভারভিউ', link: '/bn/solutions/elevator-systems' },
                     { text: 'TD বেল্ট বাকেট এলিভেটর', link: '/bn/solutions/elevator-systems/td-belt-bucket-elevator' },
                     { text: 'NE প্লেট-চেইন এলিভেটর', link: '/bn/solutions/elevator-systems/ne-plate-chain-bucket-elevator' },
                     { text: 'TH রিং-চেইন এলিভেটর', link: '/bn/solutions/elevator-systems/th-ring-chain-bucket-elevator' },
@@ -5203,7 +5203,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'আমাদের সম্পর্কে',
               collapsed: false,
               items: [
-                { text: 'কোমপানি প্রোফাইল', link: '/bn/about/' },
+                { text: 'কোমপানি প্রোফাইল', link: '/bn/about' },
                 { text: 'কর্পোরেট কালচার', link: '/bn/about/culture' },
                 { text: 'উন্নয়ন ইতিহাস', link: '/bn/about/history' },
                 { text: 'সম্মান এবং যোগ্যতা', link: '/bn/about/honors' },
@@ -5216,7 +5216,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'কোমপানির সুবিধাসমূহ',
               collapsed: false,
               items: [
-                { text: 'সুবিধা ওভারভিউ', link: '/bn/advantages/' },
+                { text: 'সুবিধা ওভারভিউ', link: '/bn/advantages' },
                 { text: 'প্রযুক্তিগত উদ্ভাবন', link: '/bn/advantages/innovation' },
                 { text: 'গুণমান নিশ্চিতি', link: '/bn/advantages/quality' },
                 { text: 'সেবা এবং সহায়তা', link: '/bn/advantages/service' },
@@ -5229,7 +5229,7 @@ s0.parentNode.insertBefore(s1,s0);
               text: 'সংবাদ',
               collapsed: false,
               items: [
-                { text: 'সংবাদ কেন্দ্র', link: '/bn/news/' },
+                { text: 'সংবাদ কেন্দ্র', link: '/bn/news' },
                 { text: 'কোমপানি সংবাদ', link: '/bn/news/company' },
                 { text: 'শিল্প সংবাদ', link: '/bn/news/industry' },
                 {

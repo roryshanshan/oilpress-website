@@ -15,11 +15,11 @@ import { onMounted } from 'vue'
 
 onMounted(() => {
   if (typeof window !== 'undefined' && (window.location.pathname === '/' || window.location.pathname === '')) {
-    window.location.replace('/en/')
+    window.location.replace('/en')
   }
 })
 </script>
 
 # Redirecting...
 
-Opening the English homepage at [/en/](/en/).
+Opening the English homepage at [/en](/en).

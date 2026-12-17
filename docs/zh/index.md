@@ -16,7 +16,7 @@ image: "/images/hero-oil-press.webp"
 </div>
 
 <div style="margin: 2rem 0;">
-  <iframe width="100%" height="500" src="https://www.youtube.com/embed/3uE1lah9Dpw?autoplay=1&mute=0"
+  <iframe width="100%" height="500" src="https://www.youtube.com/embed/3uE1lah9Dpw?rel=0"
           frameborder="0"
           loading="lazy"
           title="液压榨油机运行视频"

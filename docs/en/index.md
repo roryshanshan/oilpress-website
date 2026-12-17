@@ -1,14 +1,14 @@
 ---
 layout: home
-title: "Shengshi Hecheng Oil Press Machines | 6-Language Guide"
-description: "Shengshi Hecheng oil press machines and edible oil lines in English, Chinese, Russian, French, Vietnamese and Bengali: models and quotes."
+title: "Hydraulic Oil Press Manufacturer | Machines, Price & Quote"
+description: "Factory-direct 300-500 series hydraulic oil press machines and complete edible oil production lines. Compare models, get quotes and export support."
 keywords: hydraulic oil press price, hydraulic oil press manufacturer, oil press quote, oil press procurement, oil processing line supplier, factory direct, after-sales service, Shengshi Hecheng
 image: "/images/hero-oil-press.webp"
 ---
 
 <div style="text-align: center; margin: 2rem 0;">
   <h1 style="font-size: 2rem; font-weight: bold; color: var(--vp-c-brand); margin-bottom: 0.5rem;">
-    Oil Press Machines and Edible Oil Production Lines
+    Hydraulic Oil Press Machines and Edible Oil Production Lines
   </h1>
   <h2 style="font-size: 1.5rem; font-weight: 500; color: var(--vp-c-text-2);">
     Shandong Shengshi Hecheng Machinery Co., Ltd.
@@ -16,7 +16,7 @@ image: "/images/hero-oil-press.webp"
 </div>
 
 <div style="margin: 2rem 0;">
-  <iframe width="100%" height="500" src="https://www.youtube.com/embed/3uE1lah9Dpw?autoplay=1&mute=0"
+  <iframe width="100%" height="500" src="https://www.youtube.com/embed/3uE1lah9Dpw?rel=0"
           frameborder="0"
           loading="lazy"
           title="Hydraulic Oil Press Working Video"
