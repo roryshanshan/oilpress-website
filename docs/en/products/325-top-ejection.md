@@ -1,16 +1,16 @@
 ---
-title: "325 Top-Ejection Oil Press | Factory Price & Quote"
-description: "Model 325 top-ejection hydraulic press recovers oil from fried-chicken crumbs: 325 t force, 60 MPa, ~100 kg per barrel, cake pushed out of the barrel top."
-keywords: 325 top-ejection oil press, fried chicken crumbs oil recovery, KFC crumbs pressing machine, breading residue oil press, hydraulic oil recovery press
+title: "QL325 Top-Ejection Oil Press | Factory Price & Quote"
+description: "QL325 top-ejection hydraulic press recovers oil from fried-chicken crumbs: 325 t force, 60 MPa, ~100 kg per barrel, cake pushed out of the barrel top."
+keywords: QL325 top-ejection oil press, fried chicken crumbs oil recovery, KFC crumbs pressing machine, breading residue oil press, hydraulic oil recovery press
 image: "/images/kfc-press/hero_lineup.jpg"
 ---
-# <center>325 Top-Ejection Hydraulic Press — Oil Recovery from Fried-Chicken Crumbs</center>
+# <center>QL325 Top-Ejection Hydraulic Press — Oil Recovery from Fried-Chicken Crumbs</center>
 
-![Model 325 top-ejection hydraulic presses in a row](/images/kfc-press/hero_lineup.jpg)
+![QL325 top-ejection hydraulic presses in a row](/images/kfc-press/hero_lineup.jpg)
 
 ## Overview
 
-Every day the fryer line filters out crumbs — fragments of breading soaked with frying oil. Hauled away as they are, the oil goes with them. Pressed once on a Model 325 top-ejection hydraulic press, the oil comes back and the residue leaves as a compact cake pushed out of the top of the barrel.
+Every day the fryer line filters out crumbs — fragments of breading soaked with frying oil. Hauled away as they are, the oil goes with them. Pressed once on a QL325 top-ejection hydraulic press, the oil comes back and the residue leaves as a compact cake pushed out of the top of the barrel.
 
 - **325 t** total pressing force
 - **60 MPa** working pressure
@@ -67,9 +67,9 @@ Phone footage from a customer workshop: crumb loading, the hoop-bound barrel und
 
 At a crumb-pressing site, crumbs travel by screw conveyor into a heated mixing kettle and are then loaded into presses installed side by side. Oil drains along a collecting trough in front of the presses and is finally drummed.
 
-1. Crumbs → 2. Screw conveyor → 3. Heated mixing kettle → 4. 325 presses side by side → 5. Oil trough → 6. Drums
+1. Crumbs → 2. Screw conveyor → 3. Heated mixing kettle → 4. QL325 presses side by side → 5. Oil trough → 6. Drums
 
-![Model 325 presses in a row with the oil trough in front](/images/kfc-press/workshop_row.jpg)
+![QL325 presses in a row with the oil trough in front](/images/kfc-press/workshop_row.jpg)
 
 ![Recovered oil running into the collecting trough](/images/kfc-press/oil_flow.jpg)
 
@@ -77,7 +77,7 @@ At a crumb-pressing site, crumbs travel by screw conveyor into a heated mixing k
 
 ## Design — Six Parts You Can See
 
-![Steel-hoop pressing barrel of the Model 325](/images/kfc-press/closeup_barrel.jpg)
+![Steel-hoop pressing barrel of the QL325](/images/kfc-press/closeup_barrel.jpg)
 
 1. **Portal frame in steel plate** — the pressing force is contained within the frame.
 2. **Press head on twin columns** — closes the top of the barrel for pressing; rises clear for ejection.
@@ -86,11 +86,11 @@ At a crumb-pressing site, crumbs travel by screw conveyor into a heated mixing k
 5. **Separate hydraulic station with gauges** — stands beside the press, with the pressure in plain view.
 6. **Control lever** — operated from in front of the station.
 
-![Control station of the Model 325 press](/images/kfc-press/control_panel.jpg)
+![Control station of the QL325 press](/images/kfc-press/control_panel.jpg)
 
-## Model 325 Top-Ejection Specifications
+## QL325 Top-Ejection Specifications
 
-| Parameter | Model 325 Top-Ejection |
+| Parameter | QL325 Top-Ejection |
 |---|---|
 | Total pressing force | 325 t |
 | Working pressure | 60 MPa |
@@ -118,7 +118,7 @@ At a crumb-pressing site, crumbs travel by screw conveyor into a heated mixing k
 
 ## Related Links
 
-- [Model 325 Series Overview](/en/products/325)
+- [QL325 Series Overview](/en/products/325)
 - [Product Series Overview](/en/products/)
 - [Fried-chicken crumbs press on the manufacturer site](https://hydraulic-oil-press.com/production-lines/fried-chicken-crumbs-oil-recovery-press/)
 - [Contact for Quotation](/en/contact/)

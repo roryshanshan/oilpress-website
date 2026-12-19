@@ -1,7 +1,7 @@
 ---
 title: "Hydraulic Oil Press Products | Models, Price & Quote"
-description: Compare 300-500 series hydraulic oil press machines, auxiliary equipment, and factory-direct prices with fast procurement support.
-keywords: oil press machine price, hydraulic oil press models, factory quote, oil press supplier, procurement support, 300 325 355 400 426 480 500
+description: Compare QL300-QL500 series hydraulic oil press machines, auxiliary equipment, and factory-direct prices with fast procurement support.
+keywords: oil press machine price, hydraulic oil press models, factory quote, oil press supplier, procurement support, QL300 QL325 QL355 QL400 QL426 QL480 QL500
 image: "/images/external/products-index-bfb7fcaa.webp"
 ---
 
@@ -15,8 +15,8 @@ Shandong Shengshi Hecheng Machinery Co., Ltd. provides a complete hydraulic oil 
 
 | Procurement requirement | Recommended pages | Typical project | What to confirm in the quote |
 | --- | --- | --- | --- |
-| Small oil shop or trial production | [300 Series](/en/products/300), [325 Series](/en/products/325) | Small-batch production, retail shops and pilot projects | Machine price, barrel configuration, voltage and delivery time |
-| Premium cold-pressed oil | [355 Series](/en/products/355), [400 Series](/en/products/400), [426 Series](/en/products/426), [480 Series](/en/products/480), [500 Series](/en/products/500) | Walnut, tea seed, flaxseed, almond and other high-value materials | Pressure basis, batch repeatability, crushing and filtration scope |
+| Small oil shop or trial production | [QL300 Series](/en/products/300), [QL325 Series](/en/products/325) | Small-batch production, retail shops and pilot projects | Machine price, barrel configuration, voltage and delivery time |
+| Premium cold-pressed oil | [QL355 Series](/en/products/355), [QL400 Series](/en/products/400), [QL426 Series](/en/products/426), [QL480 Series](/en/products/480), [QL500 Series](/en/products/500) | Walnut, tea seed, flaxseed, almond and other high-value materials | Pressure basis, batch repeatability, crushing and filtration scope |
 | Complete processing line | [Production Lines Overview](/en/solutions/production-lines) | New oil mills, expansion projects and export procurement | Pretreatment, pressing, filtration, refining and filling equipment list |
 | Spare parts or expansion | [Contact the Manufacturer](/en/contact/) | Existing equipment owners and repeat buyers | Part identification, service scope, maintenance plan and lead time |
 
@@ -45,40 +45,40 @@ A model number or structural specification does not establish a fixed output or 
 - **Record the full cycle:** measure net oil, cake weight, residual cake oil where tested, batch time, energy use, cleaning time and stoppages.
 - **Judge repeatability:** compare the average and variation across repeated valid tests. Capacity, recovery and commercial assumptions should follow the agreed sample and acceptance method.
 
-### 300 Series
+### QL300 Series
 An entry model family for comparing barrel size, loading method, voltage and basic auxiliary equipment in a small oil mill or workshop. Actual batch load and cycle time depend on the material and test record.
 
-[View Complete 300 Series Introduction](/en/products/300)
+[View Complete QL300 Series Introduction](/en/products/300)
 
-### 325 Series
+### QL325 Series
 Provides additional structure and configuration choices for small and medium oil mills. Compare batch load, complete cycle time and supporting equipment with the same raw-material lot.
 
-[View Complete 325 Series Introduction](/en/products/325)
+[View Complete QL325 Series Introduction](/en/products/325)
 
-### 355 Series
+### QL355 Series
 Suitable for cold-press projects that need to compare barrel specification, rated pressure and planned shifts. Structural differences should not be converted into a fixed production increase without testing.
 
-[View Complete 355 Series Introduction](/en/products/355)
+[View Complete QL355 Series Introduction](/en/products/355)
 
-### 400 Series
+### QL400 Series
 Offers temperature-control and automation options for buyers evaluating workflow, batch consistency and auxiliary-equipment requirements. Confirm output and recovery with the buyer's material.
 
-[View Complete 400 Series Introduction](/en/products/400)
+[View Complete QL400 Series Introduction](/en/products/400)
 
-### 426 Series
+### QL426 Series
 For projects comparing larger configurations and automation options. Verify barrel dimensions, pressure values, batch load and planned cycle before ordering.
 
-[View Complete 426 Series Introduction](/en/products/426)
+[View Complete QL426 Series Introduction](/en/products/426)
 
-### 480 Series
+### QL480 Series
 A heavier configuration where the frame, cylinder, barrel and hydraulic-system values should be reviewed together. Use consecutive test records to evaluate batch stability.
 
-[View Complete 480 Series Introduction](/en/products/480)
+[View Complete QL480 Series Introduction](/en/products/480)
 
-### 500 Series
+### QL500 Series
 A larger hydraulic press configuration for projects with corresponding structure and operating requirements. Evaluate throughput, energy use and maintenance intervals under the intended conditions.
 
-[View Complete 500 Series Introduction](/en/products/500)
+[View Complete QL500 Series Introduction](/en/products/500)
 
 ### Korean Type Small Hydraulic Oil Press
 Retail-focused small hydraulic press family for sesame oil shops, supermarket fresh oil counters, and compact premium oil businesses.
@@ -137,7 +137,7 @@ The pictured pump station is a reference configuration. Final component brands, 
 ### Technical and Model References
 
 - [Hydraulic cylinder working principle](/en/products/hydraulic-cylinder-principle)
-- **Model specification pages:** [300](/en/products/300), [325](/en/products/325), [355](/en/products/355), [400](/en/products/400), [426](/en/products/426), [480](/en/products/480), [500](/en/products/500)
+- **Model specification pages:** [QL300](/en/products/300), [QL325](/en/products/325), [QL355](/en/products/355), [QL400](/en/products/400), [QL426](/en/products/426), [QL480](/en/products/480), [QL500](/en/products/500)
 - [Equipment instruction manual](/en/products/instruction-manual)
 
 ### Inputs Needed for Factory Configuration and Pricing

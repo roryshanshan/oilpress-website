@@ -1,7 +1,7 @@
 ---
 layout: home
-title: "Máy ép dầu thủy lực | Dòng 300-500 và báo giá"
-description: "So sánh máy ép dầu thủy lực 300-500 theo nguyên liệu, khối lượng mẻ và ép nóng/lạnh; nhận cấu hình tiền xử lý, lọc, đóng gói và giá xuất khẩu."
+title: "Máy ép dầu thủy lực | Dòng QL300-QL500 và báo giá"
+description: "So sánh máy ép dầu thủy lực QL300-QL500 theo nguyên liệu, khối lượng mẻ và ép nóng/lạnh; nhận cấu hình tiền xử lý, lọc, đóng gói và giá xuất khẩu."
 keywords: báo giá máy ép dầu thủy lực, giá máy ép dầu, mua máy ép dầu, nhà sản xuất máy ép dầu, dây chuyền ép dầu, máy ép nóng, máy ép lạnh, phụ tùng, hậu mãi
 image: "/images/hero-oil-press.webp"
 ---
@@ -11,7 +11,7 @@ image: "/images/hero-oil-press.webp"
   Nhà sản xuất máy ép dầu thủy lực: chọn model và nhận báo giá
   </h1>
   <h2 style="font-size: 1.5rem; font-weight: 500; color: var(--vp-c-text-2);">
-  Công ty TNHH Shengshi Hecheng Sơn Đông
+  Qianlong (钱隆) — Công ty TNHH Shengshi Hecheng Sơn Đông
   </h2>
 </div>
 
@@ -60,44 +60,44 @@ image: "/images/hero-oil-press.webp"
 
 <div class="product-series">
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="Máy ép dầu thủy lực dòng 300" decoding="async" loading="lazy" width="1200" height="1600">
-  <h3>Dòng 300</h3>
+    <img src="/images/300-325-series.webp" alt="Máy ép dầu thủy lực dòng QL300" decoding="async" loading="lazy" width="1200" height="1600">
+  <h3>Dòng QL300</h3>
   <p>Model cho phương án ép nóng; hệ thống làm sạch, rang hoặc gia nhiệt và lọc được chọn theo nguyên liệu và yêu cầu dầu thành phẩm.</p>
   <a href="/vi/products/300" class="learn-more">Xem model & yêu cầu báo giá</a>
   </div>
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="Máy ép dầu thủy lực dòng 325" decoding="async" loading="lazy" width="1200" height="1600">
-  <h3>Dòng 325</h3>
-  <p>Model cho quy trình ép nóng 300/325; phù hợp khi cần phối hợp tiền xử lý nguyên liệu, tạo bánh và ép thủy lực theo mẻ.</p>
+    <img src="/images/300-325-series.webp" alt="Máy ép dầu thủy lực dòng QL325" decoding="async" loading="lazy" width="1200" height="1600">
+  <h3>Dòng QL325</h3>
+  <p>Model cho quy trình ép nóng QL300/QL325; phù hợp khi cần phối hợp tiền xử lý nguyên liệu, tạo bánh và ép thủy lực theo mẻ.</p>
   <a href="/vi/products/325" class="learn-more">Xem model & yêu cầu báo giá</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Máy ép dầu thủy lực dòng 355" decoding="async" loading="lazy" width="1200" height="1200">
-  <h3>Dòng 355</h3>
+    <img src="/images/355-500-series.webp" alt="Máy ép dầu thủy lực dòng QL355" decoding="async" loading="lazy" width="1200" height="1200">
+  <h3>Dòng QL355</h3>
   <p>Model ép lạnh: làm sạch, sấy nhẹ khi cần, nghiền nguyên liệu rồi đưa trực tiếp vào máy ép thủy lực và lọc dầu.</p>
   <a href="/vi/products/355" class="learn-more">Xem cấu hình ép lạnh</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Máy ép dầu thủy lực dòng 400" decoding="async" loading="lazy" width="1200" height="1200">
-  <h3>Dòng 400</h3>
-  <p>Lựa chọn trong nhóm 355-500 cho quy trình nghiền rồi ép lạnh trực tiếp; model cuối cùng được xác định theo nguyên liệu và cỡ mẻ.</p>
+    <img src="/images/355-500-series.webp" alt="Máy ép dầu thủy lực dòng QL400" decoding="async" loading="lazy" width="1200" height="1200">
+  <h3>Dòng QL400</h3>
+  <p>Lựa chọn trong nhóm QL355-QL500 cho quy trình nghiền rồi ép lạnh trực tiếp; model cuối cùng được xác định theo nguyên liệu và cỡ mẻ.</p>
   <a href="/vi/products/400" class="learn-more">Xem cấu hình ép lạnh</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Máy ép dầu thủy lực dòng 426" decoding="async" loading="lazy" width="1200" height="1200">
-  <h3>Dòng 426</h3>
+    <img src="/images/355-500-series.webp" alt="Máy ép dầu thủy lực dòng QL426" decoding="async" loading="lazy" width="1200" height="1200">
+  <h3>Dòng QL426</h3>
   <p>Dùng cho phương án ép lạnh sau nghiền, có thể ghép với thiết bị làm sạch, sấy nhiệt độ thấp, lọc và chứa dầu.</p>
   <a href="/vi/products/426" class="learn-more">Xem cấu hình ép lạnh</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Máy ép dầu thủy lực dòng 480" decoding="async" loading="lazy" width="1200" height="1200">
-  <h3>Dòng 480</h3>
+    <img src="/images/355-500-series.webp" alt="Máy ép dầu thủy lực dòng QL480" decoding="async" loading="lazy" width="1200" height="1200">
+  <h3>Dòng QL480</h3>
   <p>Model ép lạnh cho dự án cần buồng ép và thiết bị phụ trợ phù hợp hơn; cần xác nhận bằng mẫu nguyên liệu và mục tiêu quy trình.</p>
   <a href="/vi/products/480" class="learn-more">So sánh model & nhận báo giá</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Máy ép dầu thủy lực dòng 500" decoding="async" loading="lazy" width="1200" height="1200">
-  <h3>Dòng 500</h3>
+    <img src="/images/355-500-series.webp" alt="Máy ép dầu thủy lực dòng QL500" decoding="async" loading="lazy" width="1200" height="1200">
+  <h3>Dòng QL500</h3>
   <p>Model trong nhóm ép lạnh sau nghiền; báo giá được lập theo máy chính, tiền xử lý, lọc, đóng gói và yêu cầu giao hàng.</p>
   <a href="/vi/products/500" class="learn-more">So sánh model & nhận báo giá</a>
   </div>
@@ -120,7 +120,7 @@ image: "/images/hero-oil-press.webp"
   <div class="advantage-item">
     <div class="advantage-icon">💧</div>
   <h3>Phân biệt ép nóng và ép lạnh</h3>
-  <p>Dòng 300/325 tập trung vào ép nóng. Dòng 355-500 tập trung vào làm sạch, sấy nhẹ khi cần, nghiền rồi ép lạnh trực tiếp đối với nguyên liệu phù hợp.</p>
+  <p>Dòng QL300/QL325 tập trung vào ép nóng. Dòng QL355-QL500 tập trung vào làm sạch, sấy nhẹ khi cần, nghiền rồi ép lạnh trực tiếp đối với nguyên liệu phù hợp.</p>
   </div>
   <div class="advantage-item">
     <div class="advantage-icon">🛠️</div>
@@ -171,7 +171,7 @@ image: "/images/hero-oil-press.webp"
   <span>Hạt bông</span>
     </div>
   </div>
-  <p class="materials-more">300/325 ưu tiên quy trình ép nóng cho nguyên liệu cần rang hoặc gia nhiệt. 355-500 ưu tiên nghiền rồi ép lạnh trực tiếp cho quả óc chó, hắc mai biển, hạt tía tô, dừa, hạt trà, hạt gai dầu, hạt lanh, hạnh nhân, hạt thông và hạt bí. Khả năng áp dụng cần được xác nhận theo mẫu nguyên liệu.</p>
+  <p class="materials-more">QL300/QL325 ưu tiên quy trình ép nóng cho nguyên liệu cần rang hoặc gia nhiệt. QL355-QL500 ưu tiên nghiền rồi ép lạnh trực tiếp cho quả óc chó, hắc mai biển, hạt tía tô, dừa, hạt trà, hạt gai dầu, hạt lanh, hạnh nhân, hạt thông và hạt bí. Khả năng áp dụng cần được xác nhận theo mẫu nguyên liệu.</p>
 </div>
 
 ## Hỗ trợ mua máy và dây chuyền
@@ -199,15 +199,15 @@ image: "/images/hero-oil-press.webp"
 
 <div class="case-studies">
   <div class="case-item">
-    <img src="/images/case1.svg" alt="Thông tin mua máy ép nóng 300 và 325" decoding="async" loading="lazy" width="200" height="200">
+    <img src="/images/case1.svg" alt="Thông tin mua máy ép nóng QL300 và QL325" decoding="async" loading="lazy" width="200" height="200">
     <div class="case-content">
-      <h3>Mua máy ép nóng 300/325</h3>
+      <h3>Mua máy ép nóng QL300/QL325</h3>
       <p>Hãy gửi tên nguyên liệu, tình trạng làm sạch, phương pháp rang hoặc gia nhiệt, cỡ mẻ dự kiến, điện áp, diện tích lắp đặt và cảng hoặc địa chỉ nhận hàng.</p>
     </div>
   </div>
   <div class="case-item">
   <img src="/images/case2.svg" alt="Thông tin mua máy ép lạnh và dây chuyền ép dầu" decoding="async" loading="lazy" width="200" height="200">
-  <h3>Mua máy ép lạnh 355-500 hoặc dây chuyền</h3>
+  <h3>Mua máy ép lạnh QL355-QL500 hoặc dây chuyền</h3>
   <p>Hãy nêu độ mịn sau nghiền, nhu cầu sấy nhiệt độ thấp, phương án lọc, chứa hoặc chiết rót, yêu cầu đóng gói xuất khẩu, lắp đặt và phụ tùng.</p>
   </div>
 </div>
@@ -217,8 +217,8 @@ image: "/images/hero-oil-press.webp"
 <div class="contact-section">
   <div class="contact-info">
     <h3>Gavin Lee - tư vấn chọn model, cấu hình và báo giá</h3>
-    <p><strong>📱 WeChat:</strong> +8619906365856</p>
-    <p><strong>📱 WhatsApp:</strong> +8619906365856</p>
+    <p><strong>📱 WeChat:</strong> +86 199 0636 5856</p>
+    <p><strong>📱 WhatsApp:</strong> +86 199 0636 5856</p>
     <p><strong>📧 Email:</strong> roryshanshan@gmail.com</p>
     <p><strong>📧 Kinh doanh:</strong> gavin@oil-pressing-machine.com</p>
     <p><strong>🏭 Địa chỉ:</strong> Số 5888, đường Yineng, Khu phát triển, thành phố Thanh Châu, Weifang, Sơn Đông, Trung Quốc</p>

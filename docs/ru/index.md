@@ -11,7 +11,7 @@ image: "/images/hero-oil-press.webp"
     Производитель гидравлических маслопрессов для B2B-проектов
   </h1>
   <h2 style="font-size: 1.5rem; font-weight: 500; color: var(--vp-c-text-2);">
-    Shandong Shengshi Hecheng Machinery Co., Ltd.
+    Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd.
   </h2>
 </div>
 
@@ -60,45 +60,45 @@ image: "/images/hero-oil-press.webp"
 
 <div class="product-series">
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="Маслобойный пресс серии 300" decoding="async" loading="lazy" width="1200" height="1600">
-    <h3>Серия 300</h3>
+    <img src="/images/300-325-series.webp" alt="Маслобойный пресс серии QL300" decoding="async" loading="lazy" width="1200" height="1600">
+    <h3>Серия QL300</h3>
     <p>Модель для схем горячего прессования с тепловой подготовкой сырья. Комплектация подбирается под материал и схему производства.</p>
     <a href="/ru/products/300" class="learn-more">Модель и запрос цены</a>
   </div>
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="Маслобойный пресс серии 325" decoding="async" loading="lazy" width="1200" height="1600">
-    <h3>Серия 325</h3>
-    <p>Другая модель линейки для горячего прессования. Сравнение с серией 300 выполняется по сырью, рабочему циклу и составу предварительной обработки.</p>
+    <img src="/images/300-325-series.webp" alt="Маслобойный пресс серии QL325" decoding="async" loading="lazy" width="1200" height="1600">
+    <h3>Серия QL325</h3>
+    <p>Другая модель линейки для горячего прессования. Сравнение с серией QL300 выполняется по сырью, рабочему циклу и составу предварительной обработки.</p>
     <a href="/ru/products/325" class="learn-more">Модель и запрос цены</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Маслобойный пресс серии 355" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>Серия 355</h3>
+    <img src="/images/355-500-series.webp" alt="Маслобойный пресс серии QL355" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>Серия QL355</h3>
     <p>Линейка для холодного прессования: очистка, при необходимости щадящая сушка, дробление и затем прямое гидравлическое прессование.</p>
     <a href="/ru/products/355" class="learn-more">Модель и запрос цены</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Маслобойный пресс серии 400" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>Серия 400</h3>
+    <img src="/images/355-500-series.webp" alt="Маслобойный пресс серии QL400" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>Серия QL400</h3>
     <p>Модель для холодной схемы с дроблением и последующим прямым прессованием. Цена рассчитывается после согласования сырья и состава линии.</p>
     <a href="/ru/products/400" class="learn-more">Модель и запрос цены</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Маслобойный пресс серии 426" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>Серия 426</h3>
+    <img src="/images/355-500-series.webp" alt="Маслобойный пресс серии QL426" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>Серия QL426</h3>
     <p>Конфигурация холодного прессования подбирается по образцу и схеме производства: подготовленное сырьё дробится и сразу поступает на пресс.</p>
     <a href="/ru/products/426" class="learn-more">Модель и запрос цены</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Маслобойный пресс серии 480" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>Серия 480</h3>
+    <img src="/images/355-500-series.webp" alt="Маслобойный пресс серии QL480" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>Серия QL480</h3>
     <p>Модель из холодной линейки для закупки отдельного пресса или интеграции с дроблением, фильтрацией и упаковкой.</p>
     <a href="/ru/products/480" class="learn-more">Модель и запрос цены</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Маслобойный пресс серии 500" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>Серия 500</h3>
-    <p>Модель серии 355-500 для холодного прессования после дробления. Окончательный выбор зависит от испытания сырья и объёма поставки.</p>
+    <img src="/images/355-500-series.webp" alt="Маслобойный пресс серии QL500" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>Серия QL500</h3>
+    <p>Модель серии QL355-QL500 для холодного прессования после дробления. Окончательный выбор зависит от испытания сырья и объёма поставки.</p>
     <a href="/ru/products/500" class="learn-more">Модель и запрос цены</a>
   </div>
 </div>
@@ -114,7 +114,7 @@ image: "/images/hero-oil-press.webp"
   <div class="advantage-item">
     <div class="advantage-icon">💧</div>
     <h3>Горячая или холодная схема</h3>
-    <p>Серии 300/325 ориентированы на горячее прессование. Для серий 355-500 приоритетна схема с дроблением и прямым холодным прессованием после проверки сырья.</p>
+    <p>Серии QL300/QL325 ориентированы на горячее прессование. Для серий QL355-QL500 приоритетна схема с дроблением и прямым холодным прессованием после проверки сырья.</p>
   </div>
   <div class="advantage-item">
     <div class="advantage-icon">🛠️</div>
@@ -165,7 +165,7 @@ image: "/images/hero-oil-press.webp"
       <span>Хлопковое семя</span>
     </div>
   </div>
-  <p class="materials-more">Серии 300/325 ориентированы на горячее прессование. Для серий 355-500 приоритетны очистка, при необходимости щадящая сушка, дробление и прямое холодное прессование. Совместимость и предварительная обработка подтверждаются по сырью или образцу.</p>
+  <p class="materials-more">Серии QL300/QL325 ориентированы на горячее прессование. Для серий QL355-QL500 приоритетны очистка, при необходимости щадящая сушка, дробление и прямое холодное прессование. Совместимость и предварительная обработка подтверждаются по сырью или образцу.</p>
 </div>
 
 ## Инженерные услуги
@@ -220,8 +220,8 @@ image: "/images/hero-oil-press.webp"
 <div class="contact-section">
   <div class="contact-info">
     <h3>Gavin Lee - контакт по подбору оборудования и расчёту</h3>
-    <p><strong>📱 WeChat:</strong> +8619906365856</p>
-    <p><strong>📱 WhatsApp:</strong> +8619906365856</p>
+    <p><strong>📱 WeChat:</strong> +86 199 0636 5856</p>
+    <p><strong>📱 WhatsApp:</strong> +86 199 0636 5856</p>
     <p><strong>📧 Эл. почта:</strong> roryshanshan@gmail.com</p>
     <p><strong>📧 Коммерческий:</strong> gavin@oil-pressing-machine.com</p>
     <p><strong>🏭 Адрес:</strong> No. 5888, Yineng Street, Development Zone, Qingzhou City, Shandong Province, China</p>

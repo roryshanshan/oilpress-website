@@ -1,6 +1,6 @@
 ---
 title: "Hydraulic Oil Press Price & Quote | Contact Manufacturer"
-description: "Contact Shengshi Hecheng for oil press prices, production-line quotes, model selection, delivery, and destination-specific after-sales scope."
+description: "Contact Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery for oil press prices, production-line quotes, model selection, delivery, and after-sales scope."
 keywords: oil press quote, oil press price, contact manufacturer, procurement support, after-sales service
 ---
 
@@ -13,8 +13,8 @@ Talk with our sales team about hydraulic oil press model selection, pricing, del
 <div class="contact-card">
   <div class="contact-title">Gavin Lee - Professional Sales Director at Your Service</div>
   <ul class="contact-list">
-    <li>📱 WeChat: +8619906365856</li>
-    <li>📱 WhatsApp: +8619906365856</li>
+    <li>📱 WeChat: +86 199 0636 5856</li>
+    <li>📱 WhatsApp: +86 199 0636 5856</li>
     <li>📧 Email: roryshanshan@gmail.com</li>
     <li>📧 Business: gavin@oil-pressing-machine.com</li>
     <li>🏭 Address: No. 5888, Yineng Street, Development Zone, Qingzhou City, Shandong Province, China</li>
@@ -27,7 +27,7 @@ Learn more about our hydraulic oil press solutions at [Hydraulic Oil Press](/en/
 
 ## Company Address
 
-**Shandong Shengshi Hecheng Machinery Co., Ltd**  
+**Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd**  
 Address: No. 5888, Yineng Street, Development Zone, Qingzhou City, Shandong Province, China  
 Postal Code: 262500
 

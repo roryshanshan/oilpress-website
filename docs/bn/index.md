@@ -1,7 +1,7 @@
 ---
 layout: home
-title: "হাইড্রলিক অয়েল প্রেস | ৩০০-৫০০ সিরিজ ও কোটেশন"
-description: "কাঁচামাল, ব্যাচ ওজন ও হট/কোল্ড প্রেস অনুযায়ী ৩০০-৫০০ সিরিজ তুলনা করুন; প্রি-ট্রিটমেন্ট, ফিল্টার, প্যাকিং ও রপ্তানি দামের কনফিগারেশন নিন।"
+title: "হাইড্রলিক অয়েল প্রেস | QL300-QL500 সিরিজ ও কোটেশন"
+description: "কাঁচামাল, ব্যাচ ওজন ও হট/কোল্ড প্রেস অনুযায়ী QL300-QL500 সিরিজ তুলনা করুন; প্রি-ট্রিটমেন্ট, ফিল্টার, প্যাকিং ও রপ্তানি দামের কনফিগারেশন নিন।"
 keywords: হাইড্রোলিক অয়েল প্রেস কোটেশন, তেল প্রেসের দাম, তেল প্রেস মেশিন ক্রয়, তেল প্রেস প্রস্তুতকারক, তেল উৎপাদন লাইন, হট প্রেস, কোল্ড প্রেস, যন্ত্রাংশ, বিক্রয়োত্তর সেবা
 image: "/images/hero-oil-press.webp"
 ---
@@ -11,7 +11,7 @@ image: "/images/hero-oil-press.webp"
     হাইড্রোলিক অয়েল প্রেস প্রস্তুতকারক: মডেল নির্বাচন ও কোটেশন
   </h1>
   <h2 style="font-size: 1.5rem; font-weight: 500; color: var(--vp-c-text-2);">
-    শানডং শেংশি হেচেং মেশিনারি কোং লিমিটেড
+    Qianlong (钱隆) — শানডং শেংশি হেচেং মেশিনারি কোং লিমিটেড
   </h2>
 </div>
 
@@ -60,44 +60,44 @@ image: "/images/hero-oil-press.webp"
 
 <div class="product-series">
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="৩০০ সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1600">
-    <h3>৩০০ সিরিজ</h3>
+    <img src="/images/300-325-series.webp" alt="QL300 সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1600">
+    <h3>QL300 সিরিজ</h3>
     <p>হট প্রেস প্রক্রিয়ার মডেল; কাঁচামাল ও চূড়ান্ত তেলের চাহিদা অনুযায়ী পরিষ্কার, ভাজা বা গরম করা এবং ফিল্টারিং সরঞ্জাম নির্বাচন করুন।</p>
     <a href="/bn/products/300" class="learn-more">মডেল দেখুন ও কোটেশন নিন</a>
   </div>
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="৩২৫ সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1600">
-    <h3>৩২৫ সিরিজ</h3>
-    <p>৩০০/৩২৫ হট প্রেস প্রক্রিয়ার একটি বিকল্প; কাঁচামাল প্রস্তুতি, কেক তৈরি এবং ব্যাচভিত্তিক হাইড্রোলিক প্রেসিংয়ের সঙ্গে মিলিয়ে কনফিগার করুন।</p>
+    <img src="/images/300-325-series.webp" alt="QL325 সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1600">
+    <h3>QL325 সিরিজ</h3>
+    <p>QL300/QL325 হট প্রেস প্রক্রিয়ার একটি বিকল্প; কাঁচামাল প্রস্তুতি, কেক তৈরি এবং ব্যাচভিত্তিক হাইড্রোলিক প্রেসিংয়ের সঙ্গে মিলিয়ে কনফিগার করুন।</p>
     <a href="/bn/products/325" class="learn-more">মডেল দেখুন ও কোটেশন নিন</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="৩৫৫ সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>৩৫৫ সিরিজ</h3>
+    <img src="/images/355-500-series.webp" alt="QL355 সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL355 সিরিজ</h3>
     <p>কোল্ড প্রেস মডেল: পরিষ্কার, প্রয়োজনে নিম্ন তাপমাত্রায় শুকানো, গুঁড়ো করা, তারপর সরাসরি হাইড্রোলিক প্রেসিং ও তেল ফিল্টারিং।</p>
     <a href="/bn/products/355" class="learn-more">কোল্ড প্রেস কনফিগারেশন দেখুন</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="৪০০ সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>৪০০ সিরিজ</h3>
-    <p>গুঁড়ো করার পর সরাসরি কোল্ড প্রেসের জন্য ৩৫৫-৫০০ গ্রুপের একটি মডেল; কাঁচামাল ও ব্যাচ অনুযায়ী চূড়ান্ত মডেল নির্বাচন করুন।</p>
+    <img src="/images/355-500-series.webp" alt="QL400 সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL400 সিরিজ</h3>
+    <p>গুঁড়ো করার পর সরাসরি কোল্ড প্রেসের জন্য QL355-QL500 গ্রুপের একটি মডেল; কাঁচামাল ও ব্যাচ অনুযায়ী চূড়ান্ত মডেল নির্বাচন করুন।</p>
     <a href="/bn/products/400" class="learn-more">কোল্ড প্রেস কনফিগারেশন দেখুন</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="৪২৬ সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>৪২৬ সিরিজ</h3>
+    <img src="/images/355-500-series.webp" alt="QL426 সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL426 সিরিজ</h3>
     <p>গুঁড়ো করার পর কোল্ড প্রেসের জন্য; পরিষ্কার, নিম্ন তাপমাত্রায় শুকানো, ফিল্টারিং ও তেল সংরক্ষণ সরঞ্জামের সঙ্গে লাইন করা যায়।</p>
     <a href="/bn/products/426" class="learn-more">কোল্ড প্রেস কনফিগারেশন দেখুন</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="৪৮০ সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>৪৮০ সিরিজ</h3>
+    <img src="/images/355-500-series.webp" alt="QL480 সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL480 সিরিজ</h3>
     <p>কোল্ড প্রেস প্রকল্পের একটি মডেল; প্রেস চেম্বার ও সহায়ক সরঞ্জামের নির্বাচন কাঁচামালের নমুনা এবং প্রক্রিয়ার লক্ষ্য দিয়ে নিশ্চিত করুন।</p>
     <a href="/bn/products/480" class="learn-more">মডেল তুলনা ও কোটেশন</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="৫০০ সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>৫০০ সিরিজ</h3>
+    <img src="/images/355-500-series.webp" alt="QL500 সিরিজ অয়েল প্রেস" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL500 সিরিজ</h3>
     <p>গুঁড়ো করার পর সরাসরি কোল্ড প্রেস গ্রুপের মডেল; মূল মেশিন, প্রি-ট্রিটমেন্ট, ফিল্টারিং, প্যাকিং ও ডেলিভারি অনুযায়ী কোটেশন তৈরি হয়।</p>
     <a href="/bn/products/500" class="learn-more">মডেল তুলনা ও কোটেশন</a>
   </div>
@@ -120,7 +120,7 @@ image: "/images/hero-oil-press.webp"
   <div class="advantage-item">
     <div class="advantage-icon">💧</div>
     <h3>হট ও কোল্ড প্রেস আলাদা করুন</h3>
-    <p>৩০০/৩২৫ সিরিজ হট প্রেসের জন্য। ৩৫৫-৫০০ সিরিজে উপযুক্ত কাঁচামাল পরিষ্কার ও প্রয়োজনে শুকিয়ে গুঁড়ো করার পর সরাসরি কোল্ড প্রেস করা হয়।</p>
+    <p>QL300/QL325 সিরিজ হট প্রেসের জন্য। QL355-QL500 সিরিজে উপযুক্ত কাঁচামাল পরিষ্কার ও প্রয়োজনে শুকিয়ে গুঁড়ো করার পর সরাসরি কোল্ড প্রেস করা হয়।</p>
   </div>
   <div class="advantage-item">
     <div class="advantage-icon">🛠️</div>
@@ -171,7 +171,7 @@ image: "/images/hero-oil-press.webp"
       <span>তুলা বীজ</span>
     </div>
   </div>
-  <p class="materials-more">৩০০/৩২৫ সিরিজে ভাজা বা গরম করার প্রয়োজন এমন কাঁচামালের জন্য হট প্রেসকে অগ্রাধিকার দিন। ৩৫৫-৫০০ সিরিজে আখরোট, সি বাকথর্ন, পেরিলা বীজ, নারকেল, চা বীজ, হেম্প বীজ, তিসি, কাঠবাদাম, পাইন নাট ও কুমড়ার বীজ গুঁড়ো করার পর সরাসরি কোল্ড প্রেসের দিকে গুরুত্ব দিন। নমুনা ও প্রক্রিয়ার লক্ষ্য অনুযায়ী উপযোগিতা নিশ্চিত করতে হবে।</p>
+  <p class="materials-more">QL300/QL325 সিরিজে ভাজা বা গরম করার প্রয়োজন এমন কাঁচামালের জন্য হট প্রেসকে অগ্রাধিকার দিন। QL355-QL500 সিরিজে আখরোট, সি বাকথর্ন, পেরিলা বীজ, নারকেল, চা বীজ, হেম্প বীজ, তিসি, কাঠবাদাম, পাইন নাট ও কুমড়ার বীজ গুঁড়ো করার পর সরাসরি কোল্ড প্রেসের দিকে গুরুত্ব দিন। নমুনা ও প্রক্রিয়ার লক্ষ্য অনুযায়ী উপযোগিতা নিশ্চিত করতে হবে।</p>
 </div>
 
 ## মেশিন ও পূর্ণ লাইন ক্রয় সহায়তা
@@ -199,15 +199,15 @@ image: "/images/hero-oil-press.webp"
 
 <div class="case-studies">
   <div class="case-item">
-    <img src="/images/case1.svg" alt="৩০০ ও ৩২৫ হট প্রেস কেনার তথ্য" decoding="async" loading="lazy" width="200" height="200">
+    <img src="/images/case1.svg" alt="QL300 ও QL325 হট প্রেস কেনার তথ্য" decoding="async" loading="lazy" width="200" height="200">
     <div class="case-content">
-      <h3>৩০০/৩২৫ হট প্রেস ক্রয়</h3>
+      <h3>QL300/QL325 হট প্রেস ক্রয়</h3>
       <p>কাঁচামালের নাম, পরিষ্কারের অবস্থা, ভাজা বা গরম করার পদ্ধতি, প্রত্যাশিত ব্যাচ, ভোল্টেজ, স্থাপনের জায়গা এবং গন্তব্য বন্দর বা ঠিকানা পাঠান।</p>
     </div>
   </div>
   <div class="case-item">
     <img src="/images/case2.svg" alt="কোল্ড প্রেস ও পূর্ণ লাইন কেনার তথ্য" decoding="async" loading="lazy" width="200" height="200">
-    <h3>৩৫৫-৫০০ কোল্ড প্রেস বা পূর্ণ লাইন ক্রয়</h3>
+    <h3>QL355-QL500 কোল্ড প্রেস বা পূর্ণ লাইন ক্রয়</h3>
     <p>গুঁড়োর সূক্ষ্মতা, নিম্ন তাপমাত্রায় শুকানোর প্রয়োজন, ফিল্টারিং, সংরক্ষণ বা ফিলিং, রপ্তানি প্যাকিং, ইনস্টলেশন এবং যন্ত্রাংশের চাহিদা জানান।</p>
   </div>
 </div>
@@ -217,8 +217,8 @@ image: "/images/hero-oil-press.webp"
 <div class="contact-section">
   <div class="contact-info">
     <h3>গ্যাভিন লি - মডেল, কনফিগারেশন ও কোটেশন পরামর্শ</h3>
-    <p><strong>📱 ওয়েচ্যাট：</strong> +8619906365856</p>
-    <p><strong>📱 হোয়াটসঅ্যাপ：</strong> +8619906365856</p>
+    <p><strong>📱 ওয়েচ্যাট：</strong> +86 199 0636 5856</p>
+    <p><strong>📱 হোয়াটসঅ্যাপ：</strong> +86 199 0636 5856</p>
     <p><strong>📧 ইমেইল：</strong> roryshanshan@gmail.com</p>
     <p><strong>📧 ব্যবসায়িক：</strong> gavin@oil-pressing-machine.com</p>
     <p><strong>🏭 ঠিকানা：</strong> 5888 ইনেং স্ট্রিট, ডেভেলপমেন্ট জোন, চিংজু সিটি, ওয়েইফাং, শানডং প্রদেশ</p>

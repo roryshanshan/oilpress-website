@@ -1039,12 +1039,12 @@ const canonicalizeFillingSidebarItems = (items) => items.map((item) => {
 })
 
 const SITE_URL = 'https://hydraulicoilpressing.opchn.com'
-const SITE_NAME = 'Shengshi Hecheng Oil Press'
+const SITE_NAME = 'Qianlong (钱隆) Oil Press by Shengshi Hecheng'
 const CURRENT_YEAR = new Date().getFullYear()
 const ORGANIZATION_ID = `${SITE_URL}/#organization`
 const WEBSITE_ID = `${SITE_URL}/#website`
 const DEFAULT_IMAGE = `${SITE_URL}/images/hero-oil-press.webp`
-const DEFAULT_DESCRIPTION = 'Professional Hydraulic Oil Press Manufacturer and One-stop Oil Processing Solutions.'
+const DEFAULT_DESCRIPTION = 'Qianlong (钱隆) QL300-QL500 hydraulic oil presses by Shandong Shengshi Hecheng Machinery Co., Ltd. Professional hydraulic oil press manufacturer and one-stop oil processing solutions.'
 // Keep hreflang codes aligned with locales.*.lang and sitemap xhtml:link values
 const LOCALE_CODES = { en: 'en-US', zh: 'zh-CN', fr: 'fr-FR', ru: 'ru-RU', vi: 'vi-VN', bn: 'bn-BD' }
 const OG_LOCALE = { en: 'en_US', zh: 'zh_CN', fr: 'fr_FR', ru: 'ru_RU', vi: 'vi_VN', bn: 'bn_BD' }
@@ -1818,8 +1818,8 @@ const getCollectionItemList = (lang, section, segments) => {
 const PAGE_VIDEO_SCHEMA = {
   '/zh/products/325': [
     {
-      name: '325型液压榨油机发货实拍视频',
-      description: '展示325系列液压榨油机单桶机型装车发货现场，适合比较榨油机价格、厂家供货能力、交期和售后支持的客户参考。',
+      name: 'QL325型液压榨油机发货实拍视频',
+      description: '展示QL325系列液压榨油机单桶机型装车发货现场，适合比较榨油机价格、厂家供货能力、交期和售后支持的客户参考。',
       slug: '325-hydraulic-oil-press-shipping-demo-20240624',
       uploadDate: '2024-06-24',
       duration: 'PT11S'
@@ -1827,8 +1827,8 @@ const PAGE_VIDEO_SCHEMA = {
   ],
   '/zh/products/500': [
     {
-      name: '500型液压榨油机厂家发货视频',
-      description: '展示500系列液压榨油机工厂发货实拍，适合核桃油、茶籽油、亚麻籽油、杏仁油等冷榨生产线采购客户参考。',
+      name: 'QL500型液压榨油机厂家发货视频',
+      description: '展示QL500系列液压榨油机工厂发货实拍，适合核桃油、茶籽油、亚麻籽油、杏仁油等冷榨生产线采购客户参考。',
       slug: '500-hydraulic-oil-press-shipping-demo-20251116',
       uploadDate: '2025-11-16',
       duration: 'PT16S'
@@ -2116,7 +2116,7 @@ const HOME_FAQ_ENTRIES = {
       answer: '可覆盖大豆、花生、芝麻、油菜籽、向日葵籽、亚麻籽、茶籽、核桃等多种油料。'
     },
     {
-      question: '300/325/355/400/426/480/500 系列如何选型？',
+      question: 'QL300/QL325/QL355/QL400/QL426/QL480/QL500 系列如何选型？',
       answer: '建议按日产能、原料特性、自动化需求综合评估，我们可根据项目需求提供定制化选型建议。'
     },
     {
@@ -2130,7 +2130,7 @@ const HOME_FAQ_ENTRIES = {
       answer: 'Our equipment supports soybean, peanut, sesame, rapeseed, sunflower, flaxseed, tea seed, walnut, and many other oil-bearing materials.'
     },
     {
-      question: 'How do I choose between 300/325/355/400/426/480/500 series?',
+      question: 'How do I choose between QL300/QL325/QL355/QL400/QL426/QL480/QL500 series?',
       answer: 'Selection depends on daily capacity, raw material characteristics, and automation needs. We provide model recommendation based on your project requirements.'
     },
     {
@@ -2144,7 +2144,7 @@ const HOME_FAQ_ENTRIES = {
       answer: 'Nos équipements conviennent au soja, à l’arachide, au sésame, au colza, au tournesol, au lin, au théier, à la noix et à d’autres matières riches en huile.'
     },
     {
-      question: 'Comment choisir entre les séries 300/325/355/400/426/480/500 ?',
+      question: 'Comment choisir entre les séries QL300/QL325/QL355/QL400/QL426/QL480/QL500 ?',
       answer: 'Le choix dépend de la capacité journalière, des caractéristiques de la matière première et du niveau d’automatisation. Nous proposons une recommandation adaptée à chaque projet.'
     },
     {
@@ -2158,7 +2158,7 @@ const HOME_FAQ_ENTRIES = {
       answer: 'Оборудование подходит для сои, арахиса, кунжута, рапса, подсолнечника, льна, чайного семени, грецкого ореха и других маслосодержащих материалов.'
     },
     {
-      question: 'Как выбрать между сериями 300/325/355/400/426/480/500?',
+      question: 'Как выбрать между сериями QL300/QL325/QL355/QL400/QL426/QL480/QL500?',
       answer: 'Выбор зависит от суточной производительности, особенностей сырья и уровня автоматизации. Мы подбираем модель под конкретный проект.'
     },
     {
@@ -2172,7 +2172,7 @@ const HOME_FAQ_ENTRIES = {
       answer: 'Thiết bị phù hợp với đậu nành, lạc, mè, hạt cải dầu, hạt hướng dương, hạt lanh, trà, óc chó và nhiều nguyên liệu chứa dầu khác.'
     },
     {
-      question: 'Chọn dòng 300/325/355/400/426/480/500 như thế nào?',
+      question: 'Chọn dòng QL300/QL325/QL355/QL400/QL426/QL480/QL500 như thế nào?',
       answer: 'Việc chọn model phụ thuộc vào công suất mỗi ngày, đặc tính nguyên liệu và mức độ tự động hóa. Chúng tôi sẽ đề xuất model phù hợp theo dự án thực tế.'
     },
     {
@@ -2186,7 +2186,7 @@ const HOME_FAQ_ENTRIES = {
       answer: 'আমাদের যন্ত্রপাতি সয়াবিন, চিনাবাদাম, তিল, রেপসিড, সূর্যমুখী বীজ, ফ্ল্যাক্সসিড, চা বীজ, আখরোটসহ বহু তেলসমৃদ্ধ কাঁচামাল প্রক্রিয়া করতে পারে।'
     },
     {
-      question: '300/325/355/400/426/480/500 সিরিজের মধ্যে কীভাবে নির্বাচন করব?',
+      question: 'QL300/QL325/QL355/QL400/QL426/QL480/QL500 সিরিজের মধ্যে কীভাবে নির্বাচন করব?',
       answer: 'নির্বাচন নির্ভর করে দৈনিক উৎপাদন ক্ষমতা, কাঁচামালের বৈশিষ্ট্য এবং অটোমেশন চাহিদার উপর। আমরা প্রকল্পভিত্তিক উপযুক্ত মডেল সুপারিশ করি।'
     },
     {
@@ -2388,8 +2388,8 @@ const buildOilSolutionFaqSchema = (lang, solutionName) => {
 const PRIMARY_NAV_COPY = {
   en: {
     home: 'Home', products: 'Machines & Pricing', models: 'Hydraulic Press Models', overview: 'All Machines & Prices',
-    hot300: '300 Hot-Press Series', hot325: '325 Hot-Press Series', cold355: '355 Cold-Press Series', cold400: '400 Cold-Press Series',
-    cold426: '426 Cold-Press Series', cold480: '480 Cold-Press Series', cold500: '500 Cold-Press Series', systems: 'Supporting Systems',
+    hot300: 'QL300 Hot-Press Series', hot325: 'QL325 Hot-Press Series', cold355: 'QL355 Cold-Press Series', cold400: 'QL400 Cold-Press Series',
+    cold426: 'QL426 Cold-Press Series', cold480: 'QL480 Cold-Press Series', cold500: 'QL500 Cold-Press Series', systems: 'Supporting Systems',
     small: 'Small Shop Oil Presses', smallScrew: 'Small Screw Oil Presses', supporting: 'Pretreatment & Supporting Equipment', filling: 'Filling & Packaging Equipment',
     solutions: 'Processing Solutions', process: 'Oil Processing Routes', solutionsOverview: 'Solutions Overview', lines: 'Complete Production Lines',
     seed: 'Seed Oil Processes', nuts: 'Nut Oil Processes', fruits: 'Fruit Oil Processes', fillingLines: 'Filling Package Solutions',
@@ -2398,8 +2398,8 @@ const PRIMARY_NAV_COPY = {
   },
   zh: {
     home: '首页', products: '设备与价格', models: '液压榨油机型号', overview: '全部设备与价格',
-    hot300: '300 热榨系列', hot325: '325 热榨系列', cold355: '355 冷榨系列', cold400: '400 冷榨系列',
-    cold426: '426 冷榨系列', cold480: '480 冷榨系列', cold500: '500 冷榨系列', systems: '配套系统',
+    hot300: 'QL300 热榨系列', hot325: 'QL325 热榨系列', cold355: 'QL355 冷榨系列', cold400: 'QL400 冷榨系列',
+    cold426: 'QL426 冷榨系列', cold480: 'QL480 冷榨系列', cold500: 'QL500 冷榨系列', systems: '配套系统',
     small: '门店小型榨油机', smallScrew: '小型螺旋榨油机', supporting: '预处理与配套设备', filling: '灌装与包装设备',
     solutions: '加工解决方案', process: '油料加工路线', solutionsOverview: '解决方案概览', lines: '完整生产线',
     seed: '籽类油料工艺', nuts: '坚果油工艺', fruits: '果实油工艺', fillingLines: '灌装配套方案',
@@ -2408,8 +2408,8 @@ const PRIMARY_NAV_COPY = {
   },
   ru: {
     home: 'Главная', products: 'Оборудование и цены', models: 'Модели гидравлических прессов', overview: 'Все машины и цены',
-    hot300: 'Серия 300, горячий отжим', hot325: 'Серия 325, горячий отжим', cold355: 'Серия 355, холодный отжим', cold400: 'Серия 400, холодный отжим',
-    cold426: 'Серия 426, холодный отжим', cold480: 'Серия 480, холодный отжим', cold500: 'Серия 500, холодный отжим', systems: 'Вспомогательные системы',
+    hot300: 'Серия QL300, горячий отжим', hot325: 'Серия QL325, горячий отжим', cold355: 'Серия QL355, холодный отжим', cold400: 'Серия QL400, холодный отжим',
+    cold426: 'Серия QL426, холодный отжим', cold480: 'Серия QL480, холодный отжим', cold500: 'Серия QL500, холодный отжим', systems: 'Вспомогательные системы',
     small: 'Малые прессы для магазина', smallScrew: 'Малые шнековые прессы', supporting: 'Подготовка и вспомогательное оборудование', filling: 'Розлив и упаковка',
     solutions: 'Технологические решения', process: 'Технологии переработки', solutionsOverview: 'Обзор решений', lines: 'Комплектные производственные линии',
     seed: 'Переработка семян', nuts: 'Переработка орехов', fruits: 'Переработка плодового сырья', fillingLines: 'Решения для розлива',
@@ -2418,8 +2418,8 @@ const PRIMARY_NAV_COPY = {
   },
   fr: {
     home: 'Accueil', products: 'Machines et prix', models: 'Modèles de presses hydrauliques', overview: 'Toutes les machines et prix',
-    hot300: 'Série 300, pressage à chaud', hot325: 'Série 325, pressage à chaud', cold355: 'Série 355, pressage à froid', cold400: 'Série 400, pressage à froid',
-    cold426: 'Série 426, pressage à froid', cold480: 'Série 480, pressage à froid', cold500: 'Série 500, pressage à froid', systems: 'Systèmes complémentaires',
+    hot300: 'Série QL300, pressage à chaud', hot325: 'Série QL325, pressage à chaud', cold355: 'Série QL355, pressage à froid', cold400: 'Série QL400, pressage à froid',
+    cold426: 'Série QL426, pressage à froid', cold480: 'Série QL480, pressage à froid', cold500: 'Série QL500, pressage à froid', systems: 'Systèmes complémentaires',
     small: 'Petites presses pour boutique', smallScrew: 'Petites presses à vis', supporting: 'Prétraitement et équipements complémentaires', filling: 'Remplissage et emballage',
     solutions: 'Solutions de procédé', process: 'Procédés de production', solutionsOverview: 'Aperçu des solutions', lines: 'Lignes de production complètes',
     seed: 'Procédés pour graines', nuts: 'Procédés pour noix', fruits: 'Procédés pour fruits', fillingLines: 'Solutions de remplissage',
@@ -2428,8 +2428,8 @@ const PRIMARY_NAV_COPY = {
   },
   vi: {
     home: 'Trang chủ', products: 'Máy và giá', models: 'Model máy ép thủy lực', overview: 'Tất cả máy và giá',
-    hot300: 'Dòng 300 ép nóng', hot325: 'Dòng 325 ép nóng', cold355: 'Dòng 355 ép lạnh', cold400: 'Dòng 400 ép lạnh',
-    cold426: 'Dòng 426 ép lạnh', cold480: 'Dòng 480 ép lạnh', cold500: 'Dòng 500 ép lạnh', systems: 'Hệ thống phụ trợ',
+    hot300: 'Dòng QL300 ép nóng', hot325: 'Dòng QL325 ép nóng', cold355: 'Dòng QL355 ép lạnh', cold400: 'Dòng QL400 ép lạnh',
+    cold426: 'Dòng QL426 ép lạnh', cold480: 'Dòng QL480 ép lạnh', cold500: 'Dòng QL500 ép lạnh', systems: 'Hệ thống phụ trợ',
     small: 'Máy ép nhỏ cho cửa hàng', smallScrew: 'Máy ép trục vít nhỏ', supporting: 'Tiền xử lý và thiết bị phụ trợ', filling: 'Chiết rót và đóng gói',
     solutions: 'Giải pháp chế biến', process: 'Tuyến công nghệ dầu', solutionsOverview: 'Tổng quan giải pháp', lines: 'Dây chuyền sản xuất hoàn chỉnh',
     seed: 'Quy trình dầu hạt', nuts: 'Quy trình dầu hạt cứng', fruits: 'Quy trình dầu từ quả', fillingLines: 'Giải pháp chiết rót',
@@ -2438,8 +2438,8 @@ const PRIMARY_NAV_COPY = {
   },
   bn: {
     home: 'হোম', products: 'মেশিন ও দাম', models: 'হাইড্রোলিক প্রেস মডেল', overview: 'সব মেশিন ও দাম',
-    hot300: '৩০০ হট-প্রেস সিরিজ', hot325: '৩২৫ হট-প্রেস সিরিজ', cold355: '৩৫৫ কোল্ড-প্রেস সিরিজ', cold400: '৪০০ কোল্ড-প্রেস সিরিজ',
-    cold426: '৪২৬ কোল্ড-প্রেস সিরিজ', cold480: '৪৮০ কোল্ড-প্রেস সিরিজ', cold500: '৫০০ কোল্ড-প্রেস সিরিজ', systems: 'সহায়ক সিস্টেম',
+    hot300: 'QL300 হট-প্রেস সিরিজ', hot325: 'QL325 হট-প্রেস সিরিজ', cold355: 'QL355 কোল্ড-প্রেস সিরিজ', cold400: 'QL400 কোল্ড-প্রেস সিরিজ',
+    cold426: 'QL426 কোল্ড-প্রেস সিরিজ', cold480: 'QL480 কোল্ড-প্রেস সিরিজ', cold500: 'QL500 কোল্ড-প্রেস সিরিজ', systems: 'সহায়ক সিস্টেম',
     small: 'দোকানের ছোট অয়েল প্রেস', smallScrew: 'ছোট স্ক্রু অয়েল প্রেস', supporting: 'প্রি-ট্রিটমেন্ট ও সহায়ক যন্ত্রপাতি', filling: 'ফিলিং ও প্যাকেজিং',
     solutions: 'প্রক্রিয়াকরণ সমাধান', process: 'তেল উৎপাদন প্রক্রিয়া', solutionsOverview: 'সমাধান সারসংক্ষেপ', lines: 'সম্পূর্ণ উৎপাদন লাইন',
     seed: 'বীজ তেলের প্রক্রিয়া', nuts: 'বাদাম তেলের প্রক্রিয়া', fruits: 'ফলজাত তেলের প্রক্রিয়া', fillingLines: 'ফিলিং সমাধান',
@@ -2953,9 +2953,9 @@ export default {
         })
     }
   },
-  title: 'Shengshi Hecheng Oil Press',
+  title: 'Qianlong (钱隆) Oil Press by Shengshi Hecheng',
   titleTemplate: ':title',
-  description: 'Professional Hydraulic Oil Press Manufacturer and One-stop Oil Processing Solutions.',
+  description: 'Qianlong (钱隆) QL300-QL500 hydraulic oil presses by Shandong Shengshi Hecheng Machinery Co., Ltd. Professional hydraulic oil press manufacturer and one-stop oil processing solutions.',
   cleanUrls: true,
   metaChunk: true,
   markdown: {
@@ -3008,7 +3008,7 @@ export default {
   head: [
     ['meta', { name: 'viewport', content: 'width=device-width, initial-scale=1' }],
     // description / keywords / og / twitter / robots are injected per-page via frontmatter.head
-    ['meta', { name: 'author', content: 'Shengshi Hecheng' }],
+    ['meta', { name: 'author', content: 'Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd' }],
     ['meta', { name: 'theme-color', content: '#e74c3c' }],
     ['meta', { name: 'baidu-site-verification', content: 'codeva-wjCh7UrQj8' }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/images/oil-press-300.svg' }],
@@ -3019,18 +3019,18 @@ export default {
       '@context': 'https://schema.org',
       '@type': 'Organization',
       '@id': ORGANIZATION_ID,
-      name: 'Shandong Shengshi Hecheng Machinery Co., Ltd.',
-      alternateName: ['山东盛世赫程机械有限公司', 'Shengshi Hecheng Oil Press'],
+      name: 'Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd.',
+      alternateName: ['钱隆', 'Qianlong', '山东盛世赫程机械有限公司', 'Shengshi Hecheng Oil Press'],
       url: `${SITE_URL}/`,
       logo: DEFAULT_IMAGE,
       image: DEFAULT_IMAGE,
       description: DEFAULT_DESCRIPTION,
-      telephone: '+86-19906365856',
+      telephone: '+86 199 0636 5856',
       email: 'gavin@oil-pressing-machine.com',
       contactPoint: [
         {
           '@type': 'ContactPoint',
-          telephone: '+86-19906365856',
+          telephone: '+86 199 0636 5856',
           email: 'gavin@oil-pressing-machine.com',
           contactType: 'sales',
           availableLanguage: Object.values(LOCALE_CODES)
@@ -3106,8 +3106,8 @@ s0.parentNode.insertBefore(s1,s0);
       label: 'English',
       lang: 'en-US',
       link: '/en/',
-      title: 'Shengshi Hecheng Hydraulic Oil Press',
-      description: 'Hydraulic oil press machines, production lines, factory quotes and after-sales support.',
+      title: 'Qianlong (钱隆) Hydraulic Oil Press by Shengshi Hecheng',
+      description: 'Qianlong (钱隆) hydraulic oil press machines by Shandong Shengshi Hecheng Machinery Co., Ltd — production lines, factory quotes and after-sales support.',
       themeConfig: {
         nav: buildPrimaryNav('en'),
         sidebar: buildUnifiedSidebar('en'),
@@ -3119,49 +3119,49 @@ s0.parentNode.insertBefore(s1,s0);
               items: [
                 { text: 'Product Overview', link: '/en/products' },
                 {
-                  text: '300 Series',
+                  text: 'QL300 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/300' }
                   ]
                 },
                 {
-                  text: '325 Series',
+                  text: 'QL325 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/325' }
                   ]
                 },
                 {
-                  text: '355 Series',
+                  text: 'QL355 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/355' }
                   ]
                 },
                 {
-                  text: '400 Series',
+                  text: 'QL400 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/400' }
                   ]
                 },
                 {
-                  text: '426 Series',
+                  text: 'QL426 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/426' }
                   ]
                 },
                 {
-                  text: '480 Series',
+                  text: 'QL480 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/480' }
                   ]
                 },
                 {
-                  text: '500 Series',
+                  text: 'QL500 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/500' }
@@ -3406,8 +3406,8 @@ s0.parentNode.insertBefore(s1,s0);
     zh: {
       label: '简体中文',
       lang: 'zh-CN',
-      title: '盛世赫程液压榨油机',
-      description: '专业的榨油设备制造商',
+      title: '钱隆（Qianlong）液压榨油机 · 盛世赫程',
+      description: '钱隆（Qianlong）QL300-QL500液压榨油机 · 山东盛世赫程机械有限公司，专业的榨油设备制造商',
       themeConfig: {
         nav: buildPrimaryNav('zh'),
         sidebar: buildUnifiedSidebar('zh'),
@@ -3419,49 +3419,49 @@ s0.parentNode.insertBefore(s1,s0);
               items: [
                 { text: '产品概览', link: '/zh/products' },
                 {
-                  text: '300系列',
+                  text: 'QL300系列',
                   collapsed: true,
                   items: [
                     { text: '系列概述', link: '/zh/products/300' }
                   ]
                 },
                 {
-                  text: '325系列',
+                  text: 'QL325系列',
                   collapsed: true,
                   items: [
                     { text: '系列概述', link: '/zh/products/325' }
                   ]
                 },
                 {
-                  text: '355系列',
+                  text: 'QL355系列',
                   collapsed: true,
                   items: [
                     { text: '系列概述', link: '/zh/products/355' }
                   ]
                 },
                 {
-                  text: '400系列',
+                  text: 'QL400系列',
                   collapsed: true,
                   items: [
                     { text: '系列概述', link: '/zh/products/400' }
                   ]
                 },
                 {
-                  text: '426系列',
+                  text: 'QL426系列',
                   collapsed: true,
                   items: [
                     { text: '系列概述', link: '/zh/products/426' }
                   ]
                 },
                 {
-                  text: '480系列',
+                  text: 'QL480系列',
                   collapsed: true,
                   items: [
                     { text: '系列概述', link: '/zh/products/480' }
                   ]
                 },
                 {
-                  text: '500系列',
+                  text: 'QL500系列',
                   collapsed: true,
                   items: [
                     { text: '系列概述', link: '/zh/products/500' }
@@ -3730,16 +3730,16 @@ s0.parentNode.insertBefore(s1,s0);
           ]
         },
         footer: {
-          message: '设备选型 · 生产线方案 · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a>',
-          copyright: `© ${CURRENT_YEAR} 山东盛世赫程机械有限公司`
+          message: '设备选型 · 生产线方案 · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a> · WhatsApp +86 199 0636 5856 · gavin@oil-pressing-machine.com',
+          copyright: `© ${CURRENT_YEAR} 钱隆（Qianlong）· 山东盛世赫程机械有限公司`
         }
       }
     },
     en: {
       label: 'English',
       lang: 'en-US',
-      title: 'Shengshi Hecheng Oil Press',
-      description: 'Professional Oil Press Manufacturer',
+      title: 'Qianlong (钱隆) Oil Press by Shengshi Hecheng',
+      description: 'Qianlong (钱隆) hydraulic oil presses by Shandong Shengshi Hecheng Machinery Co., Ltd — professional oil press manufacturer',
       themeConfig: {
         nav: buildPrimaryNav('en'),
         sidebar: buildUnifiedSidebar('en'),
@@ -3751,49 +3751,49 @@ s0.parentNode.insertBefore(s1,s0);
               items: [
                 { text: 'Product Overview', link: '/en/products' },
                 {
-                  text: '300 Series',
+                  text: 'QL300 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/300' }
                   ]
                 },
                 {
-                  text: '325 Series',
+                  text: 'QL325 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/325' }
                   ]
                 },
                 {
-                  text: '355 Series',
+                  text: 'QL355 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/355' }
                   ]
                 },
                 {
-                  text: '400 Series',
+                  text: 'QL400 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/400' }
                   ]
                 },
                 {
-                  text: '426 Series',
+                  text: 'QL426 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/426' }
                   ]
                 },
                 {
-                  text: '480 Series',
+                  text: 'QL480 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/480' }
                   ]
                 },
                 {
-                  text: '500 Series',
+                  text: 'QL500 Series',
                   collapsed: true,
                   items: [
                     { text: 'Series Overview', link: '/en/products/500' }
@@ -4041,16 +4041,16 @@ s0.parentNode.insertBefore(s1,s0);
           ]
         },
         footer: {
-          message: 'Machine Selection · Production Lines · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a>',
-          copyright: `© ${CURRENT_YEAR} Shandong Shengshi Hecheng Machinery Co., Ltd`
+          message: 'Machine Selection · Production Lines · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a> · WhatsApp +86 199 0636 5856 · gavin@oil-pressing-machine.com',
+          copyright: `© ${CURRENT_YEAR} Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd`
         }
       }
     },
     ru: {
       label: 'Русский',
       lang: 'ru-RU',
-      title: 'Гидравлический маслобойный пресс Shengshi Hecheng',
-      description: 'Профессиональный производитель маслобойных прессов',
+      title: 'Гидравлический маслобойный пресс Qianlong (钱隆) — Shengshi Hecheng',
+      description: 'Qianlong (钱隆) — гидравлические маслопрессы Shandong Shengshi Hecheng Machinery Co., Ltd, профессиональный производитель',
       themeConfig: {
         nav: buildPrimaryNav('ru'),
         sidebar: buildUnifiedSidebar('ru'),
@@ -4062,49 +4062,49 @@ s0.parentNode.insertBefore(s1,s0);
               items: [
                 { text: 'Обзор продукции и', link: '/ru/products' },
                 {
-                  text: 'Серия 300',
+                  text: 'Серия QL300',
                   collapsed: true,
                   items: [
                     { text: 'Обзор серии и', link: '/ru/products/300' }
                   ]
                 },
                 {
-                  text: 'Серия 325',
+                  text: 'Серия QL325',
                   collapsed: true,
                   items: [
                     { text: 'Обзор серии и', link: '/ru/products/325' }
                   ]
                 },
                 {
-                  text: 'Серия 355',
+                  text: 'Серия QL355',
                   collapsed: true,
                   items: [
                     { text: 'Обзор серии и', link: '/ru/products/355' }
                   ]
                 },
                 {
-                  text: 'Серия 400',
+                  text: 'Серия QL400',
                   collapsed: true,
                   items: [
                     { text: 'Обзор серии и', link: '/ru/products/400' }
                   ]
                 },
                 {
-                  text: 'Серия 426',
+                  text: 'Серия QL426',
                   collapsed: true,
                   items: [
                     { text: 'Обзор серии и', link: '/ru/products/426' }
                   ]
                 },
                 {
-                  text: 'Серия 480',
+                  text: 'Серия QL480',
                   collapsed: true,
                   items: [
                     { text: 'Обзор серии и', link: '/ru/products/480' }
                   ]
                 },
                 {
-                  text: 'Серия 500',
+                  text: 'Серия QL500',
                   collapsed: true,
                   items: [
                     { text: 'Обзор серии и', link: '/ru/products/500' }
@@ -4365,16 +4365,16 @@ s0.parentNode.insertBefore(s1,s0);
           ]
         },
         footer: {
-          message: 'Подбор оборудования · Производственные линии · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a>',
-          copyright: `© ${CURRENT_YEAR} Shandong Shengshi Hecheng Machinery Co., Ltd`
+          message: 'Подбор оборудования · Производственные линии · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a> · WhatsApp +86 199 0636 5856 · gavin@oil-pressing-machine.com',
+          copyright: `© ${CURRENT_YEAR} Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd`
         }
       }
     },
     fr: {
       label: 'Français',
       lang: 'fr-FR',
-      title: 'Presse à huile Shengshi Hecheng',
-      description: 'Fabricant professionnel de presses à huile',
+      title: 'Presse à huile Qianlong (钱隆) — Shengshi Hecheng',
+      description: 'Qianlong (钱隆) — presses à huile hydrauliques de Shandong Shengshi Hecheng Machinery Co., Ltd, fabricant professionnel',
       themeConfig: {
         nav: buildPrimaryNav('fr'),
         sidebar: buildUnifiedSidebar('fr'),
@@ -4386,49 +4386,49 @@ s0.parentNode.insertBefore(s1,s0);
               items: [
                 { text: 'Aperçu produits', link: '/fr/products' },
                 {
-                  text: 'Série 300 (prix)',
+                  text: 'Série QL300 (prix)',
                   collapsed: true,
                   items: [
                     { text: 'Aperçu de la série', link: '/fr/products/300' }
                   ]
                 },
                 {
-                  text: 'Série 325 (prix)',
+                  text: 'Série QL325 (prix)',
                   collapsed: true,
                   items: [
                     { text: 'Aperçu de la série', link: '/fr/products/325' }
                   ]
                 },
                 {
-                  text: 'Série 355 (prix)',
+                  text: 'Série QL355 (prix)',
                   collapsed: true,
                   items: [
                     { text: 'Aperçu de la série', link: '/fr/products/355' }
                   ]
                 },
                 {
-                  text: 'Série 400 (prix)',
+                  text: 'Série QL400 (prix)',
                   collapsed: true,
                   items: [
                     { text: 'Aperçu de la série', link: '/fr/products/400' }
                   ]
                 },
                 {
-                  text: 'Série 426 (prix)',
+                  text: 'Série QL426 (prix)',
                   collapsed: true,
                   items: [
                     { text: 'Aperçu de la série', link: '/fr/products/426' }
                   ]
                 },
                 {
-                  text: 'Série 480 (prix)',
+                  text: 'Série QL480 (prix)',
                   collapsed: true,
                   items: [
                     { text: 'Aperçu de la série', link: '/fr/products/480' }
                   ]
                 },
                 {
-                  text: 'Série 500 (prix)',
+                  text: 'Série QL500 (prix)',
                   collapsed: true,
                   items: [
                     { text: 'Aperçu de la série', link: '/fr/products/500' }
@@ -4689,16 +4689,16 @@ s0.parentNode.insertBefore(s1,s0);
           ]
         },
         footer: {
-          message: 'Choix des machines · Lignes de production · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a>',
-          copyright: `© ${CURRENT_YEAR} Shandong Shengshi Hecheng Machinery Co., Ltd`
+          message: 'Choix des machines · Lignes de production · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a> · WhatsApp +86 199 0636 5856 · gavin@oil-pressing-machine.com',
+          copyright: `© ${CURRENT_YEAR} Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd`
         }
       }
     },
     vi: {
       label: 'Tiếng Việt',
       lang: 'vi-VN',
-      title: 'Shengshi Hecheng Oil Press',
-      description: 'Nhà sản xuất máy ép dầu chuyên nghiệp',
+      title: 'Qianlong (钱隆) Oil Press by Shengshi Hecheng',
+      description: 'Qianlong (钱隆) — máy ép dầu thủy lực của Shandong Shengshi Hecheng Machinery Co., Ltd, nhà sản xuất chuyên nghiệp',
       themeConfig: {
         nav: buildPrimaryNav('vi'),
         sidebar: buildUnifiedSidebar('vi'),
@@ -4710,49 +4710,49 @@ s0.parentNode.insertBefore(s1,s0);
               items: [
                 { text: 'Tổng quan sản phẩm', link: '/vi/products' },
                 {
-                  text: 'Dòng 300',
+                  text: 'Dòng QL300',
                   collapsed: true,
                   items: [
                     { text: 'Tổng quan dòng', link: '/vi/products/300' }
                   ]
                 },
                 {
-                  text: 'Dòng 325',
+                  text: 'Dòng QL325',
                   collapsed: true,
                   items: [
                     { text: 'Tổng quan dòng', link: '/vi/products/325' }
                   ]
                 },
                 {
-                  text: 'Dòng 355',
+                  text: 'Dòng QL355',
                   collapsed: true,
                   items: [
                     { text: 'Tổng quan dòng', link: '/vi/products/355' }
                   ]
                 },
                 {
-                  text: 'Dòng 400',
+                  text: 'Dòng QL400',
                   collapsed: true,
                   items: [
                     { text: 'Tổng quan dòng', link: '/vi/products/400' }
                   ]
                 },
                 {
-                  text: 'Dòng 426',
+                  text: 'Dòng QL426',
                   collapsed: true,
                   items: [
                     { text: 'Tổng quan dòng', link: '/vi/products/426' }
                   ]
                 },
                 {
-                  text: 'Dòng 480',
+                  text: 'Dòng QL480',
                   collapsed: true,
                   items: [
                     { text: 'Tổng quan dòng', link: '/vi/products/480' }
                   ]
                 },
                 {
-                  text: 'Dòng 500',
+                  text: 'Dòng QL500',
                   collapsed: true,
                   items: [
                     { text: 'Tổng quan dòng', link: '/vi/products/500' }
@@ -4943,16 +4943,16 @@ s0.parentNode.insertBefore(s1,s0);
           ]
         },
         footer: {
-          message: 'Chọn máy · Dây chuyền sản xuất · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a>',
-          copyright: `© ${CURRENT_YEAR} Shandong Shengshi Hecheng Machinery Co., Ltd`
+          message: 'Chọn máy · Dây chuyền sản xuất · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a> · WhatsApp +86 199 0636 5856 · gavin@oil-pressing-machine.com',
+          copyright: `© ${CURRENT_YEAR} Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd`
         }
       }
     },
     bn: {
       label: 'বাংলা',
       lang: 'bn-BD',
-      title: 'শেংশি হেচেং হাইড্রোলিক অয়েল প্রেস',
-      description: 'পেশাদার অয়েল প্রেস ম্যানুফ্যাকচারার',
+      title: 'Qianlong (钱隆) হাইড্রোলিক অয়েল প্রেস — শেংশি হেচেং',
+      description: 'Qianlong (钱隆) — Shandong Shengshi Hecheng Machinery Co., Ltd-এর হাইড্রোলিক অয়েল প্রেস, পেশাদার প্রস্তুতকারক',
       themeConfig: {
         nav: buildPrimaryNav('bn'),
         sidebar: buildUnifiedSidebar('bn'),
@@ -4964,49 +4964,49 @@ s0.parentNode.insertBefore(s1,s0);
               items: [
                 { text: 'পণ্যের সারসংক্ষেপ ও দর', link: '/bn/products' },
                 {
-                  text: '৩০০ সিরিজ দর',
+                  text: 'QL300 সিরিজ দর',
                   collapsed: true,
                   items: [
                     { text: 'সিরিজ ওভারভিউ ও দর', link: '/bn/products/300' }
                   ]
                 },
                 {
-                  text: '৩২৫ সিরিজ দর',
+                  text: 'QL325 সিরিজ দর',
                   collapsed: true,
                   items: [
                     { text: 'সিরিজ ওভারভিউ ও দর', link: '/bn/products/325' }
                   ]
                 },
                 {
-                  text: '৩৫৫ সিরিজ দর',
+                  text: 'QL355 সিরিজ দর',
                   collapsed: true,
                   items: [
                     { text: 'সিরিজ ওভারভিউ ও দর', link: '/bn/products/355' }
                   ]
                 },
                 {
-                  text: '৪০০ সিরিজ দর',
+                  text: 'QL400 সিরিজ দর',
                   collapsed: true,
                   items: [
                     { text: 'সিরিজ ওভারভিউ ও দর', link: '/bn/products/400' }
                   ]
                 },
                 {
-                  text: '৪২৬ সিরিজ দর',
+                  text: 'QL426 সিরিজ দর',
                   collapsed: true,
                   items: [
                     { text: 'সিরিজ ওভারভিউ ও দর', link: '/bn/products/426' }
                   ]
                 },
                 {
-                  text: '৪৮০ সিরিজ দর',
+                  text: 'QL480 সিরিজ দর',
                   collapsed: true,
                   items: [
                     { text: 'সিরিজ ওভারভিউ ও দর', link: '/bn/products/480' }
                   ]
                 },
                 {
-                  text: '৫০০ সিরিজ দর',
+                  text: 'QL500 সিরিজ দর',
                   collapsed: true,
                   items: [
                     { text: 'সিরিজ ওভারভিউ ও দর', link: '/bn/products/500' }
@@ -5267,8 +5267,8 @@ s0.parentNode.insertBefore(s1,s0);
           ]
         },
         footer: {
-          message: 'মেশিন নির্বাচন · উৎপাদন লাইন · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a>',
-          copyright: `© ${CURRENT_YEAR} Shandong Shengshi Hecheng Machinery Co., Ltd`
+          message: 'মেশিন নির্বাচন · উৎপাদন লাইন · <a href="https://hydraulic-oil-press.com/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com</a> · WhatsApp +86 199 0636 5856 · gavin@oil-pressing-machine.com',
+          copyright: `© ${CURRENT_YEAR} Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd`
         }
       }
     }

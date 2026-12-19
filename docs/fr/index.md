@@ -11,7 +11,7 @@ image: "/images/hero-oil-press.webp"
     Fabricant de presses à huile hydrauliques pour projets B2B
   </h1>
   <h2 style="font-size: 1.5rem; font-weight: 500; color: var(--vp-c-text-2);">
-    Shandong Shengshi Hecheng Machinery Co., Ltd.
+    Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd.
   </h2>
 </div>
 
@@ -60,45 +60,45 @@ image: "/images/hero-oil-press.webp"
 
 <div class="product-series">
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="Presse à huile série 300" decoding="async" loading="lazy" width="1200" height="1600">
-    <h3>Série 300</h3>
+    <img src="/images/300-325-series.webp" alt="Presse à huile série QL300" decoding="async" loading="lazy" width="1200" height="1600">
+    <h3>Série QL300</h3>
     <p>À étudier pour un procédé de pressage à chaud, avec préparation thermique de la matière avant pressage. Demandez la configuration selon votre huile et votre organisation de production.</p>
     <a href="/fr/products/300" class="learn-more">Voir le modèle et demander le prix</a>
   </div>
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="Presse à huile série 325" decoding="async" loading="lazy" width="1200" height="1600">
-    <h3>Série 325</h3>
-    <p>Autre option de la gamme orientée pressage à chaud. Comparez-la à la série 300 à partir de la matière, du cycle de travail et des équipements de prétraitement.</p>
+    <img src="/images/300-325-series.webp" alt="Presse à huile série QL325" decoding="async" loading="lazy" width="1200" height="1600">
+    <h3>Série QL325</h3>
+    <p>Autre option de la gamme orientée pressage à chaud. Comparez-la à la série QL300 à partir de la matière, du cycle de travail et des équipements de prétraitement.</p>
     <a href="/fr/products/325" class="learn-more">Voir le modèle et demander le prix</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Presse à huile série 355" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>Série 355</h3>
+    <img src="/images/355-500-series.webp" alt="Presse à huile série QL355" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>Série QL355</h3>
     <p>Gamme de pressage à froid : nettoyage, séchage doux si nécessaire, broyage, puis pressage hydraulique direct. La compatibilité est confirmée selon la matière.</p>
     <a href="/fr/products/355" class="learn-more">Voir le modèle et demander le prix</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Presse à huile série 400" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>Série 400</h3>
+    <img src="/images/355-500-series.webp" alt="Presse à huile série QL400" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>Série QL400</h3>
     <p>Option de la gamme à froid avec broyage suivi d'un pressage direct. Le devis est établi après comparaison de la matière, du lot et de la ligne associée.</p>
     <a href="/fr/products/400" class="learn-more">Voir le modèle et demander le prix</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Presse à huile série 426" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>Série 426</h3>
+    <img src="/images/355-500-series.webp" alt="Presse à huile série QL426" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>Série QL426</h3>
     <p>Configuration à froid à sélectionner selon l'échantillon et le schéma de production : la matière préparée est broyée puis pressée directement.</p>
     <a href="/fr/products/426" class="learn-more">Voir le modèle et demander le prix</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Presse à huile série 480" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>Série 480</h3>
+    <img src="/images/355-500-series.webp" alt="Presse à huile série QL480" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>Série QL480</h3>
     <p>Modèle de la gamme à froid, disponible pour l'achat d'une machine seule ou l'intégration à une ligne avec broyage, filtration et conditionnement.</p>
     <a href="/fr/products/480" class="learn-more">Voir le modèle et demander le prix</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="Presse à huile série 500" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>Série 500</h3>
-    <p>Référence de la gamme 355-500 orientée pressage à froid après broyage. Le choix final dépend des essais matière et du périmètre de fourniture.</p>
+    <img src="/images/355-500-series.webp" alt="Presse à huile série QL500" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>Série QL500</h3>
+    <p>Référence de la gamme QL355-QL500 orientée pressage à froid après broyage. Le choix final dépend des essais matière et du périmètre de fourniture.</p>
     <a href="/fr/products/500" class="learn-more">Voir le modèle et demander le prix</a>
   </div>
 </div>
@@ -114,7 +114,7 @@ image: "/images/hero-oil-press.webp"
   <div class="advantage-item">
     <div class="advantage-icon">💧</div>
     <h3>Procédé chaud ou froid</h3>
-    <p>Les séries 300/325 sont orientées pressage à chaud. Les séries 355-500 privilégient le broyage puis le pressage à froid direct, sous réserve de validation de la matière.</p>
+    <p>Les séries QL300/QL325 sont orientées pressage à chaud. Les séries QL355-QL500 privilégient le broyage puis le pressage à froid direct, sous réserve de validation de la matière.</p>
   </div>
   <div class="advantage-item">
     <div class="advantage-icon">🛠️</div>
@@ -165,7 +165,7 @@ image: "/images/hero-oil-press.webp"
       <span>Graines de coton</span>
     </div>
   </div>
-  <p class="materials-more">Les séries 300/325 sont orientées vers le pressage à chaud. Pour les séries 355-500, le parcours privilégié est le nettoyage, le séchage doux si nécessaire, le broyage, puis le pressage à froid direct. La compatibilité et le prétraitement sont confirmés à partir de la matière ou d'un échantillon.</p>
+  <p class="materials-more">Les séries QL300/QL325 sont orientées vers le pressage à chaud. Pour les séries QL355-QL500, le parcours privilégié est le nettoyage, le séchage doux si nécessaire, le broyage, puis le pressage à froid direct. La compatibilité et le prétraitement sont confirmés à partir de la matière ou d'un échantillon.</p>
 </div>
 
 ## Services d'ingénierie
@@ -220,8 +220,8 @@ image: "/images/hero-oil-press.webp"
 <div class="contact-section">
   <div class="contact-info">
     <h3>Gavin Lee - votre interlocuteur commercial pour la sélection et le devis</h3>
-    <p><strong>📱 WeChat :</strong> +8619906365856</p>
-    <p><strong>📱 WhatsApp :</strong> +8619906365856</p>
+    <p><strong>📱 WeChat :</strong> +86 199 0636 5856</p>
+    <p><strong>📱 WhatsApp :</strong> +86 199 0636 5856</p>
     <p><strong>📧 Email :</strong> roryshanshan@gmail.com</p>
     <p><strong>📧 Commercial :</strong> gavin@oil-pressing-machine.com</p>
     <p><strong>🏭 Adresse :</strong> No. 5888, Yineng Street, Development Zone, Qingzhou City, Shandong Province, China</p>

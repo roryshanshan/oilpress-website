@@ -1,8 +1,8 @@
 ---
 layout: home
 title: "Hydraulic Oil Press Manufacturer | Machines, Price & Quote"
-description: "Factory-direct 300-500 series hydraulic oil press machines and complete edible oil production lines. Compare models, get quotes and export support."
-keywords: hydraulic oil press price, hydraulic oil press manufacturer, oil press quote, oil press procurement, oil processing line supplier, factory direct, after-sales service, Shengshi Hecheng
+description: "Factory-direct QL300-QL500 series hydraulic oil press machines and complete edible oil production lines. Compare models, get quotes and export support."
+keywords: hydraulic oil press price, hydraulic oil press manufacturer, oil press quote, oil press procurement, oil processing line supplier, factory direct, after-sales service, Qianlong, 钱隆, Shengshi Hecheng
 image: "/images/hero-oil-press.webp"
 ---
 
@@ -11,7 +11,7 @@ image: "/images/hero-oil-press.webp"
     Hydraulic Oil Press Machines and Edible Oil Production Lines
   </h1>
   <h2 style="font-size: 1.5rem; font-weight: 500; color: var(--vp-c-text-2);">
-    Shandong Shengshi Hecheng Machinery Co., Ltd.
+    Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd.
   </h2>
 </div>
 
@@ -29,7 +29,7 @@ image: "/images/hero-oil-press.webp"
 <div class="hero-section">
   <div class="hero-content">
     <h2>Factory-Built Hydraulic Oil Presses and Complete Processing Lines</h2>
-    <p>Compare 300-500 series machines, confirm the process for your raw material, and request a factory quotation with export and after-sales support.</p>
+    <p>Compare QL300-QL500 series machines, confirm the process for your raw material, and request a factory quotation with export and after-sales support.</p>
     <div class="hero-buttons">
       <a href="/en/products/" class="primary-button">View Products</a>
       <a href="/en/contact/" class="contact-link-button">Get Price & Quote</a>
@@ -60,44 +60,44 @@ image: "/images/hero-oil-press.webp"
 
 <div class="product-series">
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="300 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1600">
-    <h3>300 Series</h3>
+    <img src="/images/300-325-series.webp" alt="QL300 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1600">
+    <h3>QL300 Series</h3>
     <p>Entry hot-press model; capacity is calculated by barrel size, batch load, cycle time, and working hours.</p>
     <a href="/en/products/300" class="learn-more">Learn More</a>
   </div>
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="325 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1600">
-    <h3>325 Series</h3>
+    <img src="/images/300-325-series.webp" alt="QL325 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1600">
+    <h3>QL325 Series</h3>
     <p>Hot-press workhorse for small workshops; output depends on barrel configuration and batch rhythm.</p>
     <a href="/en/products/325" class="learn-more">Learn More</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="355 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>355 Series</h3>
+    <img src="/images/355-500-series.webp" alt="QL355 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL355 Series</h3>
     <p>Stronger pressure structure for premium batch pressing and cold-press projects.</p>
     <a href="/en/products/355" class="learn-more">Learn More</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="400 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>400 Series</h3>
+    <img src="/images/355-500-series.webp" alt="QL400 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL400 Series</h3>
     <p>Mid-range cold-press model; match barrel size and raw material before estimating output.</p>
     <a href="/en/products/400" class="learn-more">Learn More</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="426 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>426 Series</h3>
+    <img src="/images/355-500-series.webp" alt="QL426 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL426 Series</h3>
     <p>Stable high-pressure option for harder oilseeds and longer production schedules.</p>
     <a href="/en/products/426" class="learn-more">Learn More</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="480 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>480 Series</h3>
+    <img src="/images/355-500-series.webp" alt="QL480 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL480 Series</h3>
     <p>Heavy-duty cold-press model for projects that need more pressure reserve and stable batches.</p>
     <a href="/en/products/480" class="learn-more">Learn More</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="500 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>500 Series</h3>
+    <img src="/images/355-500-series.webp" alt="QL500 Series Oil Press" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL500 Series</h3>
     <p>Flagship high-pressure model; real capacity still depends on barrel setup and full-cycle timing.</p>
     <a href="/en/products/500" class="learn-more">Learn More</a>
   </div>
@@ -224,10 +224,10 @@ image: "/images/hero-oil-press.webp"
 ## Frequently Asked Questions
 
 ### What oilseeds can your hydraulic presses process?
-The 300/325 series are mainly positioned for prepared hot-press materials such as peanut and sesame. The 355-500 series focus on cold pressing after cleaning, low-temperature drying when required, and crushing for walnut, sea buckthorn, perilla, dried coconut or copra, tea seed, hemp seed, flaxseed, almond, pine nut, and pumpkin seed. New materials and industrial residues require sample evaluation. Review the [solutions pages](/en/solutions/) before requesting a quote.
+The QL300/QL325 series are mainly positioned for prepared hot-press materials such as peanut and sesame. The QL355-QL500 series focus on cold pressing after cleaning, low-temperature drying when required, and crushing for walnut, sea buckthorn, perilla, dried coconut or copra, tea seed, hemp seed, flaxseed, almond, pine nut, and pumpkin seed. New materials and industrial residues require sample evaluation. Review the [solutions pages](/en/solutions/) before requesting a quote.
 
-### How do I choose between 300/325/355/400/426/480/500 series?
-Selection depends on raw material, preparation route, pressure requirement, barrel configuration, batch cycle, working hours, and filtration target. Use 300/325 as the hot-press starting range and compare 355-500 for direct cold pressing after crushing. Start from the [product overview](/en/products/) and request a matched configuration.
+### How do I choose between QL300/QL325/QL355/QL400/QL426/QL480/QL500 series?
+Selection depends on raw material, preparation route, pressure requirement, barrel configuration, batch cycle, working hours, and filtration target. Use QL300/QL325 as the hot-press starting range and compare QL355-QL500 for direct cold pressing after crushing. Start from the [product overview](/en/products/) and request a matched configuration.
 
 ### Do you provide full line support beyond the main press?
 Yes. We provide pre-treatment, filtration, refining, dewaxing, filling, and supporting equipment. See [supporting equipment](/en/products/supporting), [oil filtration equipment](/en/products/filtration-equipment), [refining and dewaxing equipment](/en/products/refining-and-dewaxing-equipment), and [filling solutions](/en/solutions/filling-packages).
@@ -237,8 +237,8 @@ Yes. We provide pre-treatment, filtration, refining, dewaxing, filling, and supp
 <div class="contact-section">
   <div class="contact-info">
     <h3>Gavin Lee - Professional Sales Director at Your Service</h3>
-    <p><strong>📱 WeChat:</strong> +8619906365856</p>
-    <p><strong>📱 WhatsApp:</strong> +8619906365856</p>
+    <p><strong>📱 WeChat:</strong> +86 199 0636 5856</p>
+    <p><strong>📱 WhatsApp:</strong> +86 199 0636 5856</p>
     <p><strong>📧 Email:</strong> roryshanshan@gmail.com</p>
     <p><strong>📧 Business:</strong> gavin@oil-pressing-machine.com</p>
     <p><strong>🏭 Address:</strong> No. 5888, Yineng Street, Development Zone, Qingzhou City, Shandong Province, China</p>

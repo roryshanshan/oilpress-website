@@ -1,8 +1,8 @@
 ---
 layout: home
 title: "液压榨油机厂家｜价格/报价/采购/生产线"
-description: "300-500系列液压榨油机与成套食用油生产线，提供厂家价格、型号选型、采购报价和售后支持，面向油厂、作坊及出口项目对接。"
-keywords: 液压榨油机价格, 液压榨油机厂家, 榨油机报价, 采购, 生产线, 成套设备, 售后服务, 盛世赫程
+description: "QL300-QL500系列液压榨油机与成套食用油生产线，提供厂家价格、型号选型、采购报价和售后支持，面向油厂、作坊及出口项目对接。"
+keywords: 钱隆, Qianlong, 液压榨油机价格, 液压榨油机厂家, 榨油机报价, 采购, 生产线, 成套设备, 售后服务, 盛世赫程
 image: "/images/hero-oil-press.webp"
 ---
 
@@ -11,7 +11,7 @@ image: "/images/hero-oil-press.webp"
     液压榨油机专业制造商
   </h1>
   <h2 style="font-size: 1.5rem; font-weight: 500; color: var(--vp-c-text-2);">
-    山东盛世赫程机械有限公司
+    钱隆（Qianlong）· 山东盛世赫程机械有限公司
   </h2>
 </div>
 
@@ -29,7 +29,7 @@ image: "/images/hero-oil-press.webp"
 <div class="hero-section">
   <div class="hero-content">
     <h2>液压榨油机与油料加工生产线厂家直供</h2>
-    <p>比较300-500系列机型，确认原料工艺，并获取包含出口包装、安装资料和售后范围的厂家报价。</p>
+    <p>比较QL300-QL500系列机型，确认原料工艺，并获取包含出口包装、安装资料和售后范围的厂家报价。</p>
     <div class="hero-buttons">
       <a href="/zh/products/" class="primary-button">查看产品系列</a>
       <a href="/zh/contact/" class="contact-link-button">获取价格/报价</a>
@@ -60,44 +60,44 @@ image: "/images/hero-oil-press.webp"
 
 <div class="product-series">
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="300系列榨油机" decoding="async" loading="lazy" width="1200" height="1600">
-    <h3>300系列</h3>
+    <img src="/images/300-325-series.webp" alt="QL300系列榨油机" decoding="async" loading="lazy" width="1200" height="1600">
+    <h3>QL300系列</h3>
     <p>入门热榨机型；产能需按榨桶尺寸、单批装料、单批周期和工时核算。</p>
     <a href="/zh/products/300" class="learn-more">了解更多</a>
   </div>
   <div class="product-card">
-    <img src="/images/300-325-series.webp" alt="325系列榨油机" decoding="async" loading="lazy" width="1200" height="1600">
-    <h3>325系列</h3>
+    <img src="/images/300-325-series.webp" alt="QL325系列榨油机" decoding="async" loading="lazy" width="1200" height="1600">
+    <h3>QL325系列</h3>
     <p>小型油坊热榨主力机型；实际产量取决于榨桶配置和批次节拍。</p>
     <a href="/zh/products/325" class="learn-more">了解更多</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="355系列榨油机" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>355系列</h3>
+    <img src="/images/355-500-series.webp" alt="QL355系列榨油机" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL355系列</h3>
     <p>压力和结构更强，适合精品批次压榨和冷榨项目。</p>
     <a href="/zh/products/355" class="learn-more">了解更多</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="400系列榨油机" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>400系列</h3>
+    <img src="/images/355-500-series.webp" alt="QL400系列榨油机" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL400系列</h3>
     <p>中段冷榨机型；应先匹配榨桶尺寸和原料，再估算产量。</p>
     <a href="/zh/products/400" class="learn-more">了解更多</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="426系列榨油机" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>426系列</h3>
+    <img src="/images/355-500-series.webp" alt="QL426系列榨油机" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL426系列</h3>
     <p>更稳定的高压力配置，适合较硬油料和长时间生产。</p>
     <a href="/zh/products/426" class="learn-more">了解更多</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="480系列榨油机" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>480系列</h3>
+    <img src="/images/355-500-series.webp" alt="QL480系列榨油机" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL480系列</h3>
     <p>重载冷榨机型，适合需要更高压力储备和稳定批次的项目。</p>
     <a href="/zh/products/480" class="learn-more">了解更多</a>
   </div>
   <div class="product-card">
-    <img src="/images/355-500-series.webp" alt="500系列榨油机" decoding="async" loading="lazy" width="1200" height="1200">
-    <h3>500系列</h3>
+    <img src="/images/355-500-series.webp" alt="QL500系列榨油机" decoding="async" loading="lazy" width="1200" height="1200">
+    <h3>QL500系列</h3>
     <p>旗舰高压力机型；真实产能仍需按榨桶和完整周期计算。</p>
     <a href="/zh/products/500" class="learn-more">了解更多</a>
   </div>
@@ -224,10 +224,10 @@ image: "/images/hero-oil-press.webp"
 ## 常见问题
 
 ### 设备支持哪些油料原料？
-300/325系列主要面向花生、芝麻等经过预处理的热榨路线。355-500系列重点用于原料清理、必要时低温干燥、粉碎后直接冷榨，适合核桃、沙棘、紫苏籽、干椰肉或椰干、茶籽、火麻籽、亚麻籽、杏仁、松子和南瓜籽等。新原料及工业残渣需先评估样品。可在[解决方案页面](/zh/solutions/)查看更完整的原料与工艺匹配。
+QL300/QL325系列主要面向花生、芝麻等经过预处理的热榨路线。QL355-QL500系列重点用于原料清理、必要时低温干燥、粉碎后直接冷榨，适合核桃、沙棘、紫苏籽、干椰肉或椰干、茶籽、火麻籽、亚麻籽、杏仁、松子和南瓜籽等。新原料及工业残渣需先评估样品。可在[解决方案页面](/zh/solutions/)查看更完整的原料与工艺匹配。
 
-### 300/325/355/400/426/480/500 系列如何选型？
-建议按原料、预处理路线、压力需求、榨桶配置、批次周期、每日工时和过滤目标综合评估。300/325可作为热榨起点，355-500用于比较粉碎后直接冷榨方案。可先查看[产品总览](/zh/products/)，再获取匹配的厂家配置。
+### QL300/QL325/QL355/QL400/QL426/QL480/QL500 系列如何选型？
+建议按原料、预处理路线、压力需求、榨桶配置、批次周期、每日工时和过滤目标综合评估。QL300/QL325可作为热榨起点，QL355-QL500用于比较粉碎后直接冷榨方案。可先查看[产品总览](/zh/products/)，再获取匹配的厂家配置。
 
 ### 除主机外是否提供整线配套？
 提供。我们可提供预处理、过滤、精炼、脱蜡、灌装等配套设备与整线方案。可查看[配套设备](/zh/products/supporting)、[过滤设备](/zh/products/filtration-equipment)、[精炼与脱蜡设备](/zh/products/refining-and-dewaxing-equipment)与[灌装配套方案](/zh/solutions/filling-packages)。
@@ -237,8 +237,8 @@ image: "/images/hero-oil-press.webp"
 <div class="contact-section">
   <div class="contact-info">
     <h3>Gavin Lee - 专业的销售总监为您提供服务</h3>
-    <p><strong>📱 微信：</strong> +8619906365856</p>
-    <p><strong>📱 WhatsApp：</strong> +8619906365856</p>
+    <p><strong>📱 微信：</strong> +86 199 0636 5856</p>
+    <p><strong>📱 WhatsApp：</strong> +86 199 0636 5856</p>
     <p><strong>📧 邮箱：</strong> roryshanshan@gmail.com</p>
     <p><strong>📧 商务：</strong> gavin@oil-pressing-machine.com</p>
     <p><strong>🏭 地址：</strong> 山东省潍坊市青州市开发区益能街5888号</p>
