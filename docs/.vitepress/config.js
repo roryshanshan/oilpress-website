@@ -2565,7 +2565,17 @@ const buildUnifiedSidebar = (locale) => {
     ...directChildPaths(locale, `/news/${category}`).map((path) => sidebarItem(locale, path))
   ])
 
+  const fillingSidebar = [
+    sidebarGroup(t.filling, [
+      sidebarItem(locale, '/products', t.products),
+      sidebarItem(locale, '/products/filling-equipment', t.overview),
+      ...fillingItems
+    ], false)
+  ]
+
   return {
+    [`${prefix}/products/filling-equipment`]: fillingSidebar,
+    [`${prefix}/products/filling`]: fillingSidebar,
     [`${prefix}/products`]: [
       sidebarGroup(t.products, [
         sidebarItem(locale, '/products', t.overview),
@@ -2577,7 +2587,7 @@ const buildUnifiedSidebar = (locale) => {
           sidebarItem(locale, '/products/refining-and-dewaxing-equipment'),
           ...supportingPaths.map((path) => sidebarItem(locale, path))
         ]),
-        sidebarGroup(t.filling, [sidebarItem(locale, '/products/filling-equipment'), ...fillingItems])
+        sidebarItem(locale, '/products/filling-equipment', t.filling)
       ], false)
     ],
     [`${prefix}/solutions`]: [

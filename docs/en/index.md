@@ -6,13 +6,29 @@ keywords: hydraulic oil press price, hydraulic oil press manufacturer, oil press
 image: "/images/hero-oil-press.webp"
 ---
 
-<div style="text-align: center; margin: 2rem 0;">
-  <h1 style="font-size: 2rem; font-weight: bold; color: var(--vp-c-brand); margin-bottom: 0.5rem;">
+<div style="text-align: center; margin: 1.25rem 0 1.5rem;">
+  <h1 style="font-size: 2rem; font-weight: bold; color: var(--vp-c-brand); margin-bottom: 0.4rem;">
     Hydraulic Oil Press Machines and Edible Oil Production Lines
   </h1>
-  <h2 style="font-size: 1.5rem; font-weight: 500; color: var(--vp-c-text-2);">
+  <h2 style="font-size: 1.35rem; font-weight: 500; color: var(--vp-c-text-2);">
     Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd.
   </h2>
+</div>
+
+<div class="hero-section">
+  <div class="hero-content">
+    <h2>Factory-Built Hydraulic Oil Presses and Complete Processing Lines</h2>
+    <p>Compare QL300-QL500 series machines, confirm the hot-press or cold-press route for your oilseed, and get factory-direct FOB quotes with export packing and after-sales support.</p>
+    <div class="hero-buttons">
+      <a href="https://wa.me/8619906365856?text=Hi%21%20I%20would%20like%20FOB%20factory%20price%20and%20specs%20for%20a%20hydraulic%20oil%20press." class="primary-button" target="_blank" rel="noopener noreferrer" style="background-color:#16a34a!important;">WhatsApp FOB Quote</a>
+      <a href="/images/qianlong-hydraulic-oil-press-catalog-2026-en.pdf" class="secondary-button" target="_blank" rel="noopener">Download 2026 Catalog (PDF)</a>
+      <a href="/en/products" class="contact-link-button">View QL300–QL500 Models</a>
+      <a href="/en/contact" class="secondary-button">Request Written Quote</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="/images/hero-oil-press.webp" alt="Shengshi Hecheng Hydraulic Oil Press" decoding="async" fetchpriority="high" loading="eager" width="1200" height="800">
+  </div>
 </div>
 
 <div style="margin: 2rem 0;">
@@ -24,22 +40,6 @@ image: "/images/hero-oil-press.webp"
           allowfullscreen
           style="width: 100%; height: 500px; display: block;">
   </iframe>
-</div>
-
-<div class="hero-section">
-  <div class="hero-content">
-    <h2>Factory-Built Hydraulic Oil Presses and Complete Processing Lines</h2>
-    <p>Compare QL300-QL500 series machines, confirm the process for your raw material, and request a factory quotation with export and after-sales support.</p>
-    <div class="hero-buttons">
-      <a href="/en/products/" class="primary-button">View Products</a>
-      <a href="/en/contact/" class="contact-link-button">Get Price & Quote</a>
-      <a href="/images/qianlong-hydraulic-oil-press-catalog-2026-en.pdf" class="secondary-button" target="_blank" rel="noopener">Download Catalog 2026 (PDF)</a>
-      <a href="https://hydraulic-oil-press.com/" class="secondary-button">Hydraulic oil press main site</a>
-    </div>
-  </div>
-  <div class="hero-image">
-    <img src="/images/hero-oil-press.webp" alt="Shengshi Hecheng Hydraulic Oil Press" decoding="async" fetchpriority="high" loading="eager" width="1200" height="800">
-  </div>
 </div>
 
 ## Company Profile

@@ -1,6 +1,6 @@
 ---
 title: "Hydraulic Oil Press Price & Quote | Contact Manufacturer"
-description: "Contact Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery for oil press prices, production-line quotes, model selection, delivery, and after-sales scope."
+description: "Contact Qianlong (Shengshi Hecheng) for oil press prices, production-line quotes, model selection, delivery, and after-sales support."
 keywords: oil press quote, oil press price, contact manufacturer, procurement support, after-sales service
 ---
 

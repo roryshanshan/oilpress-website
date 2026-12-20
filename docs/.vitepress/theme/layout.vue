@@ -149,6 +149,25 @@
       <a href="https://wa.me/8615615763222" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp +86 156 1576 3222" title="WhatsApp +86 156 1576 3222">WA</a>
     </div>
 
+    <nav class="mobile-sticky-cta" :aria-label="mobileCta.aria">
+      <a
+        class="mobile-sticky-cta__pdf"
+        :href="mobileCatalogHref"
+        target="_blank"
+        rel="noopener"
+      >
+        ↓ {{ mobileCta.catalog }}
+      </a>
+      <a
+        class="mobile-sticky-cta__wa"
+        :href="mobileWhatsappHref"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {{ mobileCta.whatsapp }}
+      </a>
+    </nav>
+
     <BackToTop />
   </div>
 </template>
@@ -186,6 +205,21 @@ let speedInsights = null
 const currentLocale = computed(() => getLocaleFromPath(route.path))
 const t = computed(() => getLocaleCopy(currentLocale.value))
 const mobileNavigation = computed(() => buildMobileNavigation(currentLocale.value))
+const mobileCtaByLocale = {
+  en: { aria: 'Quick inquiry actions', catalog: '2026 Catalog', whatsapp: 'WhatsApp Quote', msg: 'Hi! I would like FOB factory price and specs for' },
+  zh: { aria: '快速咨询入口', catalog: '2026 画册', whatsapp: 'WhatsApp 询价', msg: '你好，我想咨询厂家报价与参数：' },
+  fr: { aria: 'Actions de devis rapide', catalog: 'Catalogue 2026', whatsapp: 'Devis WhatsApp', msg: 'Bonjour, je souhaite un devis FOB et la fiche technique pour' },
+  ru: { aria: 'Быстрый запрос цены', catalog: 'Каталог 2026', whatsapp: 'Цена в WhatsApp', msg: 'Здравствуйте! Нужна заводская цена FOB и характеристики для' },
+  vi: { aria: 'Liên hệ báo giá nhanh', catalog: 'Catalogue 2026', whatsapp: 'Báo giá WhatsApp', msg: 'Xin chào, tôi muốn nhận báo giá FOB và thông số cho' },
+  bn: { aria: 'দ্রুত কোটেশন', catalog: 'ক্যাটালগ ২০২৬', whatsapp: 'WhatsApp কোটেশন', msg: 'হ্যালো, আমি FOB ফ্যাক্টরি দাম ও স্পেসিফিকেশন জানতে চাই:' }
+}
+const mobileCta = computed(() => mobileCtaByLocale[currentLocale.value] || mobileCtaByLocale.en)
+const mobileCatalogHref = computed(() => `/images/qianlong-hydraulic-oil-press-catalog-2026-${currentLocale.value}.pdf`)
+const mobileWhatsappHref = computed(() => {
+  const title = route.data?.title || 'Hydraulic Oil Press'
+  const text = `${mobileCta.value.msg} ${title}`
+  return `https://wa.me/8619906365856?text=${encodeURIComponent(text)}`
+})
 const showFillingSeriesDirectory = computed(() =>
   /\/(?:products\/filling-equipment|solutions\/filling-packages)\/?$/.test(route.path)
 )
@@ -367,7 +401,9 @@ onUnmounted(() => {
 .floating-contact{position:fixed;right:18px;top:50%;z-index:45;display:grid;gap:10px;transform:translateY(-50%)}
 .floating-contact a{display:flex;width:48px;height:48px;align-items:center;justify-content:center;border:2px solid #fff;border-radius:50%;background:#0b8f55;color:#fff;font-size:13px;font-weight:900;text-decoration:none;box-shadow:0 10px 26px rgba(11,71,46,.25)}
 .floating-contact a:last-child{background:#155f46}
+.mobile-sticky-cta{display:none}
 @media(min-width:1280px) and (max-width:1599px){.desktop-actions{margin-left:6px}.desktop-actions .brand-icon{display:none}.desktop-language-button strong{max-width:64px}}
 @media(max-width:1279px){.desktop-actions{display:none}.mobile-top-actions{display:flex}.floating-contact{right:12px;top:auto;bottom:18px;transform:none}.floating-contact a{width:44px;height:44px}.wechat-popover{display:none}}
+@media(max-width:768px){.floating-contact{display:none}.mobile-sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:55;display:grid;grid-template-columns:0.9fr 1.25fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid #dde3df;box-shadow:0 -8px 24px rgba(15,23,42,.08)}.mobile-sticky-cta a{display:flex;min-height:44px;align-items:center;justify-content:center;border-radius:8px;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.mobile-sticky-cta__pdf{background:#f8faf9;color:#17251d;border:1.5px solid #cbd5ce}.mobile-sticky-cta__wa{background:#16a34a;color:#fff;box-shadow:0 4px 12px rgba(22,163,74,.25)}}
 @media(max-width:420px){.mobile-top-actions{gap:6px}.mobile-action-button{display:flex;width:60px;min-width:60px;align-items:center;justify-content:center;padding:0 6px;text-align:center}.mobile-action-kicker{display:none}.mobile-action-button strong{max-width:48px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mobile-menu-trigger{width:44px;min-width:44px;padding:0}.mobile-menu-trigger>span:last-child{display:none}}
 </style>
