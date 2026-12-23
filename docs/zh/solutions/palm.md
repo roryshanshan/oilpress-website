@@ -66,6 +66,43 @@ image: "/images/hot-pressing-process-of-palm-pulp-palm-kernel-7153ac8a85.webp"
 - [精炼与脱蜡设备](/zh/products/refining-and-dewaxing-equipment)
 - [灌装设备](/zh/products/filling-equipment)
 
+## 10 吨/小时棕榈果压榨及仁果分离成套生产线（完整 24 项设备明细）
+
+![10吨/小时棕榈果压榨及澄清成套车间实景](/images/palm10t/palm-10t-plant-3d.jpg)
+
+![10吨/小时棕榈果压榨及仁果分离成套工艺流程图](/images/palm10t/palm-10t-workflow-zh.jpg)
+
+![红棕榈毛油CPO与清棕榈仁油PKO双瓶实拍](/images/palm10t/cover-palm-10t.jpg)
+
+以下为我厂标准 **10 吨/小时鲜棕榈果串（FFB）压榨及仁果分离交钥匙成套线设备清单**（双 `ZZG43.0` 煮杀酵锅、`5T-200` 脱果机、`DSJ-800` 捣碎机、双 `PALM-10` 双螺杆主力机、`BK630` 板框过滤机及真空干燥系统）：
+
+| 序号 / 编号 | 设备品名 | 规格与型号 | 功率 | 数量 | 设备实拍图 |
+| --- | --- | --- | --- | --- | --- |
+| 1 · L101A/B | **煮杀酵锅** | ZZG43.0 | 蒸汽加热 | 2 台 | <img src="/images/palm10t/01-sterilizer-zzg43.jpg" alt="ZZG43.0 煮杀酵锅" width="120" /> |
+| 2 · L103 | **脱果机** | 5T-200 | 5.5 kW | 1 台 | <img src="/images/palm10t/02-thresher-5t200.jpg" alt="5T-200 脱果机" width="120" /> |
+| 3 · L105 | 果粒输送机 | LXS200 | 1.5 kW | 1 台 | <img src="/images/palm10t/03-conveyor-lxs200.jpg" alt="LXS200 果粒输送机" width="120" /> |
+| 4 · L106 | 空果串输送机 | PD450 | 2.2 kW | 1 台 | 标准皮带输送 |
+| 5 · L107 | 果粒提升机 | TSJ30/26 | 4.0 kW | 1 台 | <img src="/images/palm10t/05-elevator-tsj30.jpg" alt="TSJ30/26 果粒提升机" width="120" /> |
+| 6 · L108 | **捣碎机** | DSJ-800 | 5.5 kW | 1 台 | <img src="/images/palm10t/06-digester-dsj800.jpg" alt="DSJ-800 捣碎机" width="120" /> |
+| 7 · L109 | **双螺杆榨油机（核心主机）** | **PALM-10** | **15 + 4 kW** | **2 台** | <img src="/images/palm10t/07-double-screw-palm10.jpg" alt="PALM-10 双螺杆榨油机" width="120" /> |
+| 8 · L110 | 果渣输送机 | LXS200 | 4.0 kW | 1 台 | <img src="/images/palm10t/08-cake-conveyor-lxs200.jpg" alt="LXS200 果渣输送机" width="120" /> |
+| 9 · L111 | 振动过滤机 | ZDS1500 | 0.37 kW × 2 | 2 台 | <img src="/images/palm10t/09-vibrating-screen-zds1500.jpg" alt="ZDS1500 振动过滤机" width="120" /> |
+| 10 · P101 | 澄油箱 | ZCX-2 | 1.5 kW | 1 台 | <img src="/images/palm10t/10-clarification-tank-zcx2.jpg" alt="ZCX-2 澄油箱" width="120" /> |
+| 11 · L112 | 油泵 + 精炼锅 + 泥浆泵 | YCB-55 + 精炼锅 | 2.2 kW | 4 + 1 + 2 | <img src="/images/palm10t/11-oil-pump-ycb55.jpg" alt="YCB-55 油泵" width="120" /> |
+| 12 · L113 | **板框过滤机** | BK630 | 液压压紧 | 1 台 | <img src="/images/palm10t/12-filter-press-bk630.jpg" alt="BK630 板框过滤机" width="120" /> |
+| 13 · L114 | 毛油罐 | CJG-3 | — | 1 台 | <img src="/images/palm10t/13-crude-oil-tank-cjg3.jpg" alt="CJG-3 毛油罐" width="120" /> |
+| 14 · L115 | 空压机 | ZK2.0-3 | 4.0 kW | 1 台 | <img src="/images/palm10t/14-air-compressor-zk20.jpg" alt="ZK2.0-3 空压机" width="120" /> |
+| 15 | **干燥罐** | 10 T/H 真空脱水 | 配套 | 1 台 | <img src="/images/palm10t/15-vacuum-dryer.jpg" alt="干燥罐" width="120" /> |
+| 16 | **真空器** | 真空脱水机组 | 配套 | 1 套 | <img src="/images/palm10t/16-vacuum-pump.jpg" alt="真空器" width="120" /> |
+| 17 · PT001 | 储气罐 | GZT-12 | — | 1 台 | <img src="/images/palm10t/17-air-receiver-gzt12.jpg" alt="GZT-12 储气罐" width="120" /> |
+| 18–19 | 热水罐（1）+ 清油罐（2） | GZT-220 / GZT220 | — | 共 3 台 | <img src="/images/palm10t/18-hot-pure-oil-tank-gzt220.jpg" alt="GZT-220 热水罐与清油罐" width="120" /> |
+| 20 | 储油罐 | GZT-220 | — | 1 台 | <img src="/images/palm10t/20-storage-tank-gzt220.jpg" alt="GZT-220 储油罐" width="120" /> |
+| 21 | 毛油罐 | GZT-150 | — | 1 台 | <img src="/images/palm10t/21-crude-buffer-gzt150.jpg" alt="GZT-150 毛油罐" width="120" /> |
+| 22–23 · PT004 | 脱粒工作台（现场制作）+ 电控柜 | PT004 成套电控 | 380V / 可定制 | 1 + 2 | <img src="/images/palm10t/23-control-cabinet-pt004.jpg" alt="PT004 电控柜" width="120" /> |
+| 24 | 整线安装材料（管阀法兰钢材） | 成套交付 | — | 1 批 | <img src="/images/palm10t/24-installation-piping.jpg" alt="整线安装材料" width="120" /> |
+
+**海外安装调试条款：** 支持派驻资深工程师出国上门指导安装调试，出发费用为 **100 美元/天**（从乘机当日算起），采购方负责工程师往返机票、当地食宿交通及现场电焊机/切割机等基础辅助设备。
+
 ## 澄清、过滤与成品目标
 
 毛棕榈油应明确澄清和干燥后的取样点、可见固形物、水分、储存温度控制、储罐及是否包含精炼。棕榈仁油则单独定义毛油固形物、过滤等级、水分、储存和下游精炼。
