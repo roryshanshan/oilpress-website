@@ -4958,6 +4958,56 @@ s0.parentNode.insertBefore(s1,s0);
         }
       }
     },
+    ar: {
+      label: 'العربية',
+      lang: 'ar',
+      dir: 'rtl',
+      title: 'معاصر الزيت الهيدروليكية Qianlong (300–630 طن) — المصنع المباشر',
+      description: 'شركة شاندونغ شنغشي هيتشنغ للآلات المحدودة (Qianlong) — المصنع الأصلي لمعاصر الزيت الهيدروليكية العمودية وخطوط عصر السمسم وحبة البركة والزيتون والنخيل',
+      themeConfig: {
+        nav: [
+          { text: 'الرئيسية', link: '/ar/' },
+          { text: 'الموديلات والأسعار', link: '/ar/products/' },
+          {
+            text: 'خطوط الإنتاج',
+            items: [
+              { text: 'جميع حلول الزيوت', link: '/ar/solutions/' },
+              { text: 'السمسم والفول السوداني', link: '/ar/solutions/sesame' },
+              { text: 'حبة البركة والعصر البارد', link: '/ar/solutions/black-seed' },
+              { text: 'خط زيت الزيتون 1 طن/ساعة', link: '/ar/solutions/olive' },
+              { text: 'خط زيت النخيل 10 طن/ساعة', link: '/ar/solutions/palm' }
+            ]
+          },
+          { text: 'اتصل بالمصنع (واتساب)', link: '/ar/contact/' }
+        ],
+        sidebar: {
+          '/ar/': [
+            {
+              text: 'معاصر الزيت الهيدروليكية',
+              items: [
+                { text: 'الصفحة الرئيسية بالعربية', link: '/ar/' },
+                { text: 'موديلات QL300–QL500 والأسعار', link: '/ar/products/' },
+                { text: 'اتصل بالمصنع والتحقق بالفيديو', link: '/ar/contact/' }
+              ]
+            },
+            {
+              text: 'خطوط إنتاج الزيوت',
+              items: [
+                { text: 'نظرة عامة على الحلول', link: '/ar/solutions/' },
+                { text: 'زيت السمسم والفول السوداني', link: '/ar/solutions/sesame' },
+                { text: 'زيت حبة البركة والعصر البارد', link: '/ar/solutions/black-seed' },
+                { text: 'خط زيت الزيتون 1000 كجم/ساعة', link: '/ar/solutions/olive' },
+                { text: 'خط زيت النخيل 10 طن/ساعة', link: '/ar/solutions/palm' }
+              ]
+            }
+          ]
+        },
+        footer: {
+          message: 'المصنع الأصلي المباشر في الصين · <a href="https://hydraulic-oil-press.com/ar/" target="_blank" rel="noopener noreferrer">hydraulic-oil-press.com/ar/</a> · WhatsApp +86 199 0636 5856',
+          copyright: `© ${CURRENT_YEAR} Qianlong (钱隆) by Shandong Shengshi Hecheng Machinery Co., Ltd`
+        }
+      }
+    },
     bn: {
       label: 'বাংলা',
       lang: 'bn-BD',
@@ -5310,6 +5360,10 @@ s0.parentNode.insertBefore(s1,s0);
           button: { buttonText: 'খুঁজুন', buttonAriaLabel: 'খুঁজুন' },
           modal: { displayDetails: 'সব ফল দেখুন', resetButtonTitle: 'মুছুন', backButtonTitle: 'বন্ধ', noResultsText: 'কোনো ফল পাওয়া যায়নি',
             footer: { selectText: 'বাছাই', navigateText: 'নেভিগেট', closeText: 'বন্ধ' } } } },
+        ar: { translations: {
+          button: { buttonText: 'بحث', buttonAriaLabel: 'بحث' },
+          modal: { displayDetails: 'عرض كل النتائج', resetButtonTitle: 'مسح', backButtonTitle: 'إغلاق', noResultsText: 'لا توجد نتائج لـ',
+            footer: { selectText: 'اختيار', navigateText: 'تنقل', closeText: 'إغلاق' } } } },
         en: { translations: {
           button: { buttonText: 'Search', buttonAriaLabel: 'Search' },
           modal: { displayDetails: 'Show all results', resetButtonTitle: 'Clear', backButtonTitle: 'close', noResultsText: 'No results for',

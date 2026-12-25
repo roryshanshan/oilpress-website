@@ -259,7 +259,8 @@ const alternateCode = {
   ru: 'ru-RU',
   fr: 'fr-FR',
   vi: 'vi-VN',
-  bn: 'bn-BD'
+  bn: 'bn-BD',
+  ar: 'ar'
 }
 
 const fallbackLocalePath = (locale) => `/${locale}`

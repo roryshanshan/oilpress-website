@@ -1,4 +1,4 @@
-export const supportedLocales = ['en', 'zh', 'ru', 'fr', 'vi', 'bn']
+export const supportedLocales = ['en', 'zh', 'ru', 'fr', 'vi', 'bn', 'ar']
 
 export const localeNames = {
   en: 'English',
@@ -6,7 +6,8 @@ export const localeNames = {
   ru: 'Русский',
   fr: 'Français',
   vi: 'Tiếng Việt',
-  bn: 'বাংলা'
+  bn: 'বাংলা',
+  ar: 'العربية'
 }
 
 const copy = {
@@ -140,13 +141,34 @@ const copy = {
     requestQuote: 'দাম ও কনফিগারেশন নিন', requestQuoteText: 'কাঁচামাল, ক্ষমতা ও গন্তব্য পাঠিয়ে উপযুক্ত কারখানা কোটেশন নিন।',
     officialSite: 'প্রস্তুতকারকের ওয়েবসাইট খুলুন', officialSiteText: 'hydraulic-oil-press.com-এ আরও মেশিন, প্রক্রিয়া ও ক্রয় তথ্য দেখুন।',
     view: 'পৃষ্ঠা খুলুন', request: 'কোটেশন নিন', openOfficial: 'ওয়েবসাইট খুলুন'
+  },
+  ar: {
+    home: 'الرئيسية', menu: 'القائمة', language: 'اللغة', switchLanguage: 'تغيير اللغة', close: 'إغلاق القائمة',
+    products: 'الموديلات والأسعار', productsOverview: 'جميع الموديلات', hotPress: 'موديلات العصر الساخن 300/325', coldPress: 'موديلات العصر البارد 355-500', smallPress: 'مكابس صغيرة للمحلات', supporting: 'المعدات المساندة', filling: 'التعبئة والتغليف',
+    solutions: 'خطوط الإنتاج والحلول', solutionsOverview: 'جميع الحلول', productionLines: 'خطوط الإنتاج الكاملة', seedOils: 'حلول عصر البذور', nutOils: 'حلول عصر المكسرات', fruitOils: 'حلول عصر الثمار', fillingLines: 'حلول التعبئة',
+    guides: 'أدلة المشتري', guideCenter: 'مركز الأدلة', technology: 'الأدلة الفنية', industry: 'مقالات القطاع', companyNews: 'أخبار المصنع',
+    advantages: 'لماذا نحن', about: 'عن المصنع', quote: 'اطلب عرض سعر', catalog: 'الكتالوج (PDF)', breadcrumb: 'مسار التنقل',
+    recommended: 'الخطوة التالية الموصى بها',
+    productHeading: 'قارن الموديلات واحصل على سعر المصنع المباشر', productIntro: 'اختر السعة المناسبة وتواصل مباشرة مع مصنع تشيان لونغ في تشينغتشو بدون وسطاء.',
+    solutionHeading: 'خط إنتاج متكامل حسب نوع البذور أو الثمار', solutionIntro: 'من التنظيف والتحميص إلى العصر الهيدروليكي والترشيح والتعبئة.',
+    guideHeading: 'تطبيق المواصفات الفنية على مشروعك الفعلي', guideIntro: 'قارن الموديلات والأسعار وتكلفة الشحن قبل الطلب.',
+    companyHeading: 'تحقق من المصنع الحقيقي عبر مكالمة فيديو مباشرة', companyIntro: 'تأكد من خط الإنتاج والمخزون وخدمة ما بعد البيع مباشرة من المصنع.',
+    contactHeading: 'أرسل تفاصيل مشروعك لعرض سعر دقيق', contactIntro: 'أخبرنا بنوع البذور والكمية اليومية والبلد لنرسل لك التكوين والسعر المباشر.',
+    compareModels: 'مقارنة موديلات المكابس', compareModelsText: 'قارن موديلات QL300 إلى QL500 من حيث الضغط والسعة وسعر المصنع.',
+    planLine: 'استعرض خطوط الإنتاج', planLineText: 'خطوط عصر السمسم وحبة البركة والزيتون وزيت النخيل.',
+    processRoute: 'اختيار حل العصر المناسب', processRouteText: 'اطلع على خطوات العصر البارد والساخن ونسبة استخلاص الزيت.',
+    buyerGuides: 'زيارة الموقع الرسمي بالعربية', buyerGuidesText: 'المزيد من الأسعار وحاسبة الأرباح على hydraulic-oil-press.com/ar/.',
+    factoryProof: 'التحقق من المصنع المباشر', factoryProofText: 'احجز جولة فيديو مباشرة داخل مصنع تشيان لونغ في تشينغتشو.',
+    requestQuote: 'اطلب عرض سعر ومكالمة فيديو', requestQuoteText: 'تواصل عبر واتساب +86 199 0636 5856 للحصول على عرض سعر مباشر.',
+    officialSite: 'افتح الموقع الرسمي بالعربية', officialSiteText: 'تصفح الموديلات وحاسبة الأرباح على hydraulic-oil-press.com/ar/.',
+    view: 'افتح الصفحة', request: 'اطلب عرض سعر', openOfficial: 'افتح الموقع'
   }
 }
 
 export const getLocaleCopy = (locale) => copy[locale] || copy.en
 
 export const getLocaleFromPath = (value = '') => {
-  const match = String(value).match(/^\/?(en|zh|ru|fr|vi|bn)(?:\/|$)/)
+  const match = String(value).match(/^\/?(en|zh|ru|fr|vi|bn|ar)(?:\/|$)/)
   return match ? match[1] : 'en'
 }
 
@@ -184,6 +206,21 @@ export const fillingCategoryOrder = [
 
 export const buildMobileNavigation = (locale) => {
   const t = getLocaleCopy(locale)
+  if (locale === 'ar') {
+    return [
+      { key: 'home', label: t.home, href: '/ar/' },
+      { key: 'products', label: t.products, href: '/ar/products/' },
+      {
+        key: 'solutions', label: t.solutions, overviewLabel: t.solutionsOverview, href: '/ar/solutions/', items: [
+          { label: 'خط عصر زيت السمسم', href: '/ar/solutions/sesame' },
+          { label: 'مكبس زيت حبة البركة', href: '/ar/solutions/black-seed' },
+          { label: 'خط عصر زيت الزيتون', href: '/ar/solutions/olive' },
+          { label: 'خط عصر زيت النخيل 10 طن/ساعة', href: '/ar/solutions/palm' }
+        ]
+      },
+      { key: 'quote', label: t.quote, href: '/ar/contact/', primary: true }
+    ]
+  }
   const modelLabels = mobileModelLabels[locale] || mobileModelLabels.en
   return [
     { key: 'home', label: t.home, href: localizedPath(locale, '/') },
@@ -355,7 +392,8 @@ const officialDeepLinks = {
   '/solutions/grape-seed': '/grape-seed-oil-line/',
 }
 const officialTarget = (path = '') => {
-  const suffix = path.replace(/^\/(en|zh|fr|ru|vi|bn)(?=\/|$)/, '').replace(/\.html$/, '').replace(/\/index$/, '').replace(/\/$/, '')
+  if (/^\/ar(?:\/|$)/.test(path)) return OFFICIAL_SITE + '/ar/'
+  const suffix = path.replace(/^\/(en|zh|fr|ru|vi|bn|ar)(?=\/|$)/, '').replace(/\.html$/, '').replace(/\/index$/, '').replace(/\/$/, '')
   return OFFICIAL_SITE + (officialDeepLinks[suffix] || '/')
 }
 
@@ -384,6 +422,19 @@ export const buildPathway = (locale, path) => {
     primary,
     external
   })
+  if (locale === 'ar') {
+    return {
+      kind,
+      heading: headings[kind][0],
+      intro: headings[kind][1],
+      cards: [
+        card(t.compareModels, t.compareModelsText, '/products/'),
+        card(t.planLine, t.planLineText, '/solutions/'),
+        card(t.requestQuote, t.requestQuoteText, '/contact/', true),
+        card(t.officialSite, t.officialSiteText, OFFICIAL_SITE + '/ar/', false, true)
+      ]
+    }
+  }
   const cardsByKind = {
     product: [
       card(t.planLine, t.planLineText, '/solutions/production-lines'),
