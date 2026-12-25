@@ -214,7 +214,7 @@ const mobileCtaByLocale = {
   bn: { aria: 'দ্রুত কোটেশন', catalog: 'ক্যাটালগ ২০২৬', whatsapp: 'WhatsApp কোটেশন', msg: 'হ্যালো, আমি FOB ফ্যাক্টরি দাম ও স্পেসিফিকেশন জানতে চাই:' }
 }
 const mobileCta = computed(() => mobileCtaByLocale[currentLocale.value] || mobileCtaByLocale.en)
-const mobileCatalogHref = computed(() => `/images/qianlong-hydraulic-oil-press-catalog-2026-${currentLocale.value}.pdf`)
+const mobileCatalogHref = computed(() => `/images/qianlong-hydraulic-oil-press-catalog-2026-${currentLocale.value === 'ar' ? 'en' : currentLocale.value}.pdf`)
 const mobileWhatsappHref = computed(() => {
   const title = route.data?.title || 'Hydraulic Oil Press'
   const text = `${mobileCta.value.msg} ${title}`

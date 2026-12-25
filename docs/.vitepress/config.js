@@ -1046,8 +1046,8 @@ const WEBSITE_ID = `${SITE_URL}/#website`
 const DEFAULT_IMAGE = `${SITE_URL}/images/hero-oil-press.webp`
 const DEFAULT_DESCRIPTION = 'Qianlong (钱隆) QL300-QL500 hydraulic oil presses by Shandong Shengshi Hecheng Machinery Co., Ltd. Professional hydraulic oil press manufacturer and one-stop oil processing solutions.'
 // Keep hreflang codes aligned with locales.*.lang and sitemap xhtml:link values
-const LOCALE_CODES = { en: 'en-US', zh: 'zh-CN', fr: 'fr-FR', ru: 'ru-RU', vi: 'vi-VN', bn: 'bn-BD' }
-const OG_LOCALE = { en: 'en_US', zh: 'zh_CN', fr: 'fr_FR', ru: 'ru_RU', vi: 'vi_VN', bn: 'bn_BD' }
+const LOCALE_CODES = { en: 'en-US', zh: 'zh-CN', fr: 'fr-FR', ru: 'ru-RU', vi: 'vi-VN', bn: 'bn-BD', ar: 'ar' }
+const OG_LOCALE = { en: 'en_US', zh: 'zh_CN', fr: 'fr_FR', ru: 'ru_RU', vi: 'vi_VN', bn: 'bn_BD', ar: 'ar_AR' }
 // Thin / internal / duplicate pages that should not be indexed
 const NOINDEX_ROUTE_PATTERNS = [
   /^\/$/,
@@ -1810,7 +1810,7 @@ const getCollectionItemList = (lang, section, segments) => {
       route: buildLocalizedPath(lang, canonicalPath)
     }
   })
-    .filter((item) => !isNoindexRoute(item.route))
+    .filter((item) => !isNoindexRoute(item.route) && (lang !== 'ar' || Boolean(getDocTitleByPath(lang, item.route.replace(/^\/ar/, '')))))
     .map(({ name, url }) => ({ name, url }))
 }
 
@@ -2635,7 +2635,7 @@ const NAV_V2_COPY = {
   bn: { linesTop: 'উৎপাদন লাইন', builder: 'লাইন বিল্ডার: মেশিন বাছাই', allLines: 'সব উৎপাদন লাইন', sesame: 'তিলের তেল লাইন', peanut: 'চিনাবাদাম তেল লাইন', soybean: 'সয়াবিন তেল লাইন', rapeseed: 'সরিষা তেল লাইন', equipTop: 'সরঞ্জাম', byProcess: 'ধাপ অনুযায়ী সরঞ্জাম', pre: '১ · বীজ প্রস্তুতি', presses: '২ · হাইড্রোলিক প্রেস', post: '৩ · তেল ফিল্টারিং', refining: '৪ · রিফাইনিং', fill: '৫ · ফিলিং ও প্যাকেজিং', elevators: '৬ · এলিভেটর ও কনভেয়র', learnTop: 'শিখুন', learnPath: '৫ ধাপে শেখার পথ' }
 }
 
-const catalogPdf = (locale) => `/images/qianlong-hydraulic-oil-press-catalog-2026-${locale}.pdf`
+const catalogPdf = (locale) => `/images/qianlong-hydraulic-oil-press-catalog-2026-${locale === 'ar' ? 'en' : locale}.pdf`
 
 const buildPrimaryNav = (locale) => {
   const t = PRIMARY_NAV_COPY[locale] || PRIMARY_NAV_COPY.en
@@ -2949,7 +2949,7 @@ export default {
               })
           }
           // Locale homepages get higher priority
-          if (/\/(en|zh|fr|ru|vi|bn)$/.test(item.url || '')) {
+          if (/\/(en|zh|fr|ru|vi|bn|ar)$/.test(item.url || '')) {
             item.priority = 1.0
             item.changefreq = 'daily'
           } else if (/\/(products|solutions)(\/|$)/.test(item.url || '')) {

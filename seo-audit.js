@@ -12,7 +12,8 @@ const COMMERCIAL_INTENT_PATTERNS = {
   fr: /\b(prix|devis|achat|acheter|approvisionnement|fabricant|usine|fournisseur|ligne de production|service après-vente)\b/i,
   ru: /(цена|стоимост|коммерческ.{0,12}предлож|купить|закуп|производител|завод|поставщик|производственн.{0,8}лини|сервис)/i,
   vi: /(giá|báo giá|mua|thu mua|nhà sản xuất|nhà máy|nhà cung cấp|dây chuyền sản xuất|hậu mãi)/i,
-  bn: /(দাম|কোটেশন|ক্রয়|কিনুন|প্রস্তুতকারক|কারখানা|সরবরাহকারী|উৎপাদন লাইন|বিক্রয়োত্তর)/
+  bn: /(দাম|কোটেশন|ক্রয়|কিনুন|প্রস্তুতকারক|কারখানা|সরবরাহকারী|উৎপাদন লাইন|বিক্রয়োত্তর)/,
+  ar: /(سعر|أسعار|عرض سعر|مصنع|خط إنتاج|شراء|ما بعد البيع)/
 };
 
 function cleanScalar(value) {
@@ -83,7 +84,7 @@ function quoteValue(val) {
 function detectLang(relPath) {
   const parts = relPath.split('/');
   const lang = parts[0];
-  if (['en','zh','fr','ru','vi','bn'].includes(lang)) return lang;
+  if (['en','zh','fr','ru','vi','bn','ar'].includes(lang)) return lang;
   return 'root';
 }
 

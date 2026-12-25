@@ -92,7 +92,7 @@ function canonicalUrlForRoute(route) {
 }
 
 function localeForRoute(route) {
-  return route.match(/^\/(en|zh|fr|ru|vi|bn)(?:\/|$)/)?.[1] || ''
+  return route.match(/^\/(en|zh|fr|ru|vi|bn|ar)(?:\/|$)/)?.[1] || ''
 }
 
 const hreflangByLocale = {
@@ -101,7 +101,8 @@ const hreflangByLocale = {
   fr: 'fr-FR',
   ru: 'ru-RU',
   vi: 'vi-VN',
-  bn: 'bn-BD'
+  bn: 'bn-BD',
+  ar: 'ar'
 }
 
 function normalizePathname(value) {
@@ -153,7 +154,7 @@ function isNoindexBuiltRoute(pathname) {
   return route ? noindexRoutes.has(route) : false
 }
 
-const localeCodes = Object.keys(hreflangByLocale)
+const fullParityLocales = ['en', 'zh', 'fr', 'ru', 'vi', 'bn']
 const indexableLocaleSuffixes = new Set(
   pages
     .filter((page) => !page.noindex)
@@ -163,7 +164,7 @@ const indexableLocaleSuffixes = new Set(
 const missingLocaleVariants = []
 
 for (const suffix of indexableLocaleSuffixes) {
-  for (const locale of localeCodes) {
+  for (const locale of fullParityLocales) {
     const target = `/${locale}${suffix}`
     const route = routeAliases.get(normalizePathname(target))
     if (!route || noindexRoutes.has(route)) missingLocaleVariants.push({ suffix: suffix || '/', locale, target })
@@ -228,7 +229,7 @@ for (const page of pages) {
   }
 }
 
-const localeHomes = new Set(['/', '/en', '/zh', '/fr', '/ru', '/vi', '/bn'])
+const localeHomes = new Set(['/', '/en', '/zh', '/fr', '/ru', '/vi', '/bn', '/ar'])
 const orphanPages = pages
   .filter((page) => !page.noindex && !localeHomes.has(page.route) && (inbound.get(page.route)?.size ?? 0) === 0)
   .map((page) => page.route)
